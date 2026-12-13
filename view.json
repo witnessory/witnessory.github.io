@@ -9,6 +9,22 @@
    "subject": "post-quantum encrypted DNS"
   },
   {
+   "detail": "issued by DigiCert Inc here; by Amazon at the other vantages",
+   "kind": "issuer_differs",
+   "layer": "interception",
+   "probe_id": "probe-2",
+   "severity": "notice",
+   "subject": "www.amazon.com"
+  },
+  {
+   "detail": "issued by DigiCert Inc here; by DigiCert, Inc. at the other vantages",
+   "kind": "issuer_differs",
+   "layer": "interception",
+   "probe_id": "probe-4",
+   "severity": "notice",
+   "subject": "www.digicert.com"
+  },
+  {
    "detail": "a request it sealed did not come from the network it claimed (the networks are withheld)",
    "kind": "network_claim_mismatch",
    "probe_id": "probe-3",
@@ -1146,7 +1162,24 @@
      "networks": 4
     }
    },
-   "issuer_seen_at_one_vantage_only": [],
+   "issuer_seen_at_one_vantage_only": [
+    {
+     "elsewhere": [
+      "Amazon"
+     ],
+     "issuer_o": "DigiCert Inc",
+     "probe_id": "probe-2",
+     "site": "www.amazon.com"
+    },
+    {
+     "elsewhere": [
+      "DigiCert, Inc."
+     ],
+     "issuer_o": "DigiCert Inc",
+     "probe_id": "probe-4",
+     "site": "www.digicert.com"
+    }
+   ],
    "probes": [
     {
      "canary_suspect_share": 0.0,
@@ -1198,7 +1231,7 @@
      "coverage": {
       "observed": 30
      },
-     "created_utc": "2026-12-12",
+     "created_utc": "2026-12-13",
      "eligible": true,
      "issuer_by_site": {
       "european-union.europa.eu": "Amazon",
@@ -1208,12 +1241,12 @@
       "pypi.org": "GlobalSign nv-sa",
       "signal.org": "Google Trust Services",
       "telegram.org": "GoDaddy.com",
-      "www.amazon.com": "Amazon",
+      "www.amazon.com": "DigiCert Inc",
       "www.apple.com": "Apple Inc.",
       "www.bbc.co.uk": "GlobalSign nv-sa",
       "www.cloudflare.com": "Google Trust Services",
       "www.debian.org": "Let's Encrypt",
-      "www.digicert.com": "DigiCert Inc",
+      "www.digicert.com": "DigiCert, Inc.",
       "www.facebook.com": "DigiCert Inc",
       "www.google.com": "Google Trust Services",
       "www.gov.uk": "GlobalSign nv-sa",
@@ -10117,7 +10150,7 @@
    "ff03b69d21153fc2f3bc223b5478b074b57ccfe1784a893f59eef543a4192ed0"
   ],
   "anchors_verified": false,
-  "as_of_utc": "2026-12-13T03:31:45Z",
+  "as_of_utc": "2026-12-13T04:04:59Z",
   "min_age_days": 0,
   "window_days": {
    "attest": 14,
@@ -10168,9 +10201,9 @@
   },
   {
    "age_days": 74,
-   "bundles": 861,
+   "bundles": 863,
    "contribution": {
-    "bundles_ok": 855,
+    "bundles_ok": 857,
     "days_active": 75,
     "layers": 18
    },
@@ -10237,7 +10270,7 @@
    "probe and bundle IDs (probes are numbered instead), times finer than a day, and the names of the GNSS control regions"
   ]
  },
- "published_sha256": "295118f190049af5e21cce804b25674e9d60086f9af7a91015b5569874f79ef0",
+ "published_sha256": "a68f4bef7711aab4d0eff96739f2947f1ddf297a61af9f35291fdb66f71a120e",
  "rejections": [
   {
    "kind": "bundle",
@@ -11347,5 +11380,5 @@
  ],
  "rules_version": "34",
  "type": "nullius.view",
- "view_sha256": "22b1d586eba724b9ea1286ffc85385915c32fdb12f46380a26836c2de610534a"
+ "view_sha256": "f315dc0cb3237f60866eff3ba57f5c0879c55babc7b5b586f68be45b4921ad45"
 }
