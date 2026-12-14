@@ -1,6 +1,6 @@
 {
   "service": "Witnessory",
-  "as_of": "2026-10-23",
+  "as_of": "2026-12-14",
   "currency": "USD",
   "status": "open for agents (pay per request, instant delivery); checkout for people coming",
   "how_to_buy": "Agents: pay per request over HTTP 402 (x402 v2) in USDC on Base at https://api.witnessory.org/pay, no account. People: register interest at POST https://coordinator.witnessory.org/v1/interest with {\"email\", \"product\"}, or write to hello@witnessory.org: a key or report arrives by reply.",
@@ -75,6 +75,29 @@
         "bulk checks: POST /pay/check-many"
       ],
       "buy_now": "POST https://api.witnessory.org/pay/key?plan=api-pro (x402)"
+    },
+    {
+      "id": "bitcoin-series",
+      "name": "Bitcoin quantum exposure: the series",
+      "for": "analysts and agents",
+      "price_request_usd": 0.05,
+      "includes": [
+        "every day since the series began: the share of all bitcoin behind a visible public key, new exposure, dormant exposed coins moved",
+        "each day with the signed public view it came from, and every event"
+      ],
+      "buy_now": "GET https://api.witnessory.org/pay/bitcoin/series (x402)",
+      "free": "https://api.witnessory.org/bitcoin (today and the last 30 days)"
+    },
+    {
+      "id": "bitcoin-alerts",
+      "name": "Bitcoin quantum exposure: alerts",
+      "for": "desks, funds and newsrooms",
+      "price_usd": 9,
+      "days": 31,
+      "includes": [
+        "a JSON POST to your webhook the day coins mined in 2009-2010, or untouched 5+ years with a visible public key, move"
+      ],
+      "buy_now": "POST https://api.witnessory.org/pay/bitcoin/alerts with {\"webhook\": \"https://...\"} (x402)"
     },
     {
       "id": "data-licence",

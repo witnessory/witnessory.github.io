@@ -12,6 +12,14 @@
 - Layers measured monthly (keys: post-quantum TLS on the top 10,000 sites; ssh; dnssec) appear once each month's scan
   has run.
 
+## Bitcoin quantum exposure
+
+- https://witnessory.org/bitcoin.html: how much bitcoin already shows the public key a quantum computer would need
+  (35.4% in December 2026: 9.6% by output type, 25.8% revealed by an earlier spend), new exposure each day, and the
+  early and long-dormant exposed coins that move. Free JSON: https://api.witnessory.org/bitcoin. Paid over x402: the
+  daily series ($0.05, GET https://api.witnessory.org/pay/bitcoin/series) and alerts by webhook ($9 for 31 days,
+  POST https://api.witnessory.org/pay/bitcoin/alerts).
+
 ## Reports
 
 - https://witnessory.org/reports/: monthly reports, every figure read from a published view named by its hash.

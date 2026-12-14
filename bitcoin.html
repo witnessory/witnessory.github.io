@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-XdGaUillyTFqzLPERz24OSNDug3u+ckaw2WaGWPVZ/8='; style-src 'self' 'sha256-PPO/ZSbbgAjQzov9sqlRs7W5P+K1Y2OEerwks3s8svc='; font-src 'self'; img-src 'self'; connect-src https://witnessory.org; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bitcoin quantum exposure · Witnessory</title>
+<meta name="description" content="35.4% of all bitcoin already shows the public key a quantum computer would need, measured from a full node, signed and recomputable. Updated hourly, with the coins of 2009-2010 and other long-dormant exposed coins tracked as they move.">
+<meta property="og:title" content="35.4% of all bitcoin already shows the key a quantum computer would need">
+<meta property="og:description" content="Bitcoin's quantum exposure, measured from a full node and signed: how much is exposed, how much new exposure each day creates, and when early coins move.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://witnessory.org/bitcoin.html">
+<meta property="og:image" content="https://witnessory.org/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@witnessory">
+<link rel="stylesheet" href="../fonts/fonts.css">
+<style>
+:root {
+  --ground: #f3f5f4; --panel: #ffffff; --ink: #15201e; --muted: #5a6966; --rule: #d9e0de;
+  --accent: #1e7566; --accent-soft: #d8ebe6; --zero: #9a3b2e;
+  --display: "Barlow Condensed", "Arial Narrow", "Roboto Condensed", sans-serif;
+  --body: "Source Sans 3", "Segoe UI", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --ground: #0f1615; --panel: #16201e; --ink: #e4ece9; --muted: #93a39f; --rule: #26332f;
+    --accent: #4db5a2; --accent-soft: #1d3a34; --zero: #e08a7a;
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --ground: #0f1615; --panel: #16201e; --ink: #e4ece9; --muted: #93a39f; --rule: #26332f;
+  --accent: #4db5a2; --accent-soft: #1d3a34; --zero: #e08a7a;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--ground); color: var(--ink); font: 17px/1.6 var(--body); }
+a { color: var(--accent); }
+.wrap { max-width: 860px; margin: 0 auto; padding-inline: 20px; padding-block: 28px 64px; display: grid; gap: 34px; }
+h1, h2 { font-family: var(--display); font-weight: 600; letter-spacing: .02em; margin: 0; text-wrap: balance; }
+h1 { font-size: 42px; line-height: 1.05; }
+h2 { font-size: 22px; text-transform: uppercase; letter-spacing: .06em; }
+p, li { max-width: 68ch; }
+p { margin: 0; }
+.label { font-family: var(--display); font-size: 13px; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); }
+header { display: grid; gap: 12px; border-bottom: 1px solid var(--rule); padding-bottom: 22px; }
+header nav { display: flex; gap: 20px; flex-wrap: wrap; font-size: 15px; }
+section { display: grid; gap: 14px; }
+.split { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1px; background: var(--rule); border: 1px solid var(--rule); }
+.split > div { background: var(--panel); padding: 16px 18px; display: grid; gap: 10px; align-content: start; min-width: 0; }
+table { border-collapse: collapse; width: 100%; font-size: 15px; }
+td { padding: 6px 0; border-top: 1px solid var(--rule); vertical-align: baseline; }
+td.n { text-align: right; font: 600 15px/1.4 var(--mono); font-variant-numeric: tabular-nums; white-space: nowrap; padding-left: 12px; }
+td.n.zero { color: var(--zero); }
+tr:first-child td { border-top: 0; }
+.big { font: 600 44px/1 var(--display); }
+.big.zero { color: var(--zero); }
+code { font-family: var(--mono); font-size: .86em; word-break: break-all; }
+ul { margin: 0; padding-left: 1.2em; display: grid; gap: 8px; }
+.muted { color: var(--muted); }
+.note { font-size: 15px; color: var(--muted); }
+.three { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1px; background: var(--rule); border: 1px solid var(--rule); }
+.three > div { background: var(--panel); padding: 16px 18px; display: grid; gap: 8px; align-content: start; min-width: 0; }
+.sub { font-size: 15px; color: var(--muted); }
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="label">Witnessory · Bitcoin · updated hourly</div>
+  <h1><span id="h-total">35.4%</span> of all bitcoin already shows the key a quantum computer would need.</h1>
+  <p>A large enough quantum computer could work out a private key from its public key. Most bitcoin is protected
+  by a hash until it is spent, but a large share is not: some outputs show their public key by design, and many
+  addresses were used again after a spend revealed their key. This page measures that share from a full node,
+  with every figure signed and recomputable, and tracks the coins that move.</p>
+  <nav><a href="./">The live view</a><a href="reports/">Monthly reports</a><a href="#data">Data and alerts</a></nav>
+</header>
+
+<section>
+  <div class="three">
+    <div>
+      <div class="label">Exposed in total</div>
+      <div class="big" id="total">35.4%</div>
+      <p class="sub">about <span id="total-btc">7.11 million</span> BTC, of every unspent coin</p>
+    </div>
+    <div>
+      <div class="label">Shown by the output type</div>
+      <div class="big" id="bytype">9.6%</div>
+      <p class="sub">P2PK (the early coins), Taproot and bare multisig show the key itself</p>
+    </div>
+    <div>
+      <div class="label">Revealed by an earlier spend</div>
+      <div class="big" id="revealed">25.8%</div>
+      <p class="sub">addresses used again after a spend published their key; a lower bound</p>
+    </div>
+  </div>
+  <p class="note">From a census of every unspent output at the block of <span id="census">14 October 2026</span>,
+  repeated every 90 days. View <code id="view">aacbf7e9dcee</code>, as of <span id="asof">2026-12-14 18:01 UTC</span>.</p>
+</section>
+
+<section>
+  <h2>Is exposure still being created?</h2>
+  <div class="split">
+    <div>
+      <div class="label">The last day's new outputs, by value</div>
+      <table>
+        <tr><td>Created in a form that shows its public key</td><td class="n" id="flowexp">7.6%</td></tr>
+        <tr><td>Paid to a key already revealed in an earlier block</td><td class="n" id="flowrev">72.7%</td></tr>
+      </table>
+    </div>
+    <div>
+      <div class="label">Long-dormant exposed coins that moved</div>
+      <table>
+        <tr><td>Bitcoin spent from coins untouched 5 years or more, key visible</td><td class="n" id="dormant">2.86</td></tr>
+        <tr><td>Blocks measured</td><td class="n" id="dormant-blocks">979,868 to 980,042</td></tr>
+      </table>
+    </div>
+  </div>
+  <p>Most new value goes to keys that are already public. Reusing an address is the habit that turns a future
+  machine into an immediate threat, and the reason this is measured every day rather than estimated once. One
+  day's figure moves a lot from day to day.</p>
+</section>
+
+<section>
+  <h2>What the record has seen move</h2>
+  <ul id="events">
+    <li><strong>13 November 2026:</strong> two 50-bitcoin block rewards mined in 2010 (blocks 78,671 and 80,723),
+    paid straight to a public key, were spent in blocks 975,628 and 975,629. Coins of that era are the ones a quantum
+    computer could take first.</li>
+    <li><strong>15 October 2026:</strong> the first coins untouched for five years or more, with a visible key, moved
+    since the record began.</li>
+    <li><strong>14 October 2026:</strong> outputs paid to witness version 12, a script version not yet defined and
+    reserved for future upgrades such as a post-quantum output type (dust-sized).</li>
+  </ul>
+  <p class="note">The record says that coins moved, never who moved them.</p>
+</section>
+
+<section>
+  <h2>How this is measured</h2>
+  <ul>
+    <li><strong>A full node's census of every unspent output</strong>, classified by script: an output whose type
+    shows its key, or one whose address had its key revealed by any earlier spend (a lower bound: keys revealed off
+    the chain are not seen). A daily scan of new blocks gives the flow and the dormant coins that move.</li>
+    <li><strong>Signed and anchored.</strong> Each reading is signed twice (Ed25519 and ML-DSA-65), chained, and
+    anchored in Bitcoin with OpenTimestamps. Every figure here is read from the hourly
+    <a href="view.json">public view</a>, named by its hash, so it can be checked against the readings.</li>
+    <li><strong>One node so far.</strong> A second, independent node will check the census; until then the figures
+    come from one.</li>
+  </ul>
+</section>
+
+<section id="data">
+  <h2>Data and alerts</h2>
+  <ul>
+    <li><strong>Free:</strong> today's figures, the last 30 days and recent events as JSON at
+    <code>https://api.witnessory.org/bitcoin</code>, and the whole view at <a href="view.json">view.json</a>.</li>
+    <li><strong>The series, $0.05:</strong> every day since it began, each with the view it came from, at
+    <code>GET https://api.witnessory.org/pay/bitcoin/series</code>.</li>
+    <li><strong>Alerts, $9 for 31 days:</strong> a JSON POST to your webhook the day coins mined in 2009-2010, or
+    untouched 5+ years with a visible key, move: <code>POST https://api.witnessory.org/pay/bitcoin/alerts</code>
+    with <code>{"webhook": "https://..."}</code>.</li>
+  </ul>
+  <p>Agents pay per request over HTTP 402 (x402, USDC on Base), with no account; see
+  <a href="services.html">services</a>. People: write to hello@witnessory.org and the series or alerts arrive by reply.</p>
+  <p class="note">Data: Witnessory, CC BY 4.0. Neutral: the same figures for everyone, never changed or hidden for money.</p>
+</section>
+</div>
+<script>
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  var set = function (id, text) { var e = $(id); if (e && text !== null) e.textContent = text; };
+  var pct = function (x) { return x === null || x === undefined ? null : (x * 100).toFixed(1) + "%"; };
+  var med = function (L, layer, f) { var h = L[layer] && L[layer].headline && L[layer].headline[f]; return h && typeof h.median === "number" ? h.median : null; };
+  fetch("https://witnessory.org/view.json", { cache: "no-cache" }).then(function (r) { return r.ok ? r.json() : null; }).then(function (v) {
+    if (!v || !v.layers) return;
+    var L = v.layers, total = med(L, "reuse", "exposed_or_revealed_share");
+    set("total", pct(total)); set("h-total", pct(total));
+    set("bytype", pct(med(L, "records", "exposed_share")));
+    set("revealed", pct(med(L, "reuse", "revealed_share")));
+    var rows = (L.reuse && L.reuse.probes) || [];
+    var row = rows.filter(function (p) { return p.eligible && p.counts; }).pop();
+    if (row && total !== null) set("total-btc", (row.counts.total_sats * total / 1e14).toFixed(2) + " million");
+    if (row && row.created_utc) set("census", new Date(row.created_utc + "T00:00:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" }));
+    set("flowexp", pct(med(L, "flow", "exposed_value_share")));
+    set("flowrev", pct(med(L, "flow", "to_revealed_value_share")));
+    var d = med(L, "dormancy", "dormant_exposed_spent_sats");
+    if (d !== null) set("dormant", (d / 1e8).toLocaleString("en-US", { maximumFractionDigits: 2 }));
+    var dr = ((L.dormancy && L.dormancy.probes) || []).filter(function (p) { return p.eligible; }).pop();
+    if (dr && dr.from_height) set("dormant-blocks", dr.from_height.toLocaleString("en-US") + " to " + dr.to_height.toLocaleString("en-US"));
+    set("view", (v.view_sha256 || "").slice(0, 12));
+    if (v.params && v.params.as_of_utc) set("asof", v.params.as_of_utc.replace("T", " ").slice(0, 16) + " UTC");
+  }).catch(function () {});
+})();
+</script>
+</body>
+</html>
