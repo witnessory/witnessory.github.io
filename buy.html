@@ -2,10 +2,10 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src https://cdn.paddle.com 'sha256-BeyjPgDJRRf49SraRSYeSYamIO1NUi3QX9hpsJuCMTc='; style-src 'self' 'unsafe-inline' https://cdn.paddle.com; font-src 'self' https://cdn.paddle.com; img-src 'self' https://*.paddle.com data:; connect-src https://api.witnessory.org https://*.paddle.com; frame-src https://buy.paddle.com https://sandbox-buy.paddle.com; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src https://cdn.paddle.com 'sha256-iYmZxAAqllBeStbixLUif79JUcOWF8KqUde4FECtmaE='; style-src 'self' 'unsafe-inline' https://cdn.paddle.com; font-src 'self' https://cdn.paddle.com; img-src 'self' https://*.paddle.com data:; connect-src https://api.witnessory.org https://*.paddle.com; frame-src https://buy.paddle.com https://sandbox-buy.paddle.com; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Buy · Witnessory</title>
-<meta name="description" content="Buy a Witnessory watch, evidence report, API key or Bitcoin exposure alerts. Checkout by Paddle, our merchant of record.">
+<meta name="description" content="Buy a Witnessory watch, evidence report, API key or Bitcoin exposure alerts: by card through Paddle, or with USDC from any wallet, no account.">
 <meta name="robots" content="noindex">
 <link rel="stylesheet" href="../fonts/fonts.css">
 <style>
@@ -57,9 +57,12 @@ ul { margin: 0; padding-left: 1.2em; display: grid; gap: 8px; }
 form { display: grid; gap: 12px; max-width: 40rem; }
 label { display: grid; gap: 4px; font-size: 15px; }
 textarea, input { font: 15px/1.4 var(--mono); padding: 8px; border: 1px solid var(--rule); background: var(--panel); color: var(--ink); width: 100%; box-sizing: border-box; }
-button { font: 600 16px var(--body); padding: 10px 18px; border: 0; background: var(--accent); color: var(--ground); cursor: pointer; justify-self: start; }
+.pay { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+button { font: 600 16px var(--body); padding: 10px 18px; border: 0; background: var(--accent); color: var(--ground); cursor: pointer; }
+button.alt { background: var(--accent-soft); color: var(--ink); }
 button:disabled { opacity: .5; cursor: default; }
 .err { color: var(--zero); }
+.key { font: 15px/1.4 var(--mono); word-break: break-all; }
 </style>
 </head>
 <body>
@@ -71,54 +74,155 @@ button:disabled { opacity: .5; cursor: default; }
 </header>
 <section>
   <form id="f" hidden>
-    <label id="hosts-l" hidden>Hostnames to measure, one per line (<span id="hosts-max"></span>)
-      <textarea id="hosts" rows="6" placeholder="example.org"></textarea></label>
-    <label id="hook-l" hidden><span id="hook-t">Webhook for alerts (https)</span>
-      <input id="hook" type="url" placeholder="https://example.org/hook"></label>
-    <button id="go" type="submit">Continue to payment</button>
+    <label id="hosts-l" hidden>Websites to measure, one per line (<span id="hosts-max"></span>)
+      <textarea id="hosts" rows="5" placeholder="example.org"></textarea></label>
+    <label id="hook-l" hidden><span id="hook-t">Where alerts go</span>
+      <input id="hook" type="url" placeholder="https://hooks.slack.com/... or https://ntfy.sh/your-topic">
+      <small class="muted">Paste a Slack or Discord webhook link, an ntfy topic (<code>https://ntfy.sh/</code> plus any name you
+      choose; free phone notifications, no account), or your own https endpoint.</small></label>
+    <div class="pay">
+      <button id="card" type="button" hidden>Pay by card</button>
+      <button id="usdc" type="button" class="alt" hidden>Pay with USDC</button>
+    </div>
     <p id="msg" class="muted"></p>
   </form>
-  <p class="note">Payment is handled by Paddle, our merchant of record: Paddle sells, charges any sales tax and sends
-  the invoice. Your result appears on the next page as soon as the payment completes. Refunds within 14 days, no
-  questions. Questions: hello@witnessory.org.</p>
+  <ul id="out"></ul>
+  <p class="note" id="how">By card: Paddle is our merchant of record; it charges any sales tax and sends the invoice, and
+  your result appears on the next page. With USDC: any wallet with USDC on Base (Coinbase Wallet, MetaMask, Rabby);
+  you sign one transfer, pay no gas, and the result appears here at once. Refunds within 14 days. Questions:
+  hello@witnessory.org.</p>
 </section>
 </div>
 <script src="https://cdn.paddle.com/paddle/v2/paddle.js"></script>
 <script>
 (function () {
   var $ = function (id) { return document.getElementById(id); };
-  var product = new URLSearchParams(location.search).get("product") || "";
+  var q = new URLSearchParams(location.search), product = q.get("product") || "";
+  var P = {
+    "watch-10": { name: "Watch 10", usd: "19", hosts: 10, hook: "optional", path: "/pay/watch?plan=watch-10" },
+    "watch-100": { name: "Watch 100", usd: "99", hosts: 100, hook: "optional", path: "/pay/watch?plan=watch-100" },
+    "report-10": { name: "Evidence report, up to 10 sites", usd: "9", hosts: 10, path: "/pay/report?size=10" },
+    "report-50": { name: "Evidence report, up to 50 sites", usd: "39", hosts: 50, path: "/pay/report?size=50" },
+    "api-developer": { name: "API Developer", usd: "19", path: "/pay/key?plan=api-developer" },
+    "api-pro": { name: "API Pro", usd: "99", path: "/pay/key?plan=api-pro" },
+    "bitcoin-alerts": { name: "Bitcoin alerts, 31 days", usd: "9", hook: "required", path: "/pay/bitcoin/alerts" },
+    "bitcoin-series": { name: "Bitcoin exposure series", usd: "5", usdcUsd: "0.05", get: true, path: "/pay/bitcoin/series" }
+  };
+  var p = P[product];
   var say = function (t, bad) { $("msg").textContent = t; $("msg").className = bad ? "err" : "muted"; };
-  fetch("https://api.witnessory.org/paddle/config").then(function (r) { return r.json(); }).then(function (cfg) {
-    var p = cfg.products && cfg.products[product];
-    if (!p || !cfg.client_token) {
-      $("lead").textContent = "Checkout for this opens soon. To buy now, write to hello@witnessory.org: your key or report arrives by reply.";
-      return;
-    }
+  var busy = function (on) { $("card").disabled = on; $("usdc").disabled = on; };
+  var item = function (label, text, href, cls) {
+    var li = document.createElement("li"), b = document.createElement("strong");
+    b.textContent = label + ": "; li.appendChild(b);
+    var v = document.createElement(href ? "a" : "span"); v.textContent = text; if (href) v.href = href; if (cls) v.className = cls;
+    li.appendChild(v); $("out").appendChild(li);
+  };
+  if (!p) return;
+  $("title").textContent = p.name;
+  $("lead").textContent = p.hosts ? "Which public websites should we measure?" : (p.hook === "required" ? "Where should alerts go?" : "Nothing to fill in: choose how to pay.");
+  if (p.hosts) { $("hosts-l").hidden = false; $("hosts-max").textContent = "up to " + p.hosts; $("hosts").value = (q.get("hosts") || "").split(",").filter(Boolean).join("\n"); }
+  if (p.hook) { $("hook-l").hidden = false; if (p.hook === "optional") $("hook-t").textContent = "Where alerts go (optional; the watch's page shows them too)"; }
+  $("f").hidden = false;
+  $("usdc").textContent = "Pay $" + (p.usdcUsd || p.usd) + " with USDC";
+  $("usdc").hidden = false;
+  var input = function () {
+    var body = {};
+    if (p.hosts) body.hostnames = $("hosts").value.split(/[\s,]+/).filter(Boolean);
+    if ($("hook").value.trim()) body.webhook = $("hook").value.trim();
+    return body;
+  };
+  var api = function (path, opts) { return fetch("https://api.witnessory.org" + path, opts); };
+
+  // By card, through Paddle: shown once checkout for people is switched on.
+  api("/paddle/config").then(function (r) { return r.json(); }).then(function (cfg) {
+    if (!cfg.client_token || !cfg.products || !cfg.products[product]) return;
     if (cfg.environment === "sandbox") Paddle.Environment.set("sandbox");
     Paddle.Initialize({ token: cfg.client_token });
-    $("title").textContent = p.name + ": $" + p.usd;
-    $("lead").textContent = p.hostnames ? "Which public sites should we measure?" : (p.webhook === "required" ? "Where should alerts be sent?" : "Nothing to fill in: continue to payment.");
-    if (p.hostnames) { $("hosts-l").hidden = false; $("hosts-max").textContent = "up to " + p.hostnames; }
-    if (p.webhook !== "no") { $("hook-l").hidden = false; if (p.webhook === "optional") $("hook-t").textContent = "Webhook for alerts (https, optional)"; }
-    $("f").hidden = false;
-    $("f").addEventListener("submit", function (e) {
-      e.preventDefault();
-      $("go").disabled = true; say("Checking...");
-      var body = { product: product };
-      if (p.hostnames) body.hostnames = $("hosts").value.split(/[\s,]+/).filter(Boolean);
-      if ($("hook").value.trim()) body.webhook = $("hook").value.trim();
-      fetch("https://api.witnessory.org/paddle/order", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(body) })
-        .then(function (r) { return r.json().then(function (j) { return [r.ok, j]; }); })
-        .then(function (x) {
-          $("go").disabled = false;
-          if (!x[0]) { say(x[1].error || "That did not work; try again.", true); return; }
-          say("");
-          Paddle.Checkout.open({ items: [{ priceId: x[1].price_id, quantity: 1 }], customData: { order: x[1].order },
-            settings: { displayMode: "overlay", successUrl: "https://witnessory.org/bought.html?order=" + x[1].order + "#" + x[1].token } });
-        }).catch(function () { $("go").disabled = false; say("That did not work; try again in a minute.", true); });
+    $("card").textContent = "Pay $" + cfg.products[product].usd + " by card";
+    $("card").hidden = false;
+  }).catch(function () {});
+  $("card").addEventListener("click", function () {
+    busy(true); say("Checking...");
+    var body = input(); body.product = product;
+    api("/paddle/order", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(body) })
+      .then(function (r) { return r.json().then(function (j) { return [r.ok, j]; }); })
+      .then(function (x) {
+        busy(false);
+        if (!x[0]) return say(x[1].error || "That did not work; try again.", true);
+        say("");
+        Paddle.Checkout.open({ items: [{ priceId: x[1].price_id, quantity: 1 }], customData: { order: x[1].order },
+          settings: { displayMode: "overlay", successUrl: "https://witnessory.org/bought.html?order=" + x[1].order + "#" + x[1].token } });
+      }).catch(function () { busy(false); say("That did not work; try again in a minute.", true); });
+  });
+
+  // With USDC on Base, from the buyer's own wallet: the same x402 payment agents make, signed in the wallet.
+  var hex = function (bytes) { return "0x" + Array.prototype.map.call(bytes, function (b) { return ("0" + b.toString(16)).slice(-2); }).join(""); };
+  var call = function (headers) {
+    var body = input(), opts = { method: p.get ? "GET" : "POST", headers: headers || {} };
+    if (!p.get) { opts.headers["content-type"] = "application/json"; opts.body = JSON.stringify(body); }
+    return api(p.path, opts);
+  };
+  $("usdc").addEventListener("click", function () {
+    var eth = window.ethereum;
+    if (!eth) return say("No wallet found in this browser. Open this page in a wallet's browser (Coinbase Wallet, MetaMask) or install one; or pay by card.", true);
+    busy(true); say("Checking...");
+    var req, from;
+    call().then(function (r) {
+      return r.json().then(function (j) {
+        if (r.status !== 402) throw new Error(j.error || ("unexpected answer " + r.status));
+        if (j.error && j.error !== "PAYMENT-SIGNATURE header is required") throw new Error(j.error);
+        var all = JSON.parse(atob(r.headers.get("PAYMENT-REQUIRED"))).accepts;
+        req = all.filter(function (a) { return a.network === "eip155:8453"; })[0];
+        if (!req) throw new Error("USDC on Base is not offered here right now");
+      });
+    }).then(function () {
+      say("Connect your wallet...");
+      return eth.request({ method: "eth_requestAccounts" });
+    }).then(function (accts) {
+      from = accts[0];
+      return eth.request({ method: "wallet_switchEthereumChain", params: [{ chainId: "0x2105" }] }).catch(function (e) {
+        if (e && e.code === 4902) return eth.request({ method: "wallet_addEthereumChain", params: [{ chainId: "0x2105", chainName: "Base",
+          nativeCurrency: { name: "Ether", symbol: "ETH", decimals: 18 }, rpcUrls: ["https://mainnet.base.org"], blockExplorerUrls: ["https://basescan.org"] }] });
+        throw e;
+      });
+    }).then(function () {
+      say("Sign the USDC transfer of $" + (Number(req.amount) / 1e6) + " in your wallet (no gas)...");
+      var now = Math.floor(Date.now() / 1000), nonce = new Uint8Array(32); crypto.getRandomValues(nonce);
+      var auth = { from: from, to: req.payTo, value: String(req.amount), validAfter: String(now - 600),
+                   validBefore: String(now + (req.maxTimeoutSeconds || 300)), nonce: hex(nonce) };
+      var typed = { types: { EIP712Domain: [{ name: "name", type: "string" }, { name: "version", type: "string" }, { name: "chainId", type: "uint256" }, { name: "verifyingContract", type: "address" }],
+                             TransferWithAuthorization: [{ name: "from", type: "address" }, { name: "to", type: "address" }, { name: "value", type: "uint256" }, { name: "validAfter", type: "uint256" }, { name: "validBefore", type: "uint256" }, { name: "nonce", type: "bytes32" }] },
+                    primaryType: "TransferWithAuthorization",
+                    domain: { name: req.extra.name, version: req.extra.version, chainId: 8453, verifyingContract: req.asset }, message: auth };
+      return eth.request({ method: "eth_signTypedData_v4", params: [from, JSON.stringify(typed)] }).then(function (sig) {
+        say("Paying and preparing your result...");
+        var pay = btoa(JSON.stringify({ x402Version: 2, accepted: req, payload: { signature: sig, authorization: auth } }));
+        return call({ "PAYMENT-SIGNATURE": pay });
+      });
+    }).then(function (r) {
+      return r.json().then(function (j) {
+        if (r.status !== 200) throw new Error(j.error || ("payment not completed (" + r.status + ")"));
+        busy(false); $("f").hidden = true; say("");
+        $("title").textContent = "Paid: " + p.name;
+        $("lead").textContent = "Done. Save this page or copy what is below now: links and keys are shown once.";
+        if (j.page) item("Your watch", "open its page", j.page);
+        if (j.url) item("Your evidence report", "open the report", j.url);
+        if (j.key) { item("Your API key", j.key, null, "key"); item("How to use it", j.use); }
+        if (p.hook === "required" && j.webhook) item("Alerts go to", j.webhook + " (a test was just sent: " + j.test_delivery + ")");
+        if (j.expires_utc) item("Runs until", j.expires_utc.slice(0, 10));
+        if (j.series) {
+          item("The series", j.series.length + " days and " + (j.events || []).length + " events: download it as JSON",
+               URL.createObjectURL(new Blob([JSON.stringify(j, null, 1)], { type: "application/json" })));
+          $("out").lastChild.lastChild.download = "witnessory-bitcoin-series.json";
+        }
+        if (j.payment && j.payment.transaction) item("Payment", j.payment.transaction, "https://basescan.org/tx/" + j.payment.transaction);
+        if (j.note) item("Note", j.note);
+      });
+    }).catch(function (e) {
+      busy(false);
+      say(e && e.code === 4001 ? "Cancelled in the wallet; nothing was paid." : String((e && e.message) || e).slice(0, 300), true);
     });
-  }).catch(function () { $("lead").textContent = "Checkout could not load. Try again shortly, or write to hello@witnessory.org."; });
+  });
 })();
 </script>
 </body>

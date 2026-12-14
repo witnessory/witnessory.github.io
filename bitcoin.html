@@ -157,14 +157,15 @@ ul { margin: 0; padding-left: 1.2em; display: grid; gap: 8px; }
   <ul>
     <li><strong>Free:</strong> today's figures, the last 30 days and recent events as JSON at
     <code>https://api.witnessory.org/bitcoin</code>, and the whole view at <a href="view.json">view.json</a>.</li>
-    <li><strong>The series, $0.05:</strong> every day since it began, each with the view it came from, at
-    <code>GET https://api.witnessory.org/pay/bitcoin/series</code>.</li>
-    <li><strong>Alerts, $9 for 31 days:</strong> a JSON POST to your webhook the day coins mined in 2009-2010, or
-    untouched 5+ years with a visible key, move: <code>POST https://api.witnessory.org/pay/bitcoin/alerts</code>
-    with <code>{"webhook": "https://..."}</code>.</li>
+    <li><strong>Alerts, $9 for 31 days:</strong> a message in your Slack or Discord, a notification on your phone (an
+    ntfy topic), or a JSON POST to your webhook, the day coins mined in 2009-2010, or untouched 5+ years with a visible
+    key, move. <a href="buy.html?product=bitcoin-alerts">Get the alerts</a>.</li>
+    <li><strong>The series:</strong> every day since it began, each with the view it came from.
+    <a href="buy.html?product=bitcoin-series">Get the series</a> ($0.05 in USDC), or
+    <code>GET https://api.witnessory.org/pay/bitcoin/series</code> for agents.</li>
   </ul>
-  <p>Agents pay per request over HTTP 402 (x402, USDC on Base), with no account; see
-  <a href="services.html">services</a>. People: write to hello@witnessory.org and the series or alerts arrive by reply.</p>
+  <p>Pay with USDC from any wallet, no account and no gas; card payment opens shortly. Agents pay per request over
+  HTTP 402 (x402, USDC on Base); see <a href="services.html">services</a>.</p>
   <p class="note">Data: Witnessory, CC BY 4.0. Neutral: the same figures for everyone, never changed or hidden for money.</p>
 </section>
 </div>
