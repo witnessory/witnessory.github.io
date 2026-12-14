@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src https://cdn.paddle.com 'sha256-BeyjPgDJRRf49SraRSYeSYamIO1NUi3QX9hpsJuCMTc='; style-src 'self' 'unsafe-inline' https://cdn.paddle.com; font-src 'self' https://cdn.paddle.com; img-src 'self' https://*.paddle.com data:; connect-src https://api.witnessory.org https://*.paddle.com; frame-src https://buy.paddle.com https://sandbox-buy.paddle.com; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Buy · Witnessory</title>
+<meta name="description" content="Buy a Witnessory watch, evidence report, API key or Bitcoin exposure alerts. Checkout by Paddle, our merchant of record.">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="../fonts/fonts.css">
+<style>
+:root {
+  --ground: #f3f5f4; --panel: #ffffff; --ink: #15201e; --muted: #5a6966; --rule: #d9e0de;
+  --accent: #1e7566; --accent-soft: #d8ebe6; --zero: #9a3b2e;
+  --display: "Barlow Condensed", "Arial Narrow", "Roboto Condensed", sans-serif;
+  --body: "Source Sans 3", "Segoe UI", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --ground: #0f1615; --panel: #16201e; --ink: #e4ece9; --muted: #93a39f; --rule: #26332f;
+    --accent: #4db5a2; --accent-soft: #1d3a34; --zero: #e08a7a;
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --ground: #0f1615; --panel: #16201e; --ink: #e4ece9; --muted: #93a39f; --rule: #26332f;
+  --accent: #4db5a2; --accent-soft: #1d3a34; --zero: #e08a7a;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--ground); color: var(--ink); font: 17px/1.6 var(--body); }
+a { color: var(--accent); }
+.wrap { max-width: 860px; margin: 0 auto; padding-inline: 20px; padding-block: 28px 64px; display: grid; gap: 34px; }
+h1, h2 { font-family: var(--display); font-weight: 600; letter-spacing: .02em; margin: 0; text-wrap: balance; }
+h1 { font-size: 42px; line-height: 1.05; }
+h2 { font-size: 22px; text-transform: uppercase; letter-spacing: .06em; }
+p, li { max-width: 68ch; }
+p { margin: 0; }
+.label { font-family: var(--display); font-size: 13px; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); }
+header { display: grid; gap: 12px; border-bottom: 1px solid var(--rule); padding-bottom: 22px; }
+header nav { display: flex; gap: 20px; flex-wrap: wrap; font-size: 15px; }
+section { display: grid; gap: 14px; }
+.split { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1px; background: var(--rule); border: 1px solid var(--rule); }
+.split > div { background: var(--panel); padding: 16px 18px; display: grid; gap: 10px; align-content: start; min-width: 0; }
+table { border-collapse: collapse; width: 100%; font-size: 15px; }
+td { padding: 6px 0; border-top: 1px solid var(--rule); vertical-align: baseline; }
+td.n { text-align: right; font: 600 15px/1.4 var(--mono); font-variant-numeric: tabular-nums; white-space: nowrap; padding-left: 12px; }
+td.n.zero { color: var(--zero); }
+tr:first-child td { border-top: 0; }
+.big { font: 600 44px/1 var(--display); }
+.big.zero { color: var(--zero); }
+code { font-family: var(--mono); font-size: .86em; word-break: break-all; }
+ul { margin: 0; padding-left: 1.2em; display: grid; gap: 8px; }
+.muted { color: var(--muted); }
+.note { font-size: 15px; color: var(--muted); }
+form { display: grid; gap: 12px; max-width: 40rem; }
+label { display: grid; gap: 4px; font-size: 15px; }
+textarea, input { font: 15px/1.4 var(--mono); padding: 8px; border: 1px solid var(--rule); background: var(--panel); color: var(--ink); width: 100%; box-sizing: border-box; }
+button { font: 600 16px var(--body); padding: 10px 18px; border: 0; background: var(--accent); color: var(--ground); cursor: pointer; justify-self: start; }
+button:disabled { opacity: .5; cursor: default; }
+.err { color: var(--zero); }
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="label">Witnessory · Buy</div>
+  <h1 id="title">Checkout</h1>
+  <p id="lead">Choose a product on the <a href="services.html">services page</a>.</p>
+</header>
+<section>
+  <form id="f" hidden>
+    <label id="hosts-l" hidden>Hostnames to measure, one per line (<span id="hosts-max"></span>)
+      <textarea id="hosts" rows="6" placeholder="example.org"></textarea></label>
+    <label id="hook-l" hidden><span id="hook-t">Webhook for alerts (https)</span>
+      <input id="hook" type="url" placeholder="https://example.org/hook"></label>
+    <button id="go" type="submit">Continue to payment</button>
+    <p id="msg" class="muted"></p>
+  </form>
+  <p class="note">Payment is handled by Paddle, our merchant of record: Paddle sells, charges any sales tax and sends
+  the invoice. Your result appears on the next page as soon as the payment completes. Refunds within 14 days, no
+  questions. Questions: hello@witnessory.org.</p>
+</section>
+</div>
+<script src="https://cdn.paddle.com/paddle/v2/paddle.js"></script>
+<script>
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  var product = new URLSearchParams(location.search).get("product") || "";
+  var say = function (t, bad) { $("msg").textContent = t; $("msg").className = bad ? "err" : "muted"; };
+  fetch("https://api.witnessory.org/paddle/config").then(function (r) { return r.json(); }).then(function (cfg) {
+    var p = cfg.products && cfg.products[product];
+    if (!p || !cfg.client_token) {
+      $("lead").textContent = "Checkout for this opens soon. To buy now, write to hello@witnessory.org: your key or report arrives by reply.";
+      return;
+    }
+    if (cfg.environment === "sandbox") Paddle.Environment.set("sandbox");
+    Paddle.Initialize({ token: cfg.client_token });
+    $("title").textContent = p.name + ": $" + p.usd;
+    $("lead").textContent = p.hostnames ? "Which public sites should we measure?" : (p.webhook === "required" ? "Where should alerts be sent?" : "Nothing to fill in: continue to payment.");
+    if (p.hostnames) { $("hosts-l").hidden = false; $("hosts-max").textContent = "up to " + p.hostnames; }
+    if (p.webhook !== "no") { $("hook-l").hidden = false; if (p.webhook === "optional") $("hook-t").textContent = "Webhook for alerts (https, optional)"; }
+    $("f").hidden = false;
+    $("f").addEventListener("submit", function (e) {
+      e.preventDefault();
+      $("go").disabled = true; say("Checking...");
+      var body = { product: product };
+      if (p.hostnames) body.hostnames = $("hosts").value.split(/[\s,]+/).filter(Boolean);
+      if ($("hook").value.trim()) body.webhook = $("hook").value.trim();
+      fetch("https://api.witnessory.org/paddle/order", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(body) })
+        .then(function (r) { return r.json().then(function (j) { return [r.ok, j]; }); })
+        .then(function (x) {
+          $("go").disabled = false;
+          if (!x[0]) { say(x[1].error || "That did not work; try again.", true); return; }
+          say("");
+          Paddle.Checkout.open({ items: [{ priceId: x[1].price_id, quantity: 1 }], customData: { order: x[1].order },
+            settings: { displayMode: "overlay", successUrl: "https://witnessory.org/bought.html?order=" + x[1].order + "#" + x[1].token } });
+        }).catch(function () { $("go").disabled = false; say("That did not work; try again in a minute.", true); });
+    });
+  }).catch(function () { $("lead").textContent = "Checkout could not load. Try again shortly, or write to hello@witnessory.org."; });
+})();
+</script>
+</body>
+</html>

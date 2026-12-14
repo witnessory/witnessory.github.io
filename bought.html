@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-Q3wUVOYNvDXC6w82KNntciJAn8oY/34thNwxZcOOUtw='; style-src 'self' 'sha256-3+gwTn2KwV88lzObbBXo4hBB2ainh+Cgo7pTvXCL2PI='; font-src 'self'; img-src 'self'; connect-src https://api.witnessory.org; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Your purchase · Witnessory</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="../fonts/fonts.css">
+<style>
+:root {
+  --ground: #f3f5f4; --panel: #ffffff; --ink: #15201e; --muted: #5a6966; --rule: #d9e0de;
+  --accent: #1e7566; --accent-soft: #d8ebe6; --zero: #9a3b2e;
+  --display: "Barlow Condensed", "Arial Narrow", "Roboto Condensed", sans-serif;
+  --body: "Source Sans 3", "Segoe UI", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --ground: #0f1615; --panel: #16201e; --ink: #e4ece9; --muted: #93a39f; --rule: #26332f;
+    --accent: #4db5a2; --accent-soft: #1d3a34; --zero: #e08a7a;
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --ground: #0f1615; --panel: #16201e; --ink: #e4ece9; --muted: #93a39f; --rule: #26332f;
+  --accent: #4db5a2; --accent-soft: #1d3a34; --zero: #e08a7a;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--ground); color: var(--ink); font: 17px/1.6 var(--body); }
+a { color: var(--accent); }
+.wrap { max-width: 860px; margin: 0 auto; padding-inline: 20px; padding-block: 28px 64px; display: grid; gap: 34px; }
+h1, h2 { font-family: var(--display); font-weight: 600; letter-spacing: .02em; margin: 0; text-wrap: balance; }
+h1 { font-size: 42px; line-height: 1.05; }
+h2 { font-size: 22px; text-transform: uppercase; letter-spacing: .06em; }
+p, li { max-width: 68ch; }
+p { margin: 0; }
+.label { font-family: var(--display); font-size: 13px; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); }
+header { display: grid; gap: 12px; border-bottom: 1px solid var(--rule); padding-bottom: 22px; }
+header nav { display: flex; gap: 20px; flex-wrap: wrap; font-size: 15px; }
+section { display: grid; gap: 14px; }
+.split { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1px; background: var(--rule); border: 1px solid var(--rule); }
+.split > div { background: var(--panel); padding: 16px 18px; display: grid; gap: 10px; align-content: start; min-width: 0; }
+table { border-collapse: collapse; width: 100%; font-size: 15px; }
+td { padding: 6px 0; border-top: 1px solid var(--rule); vertical-align: baseline; }
+td.n { text-align: right; font: 600 15px/1.4 var(--mono); font-variant-numeric: tabular-nums; white-space: nowrap; padding-left: 12px; }
+td.n.zero { color: var(--zero); }
+tr:first-child td { border-top: 0; }
+.big { font: 600 44px/1 var(--display); }
+.big.zero { color: var(--zero); }
+code { font-family: var(--mono); font-size: .86em; word-break: break-all; }
+ul { margin: 0; padding-left: 1.2em; display: grid; gap: 8px; }
+.muted { color: var(--muted); }
+.note { font-size: 15px; color: var(--muted); }
+.key { font: 15px/1.4 var(--mono); word-break: break-all; padding: 8px; border: 1px solid var(--rule); background: var(--panel); }
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="label">Witnessory · Your purchase</div>
+  <h1 id="title">Thank you</h1>
+  <p id="lead">Waiting for the payment to complete...</p>
+</header>
+<section>
+  <ul id="out"></ul>
+  <p class="note">Bookmark this page: it is the only way back to your result, and it works only with the code after
+  the # in its address. Questions, quoting order <code id="oid"></code>: hello@witnessory.org.</p>
+</section>
+</div>
+<script>
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  var order = new URLSearchParams(location.search).get("order") || "", token = location.hash.slice(1);
+  $("oid").textContent = order;
+  var item = function (label, text, href, cls) {
+    var li = document.createElement("li"), b = document.createElement("strong");
+    b.textContent = label + ": "; li.appendChild(b);
+    var v = document.createElement(href ? "a" : "span");
+    v.textContent = text; if (href) v.href = href; if (cls) v.className = cls;
+    li.appendChild(v); $("out").appendChild(li);
+  };
+  var show = function (o) {
+    var r = o.result || {};
+    $("title").textContent = o.name;
+    $("lead").textContent = "Done. Here is what you bought.";
+    if (r.page) item("Your watch", "open its page", r.page);
+    if (r.url) item("Your evidence report", "open the report", r.url);
+    if (r.key) { item("Your API key", r.key, null, "key"); item("How to use it", r.use); }
+    if (r.webhook && o.product === "bitcoin-alerts") item("Alerts go to", r.webhook + " (a test was just sent: " + r.test_delivery + ")");
+    if (r.expires_utc) item("Runs until", r.expires_utc.slice(0, 10));
+    if (o.product === "bitcoin-series") item("The series, as JSON", "open it (updated hourly, for 31 days)",
+      "https://api.witnessory.org/paddle/order/" + order + "?token=" + encodeURIComponent(token));
+    if (r.note) item("Note", r.note);
+  };
+  var tries = 0;
+  var poll = function () {
+    if (!order || !token) { $("lead").textContent = "This page needs the full address you were sent to after paying."; return; }
+    fetch("https://api.witnessory.org/paddle/order/" + encodeURIComponent(order) + "?token=" + encodeURIComponent(token))
+      .then(function (r) { return r.json(); }).then(function (o) {
+        if (o.state === "fulfilled") return show(o);
+        if (o.state === "attention" || o.error) { $("lead").textContent = o.note || "We could not find this order. Write to hello@witnessory.org."; return; }
+        if (++tries < 60) setTimeout(poll, 3000);
+        else $("lead").textContent = "The payment has not completed yet. Reload this page in a few minutes.";
+      }).catch(function () { if (++tries < 60) setTimeout(poll, 3000); });
+  };
+  poll();
+})();
+</script>
+</body>
+</html>
