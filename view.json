@@ -9,6 +9,14 @@
    "subject": "post-quantum encrypted DNS"
   },
   {
+   "detail": "issued by DigiCert Inc here; by Amazon at the other vantages",
+   "kind": "issuer_differs",
+   "layer": "interception",
+   "probe_id": "probe-4",
+   "severity": "notice",
+   "subject": "www.amazon.com"
+  },
+  {
    "detail": "a request it sealed did not come from the network it claimed (the networks are withheld)",
    "kind": "network_claim_mismatch",
    "probe_id": "probe-3",
@@ -1177,7 +1185,16 @@
      "networks": 4
     }
    },
-   "issuer_seen_at_one_vantage_only": [],
+   "issuer_seen_at_one_vantage_only": [
+    {
+     "elsewhere": [
+      "Amazon"
+     ],
+     "issuer_o": "DigiCert Inc",
+     "probe_id": "probe-4",
+     "site": "www.amazon.com"
+    }
+   ],
    "probes": [
     {
      "canary_suspect_share": 0.0,
@@ -1229,7 +1246,7 @@
      "coverage": {
       "observed": 30
      },
-     "created_utc": "2026-12-13",
+     "created_utc": "2026-12-14",
      "eligible": true,
      "issuer_by_site": {
       "european-union.europa.eu": "Amazon",
@@ -1239,7 +1256,7 @@
       "pypi.org": "GlobalSign nv-sa",
       "signal.org": "Google Trust Services",
       "telegram.org": "GoDaddy.com",
-      "www.amazon.com": "DigiCert Inc",
+      "www.amazon.com": "Amazon",
       "www.apple.com": "Apple Inc.",
       "www.bbc.co.uk": "GlobalSign nv-sa",
       "www.cloudflare.com": "Google Trust Services",
@@ -10133,7 +10150,7 @@
    "ff03b69d21153fc2f3bc223b5478b074b57ccfe1784a893f59eef543a4192ed0"
   ],
   "anchors_verified": false,
-  "as_of_utc": "2026-12-14T04:10:31Z",
+  "as_of_utc": "2026-12-14T05:01:06Z",
   "min_age_days": 0,
   "window_days": {
    "attest": 14,
@@ -10184,9 +10201,9 @@
   },
   {
    "age_days": 75,
-   "bundles": 876,
+   "bundles": 878,
    "contribution": {
-    "bundles_ok": 870,
+    "bundles_ok": 872,
     "days_active": 76,
     "layers": 18
    },
@@ -10223,7 +10240,7 @@
    "probe_id": "probe-4"
   },
   {
-   "age_days": 74,
+   "age_days": 75,
    "bundles": 616,
    "contribution": {
     "bundles_ok": 603,
@@ -10253,7 +10270,7 @@
    "probe and bundle IDs (probes are numbered instead), times finer than a day, and the names of the GNSS control regions"
   ]
  },
- "published_sha256": "9a12d632cd96d85be75b40e70db5d1112c9bf1bb04e6abf9a4abb2d0ba80c522",
+ "published_sha256": "c775211335401d9354f6c001b5ef069314d1a0cb7d0c40f4fe8ca9f86fe9a211",
  "rejections": [
   {
    "kind": "bundle",
@@ -11378,5 +11395,5 @@
  ],
  "rules_version": "34",
  "type": "nullius.view",
- "view_sha256": "72e1dd9c97411be8c5d4abb0530e78e4f5a4fc7e9760757bd77076d31bb12ecc"
+ "view_sha256": "c519c34c3953e11c86c6a2b3f016ea569791fc47b02bdef9a565102c9b565a13"
 }
