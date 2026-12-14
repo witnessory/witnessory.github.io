@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'sha256-wjCEa7nc9UYdnXp+FRYefo0QffGNpw9KXADt7Xmnhbs='; font-src 'self'; img-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Key exchange keeps moving, signatures have not started · Witnessory</title>
+<meta name="description" content="November 2026: 61% of top sites negotiate post-quantum key exchange, up from 59% in October; 0% of certificates, DNSSEC zones, DKIM keys and RPKI objects are signed post-quantum. New this month: the quantum-threat record.">
+<meta property="og:title" content="Post-quantum key exchange is at 61%. Post-quantum signatures are still at 0%.">
+<meta property="og:description" content="What Witnessory measured in November 2026: the web, SSH, mail, DNS, routing and software updates, and how far quantum computers and Bitcoin's exposed coins stand.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://witnessory.org/reports/2026-11.html">
+<meta property="og:image" content="https://witnessory.org/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@witnessory">
+<link rel="stylesheet" href="../fonts/fonts.css">
+<style>
+:root {
+  --ground: #f3f5f4; --panel: #ffffff; --ink: #15201e; --muted: #5a6966; --rule: #d9e0de;
+  --accent: #1e7566; --accent-soft: #d8ebe6; --zero: #9a3b2e;
+  --display: "Barlow Condensed", "Arial Narrow", "Roboto Condensed", sans-serif;
+  --body: "Source Sans 3", "Segoe UI", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --ground: #0f1615; --panel: #16201e; --ink: #e4ece9; --muted: #93a39f; --rule: #26332f;
+    --accent: #4db5a2; --accent-soft: #1d3a34; --zero: #e08a7a;
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --ground: #0f1615; --panel: #16201e; --ink: #e4ece9; --muted: #93a39f; --rule: #26332f;
+  --accent: #4db5a2; --accent-soft: #1d3a34; --zero: #e08a7a;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--ground); color: var(--ink); font: 17px/1.6 var(--body); }
+a { color: var(--accent); }
+.wrap { max-width: 860px; margin: 0 auto; padding-inline: 20px; padding-block: 28px 64px; display: grid; gap: 34px; }
+h1, h2 { font-family: var(--display); font-weight: 600; letter-spacing: .02em; margin: 0; text-wrap: balance; }
+h1 { font-size: 42px; line-height: 1.05; }
+h2 { font-size: 22px; text-transform: uppercase; letter-spacing: .06em; }
+p, li { max-width: 68ch; }
+p { margin: 0; }
+.label { font-family: var(--display); font-size: 13px; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); }
+header { display: grid; gap: 12px; border-bottom: 1px solid var(--rule); padding-bottom: 22px; }
+header nav { display: flex; gap: 20px; flex-wrap: wrap; font-size: 15px; }
+section { display: grid; gap: 14px; }
+.split { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1px; background: var(--rule); border: 1px solid var(--rule); }
+.split > div { background: var(--panel); padding: 16px 18px; display: grid; gap: 10px; align-content: start; min-width: 0; }
+table { border-collapse: collapse; width: 100%; font-size: 15px; }
+td { padding: 6px 0; border-top: 1px solid var(--rule); vertical-align: baseline; }
+td.n { text-align: right; font: 600 15px/1.4 var(--mono); font-variant-numeric: tabular-nums; white-space: nowrap; padding-left: 12px; }
+td.n.zero { color: var(--zero); }
+tr:first-child td { border-top: 0; }
+.big { font: 600 44px/1 var(--display); }
+.big.zero { color: var(--zero); }
+code { font-family: var(--mono); font-size: .86em; word-break: break-all; }
+ul { margin: 0; padding-left: 1.2em; display: grid; gap: 8px; }
+.muted { color: var(--muted); }
+.note { font-size: 15px; color: var(--muted); }
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="label">Witnessory · November 2026</div>
+  <h1>Post-quantum key exchange is at 61%. Post-quantum signatures are still at 0%.</h1>
+  <p>A month on, the split from October holds and widens a little. Key exchange, which protects today's traffic
+  from being recorded and decrypted later, kept spreading through ordinary software updates. Signatures, which
+  prove who you are talking to, have not moved anywhere we measure. New this month: the same signed record now
+  tracks the other side of the race, how capable quantum computers are and how much bitcoin already sits behind
+  a visible public key.</p>
+  <nav><a href="../">The live view</a><a href="./">All reports</a><a href="https://check.witnessory.org/">Check a site</a><a href="../probe.html">Run a probe</a></nav>
+</header>
+
+<section>
+  <div class="split">
+    <div>
+      <div class="label">Key exchange: protects today's traffic</div>
+      <div class="big">61%</div>
+      <table>
+        <tr><td>Top 10,000 websites negotiating it with a browser-grade client</td><td class="n">61.2%</td></tr>
+        <tr><td>SSH servers on those domains offering it</td><td class="n">52.1%</td></tr>
+        <tr><td>Mail servers of the top 1,000 sites, after STARTTLS</td><td class="n">44.6%</td></tr>
+        <tr><td>Public encrypted DNS resolvers on our list</td><td class="n">5 of 13</td></tr>
+      </table>
+    </div>
+    <div>
+      <div class="label">Signatures: protect who you are talking to</div>
+      <div class="big zero">0%</div>
+      <table>
+        <tr><td>Certificates in Certificate Transparency logs, post-quantum key or signature</td><td class="n zero">0</td></tr>
+        <tr><td>DNSSEC-signed domains in the top 10,000 using a post-quantum algorithm</td><td class="n zero">0</td></tr>
+        <tr><td>DKIM keys of the top 1,000 sites that are post-quantum</td><td class="n zero">0</td></tr>
+        <tr><td>Routing security (RPKI) objects signed post-quantum, of about 410,000 to 530,000 fetched</td><td class="n zero">0</td></tr>
+      </table>
+    </div>
+  </div>
+  <p class="note">Medians across networks, one network one vote; ranges are given below where they matter.
+  View <code>284d2409e11a</code>, as of the end of 30 November 2026.</p>
+</section>
+
+<section>
+  <h2>What moved since October</h2>
+  <ul>
+    <li><strong>The web gained two points.</strong> 61.2% of the top 10,000 websites now negotiate post-quantum key
+    exchange, against 58.9% in October's edition. All four networks read between 61.0% and 61.6%, so the rise is
+    not one network pulling the median. 61.6% would negotiate it if asked; nearly every server that supports it
+    already uses it.</li>
+    <li><strong>SSH edged up, and the standardized algorithm with it.</strong> 52.1% of SSH servers offer a
+    post-quantum hybrid (50.2% to 55.3% across four networks), from 51.3%. ML-KEM, the standardized one, is offered
+    by 16.6% (15.0% to 18.3%), from 16.2%; most servers still lead with sntrup761, which OpenSSH shipped first.</li>
+    <li><strong>Mail held level.</strong> 44.6% of the top 1,000 sites' primary mail servers negotiate post-quantum
+    key exchange after STARTTLS (42.2% and 47.0% on the two networks where port 25 was reachable), against 45.1%:
+    a difference within the spread between those two networks.</li>
+    <li><strong>Signatures did not move.</strong> Still none of the certificates sampled, DNSSEC zones, DKIM keys
+    or RPKI objects. Encrypted Client Hello is published by 5.4% of the top sites, and none of those keys is
+    post-quantum.</li>
+  </ul>
+  <p class="note">One month is a reading, not a trend. October was measured from five networks and November from
+  four, and every past month can be recomputed from the same signed readings to check like against like.</p>
+</section>
+
+<section>
+  <h2>New: the quantum-threat record</h2>
+  <p>Whether the 0% matters depends on how soon a quantum computer could forge or break what those signatures
+  protect, and on how much is already exposed when it can. Both are now measured by the same signed method, not
+  taken from anyone's announcement.</p>
+  <div class="split">
+    <div>
+      <div class="label">Capability: what the machines can do</div>
+      <div class="big">4.9&times;</div>
+      <table>
+        <tr><td>Best two-qubit error rate measured on the cloud quantum processors a free account can reach (best of 3)</td><td class="n">0.49%</td></tr>
+        <tr><td>How far that is above the 0.1% a published estimate for breaking RSA-2048 assumes</td><td class="n">4.9&times;</td></tr>
+        <tr><td>Qubits on that machine, against the roughly one million the same estimate needs</td><td class="n">1 in 6,410</td></tr>
+      </table>
+    </div>
+    <div>
+      <div class="label">Exposure: what is already open</div>
+      <div class="big">35.4%</div>
+      <table>
+        <tr><td>Bitcoin in outputs whose public key is visible by their type</td><td class="n">9.6%</td></tr>
+        <tr><td>Bitcoin behind keys already revealed by an earlier spend (a lower bound)</td><td class="n">25.8%</td></tr>
+        <tr><td>Exposed in total, either way</td><td class="n">35.4%</td></tr>
+      </table>
+    </div>
+  </div>
+  <p>Exposure is still being created. On the last day of November, 21.7% of the value of new outputs was created in
+  a form that shows its public key, and 71.3% was paid to keys already revealed in an earlier block. One day, read
+  from one full node, moves a lot from day to day; it is here because the habit it shows is what turns a future
+  machine into an immediate threat.</p>
+  <p class="note">The estimate is Gidney (2025), <em>How to factor 2048 bit RSA integers with less than a million
+  noisy qubits</em>. Error rate and qubits are measured from one network so far; the Bitcoin figures come from one
+  full node's census of every unspent output, and a second, independent node will check them.</p>
+</section>
+
+<section>
+  <h2>What the record caught first</h2>
+  <p>A milestone is the first time the record saw an event; the signed readings that show it stay in the record.</p>
+  <ul>
+    <li><strong>13 November: 100 bitcoin from 2010 moved.</strong> Two 50-bitcoin block rewards mined in 2010
+    (blocks 78,671 and 80,723), paid straight to a public key as all early rewards were, were spent in blocks
+    975,628 and 975,629. Coins of that era are the ones a quantum computer could take first, because their keys
+    have always been public. The record does not say who moved them, only that they moved.</li>
+    <li><strong>15 October: coins untouched for five years or more, with a visible key, moved</strong>
+    (42 inputs, 0.0042 bitcoin in all).</li>
+    <li><strong>14 October: outputs paid to witness version 12</strong>, a Bitcoin script version not yet defined
+    and reserved for future upgrades, such as a post-quantum output type. Both were dust-sized (546 satoshis).</li>
+    <li><strong>30 September: a software update channel began signing with ML-DSA-87</strong>, alongside RSA. It is
+    still the only one: 1 of 16 channels watched, while 13 sign with RSA-4096.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>The trust machinery held</h2>
+  <ul>
+    <li><strong>Transparency logs</strong> for certificates, software signing and the Go checksum database: every
+    head checked against the log's key and proven to extend the last, 489 heads across probes, six logs compared
+    between probes. No rewritten history and no split views.</li>
+    <li><strong>Certificate timestamps kept:</strong> every SCT past its 24-hour merge delay was proven included in
+    its log, on all three networks that checked.</li>
+    <li><strong>No TLS interception</strong> was seen at any probe: canary sites showed the same certificate the
+    public web gets.</li>
+    <li><strong>Tor:</strong> all 8 directory-authority signatures on the consensus verified against keys pinned
+    from Tor's source, over about 9,600 relays.</li>
+    <li><strong>Time:</strong> no public time server was provably wrong beyond what the network can explain, and
+    78.3% of national laboratories kept within 100 ns of UTC (BIPM Circular T 465).</li>
+  </ul>
+</section>
+
+<section>
+  <h2>How this was measured</h2>
+  <ul>
+    <li><strong>Four probes on four networks</strong>, residential and data-centre. Each probe signs every reading
+    twice (Ed25519 and ML-DSA-65) and chains it to the one before; the chain is anchored in Bitcoin with
+    OpenTimestamps, so no reading can be changed or back-dated without it showing. Every probe was past the 30
+    days after which it carries full weight.</li>
+    <li><strong>Every figure here is read from one view</strong>, a deterministic computation over the readings,
+    named by its hash: <code>284d2409e11a9331837dbb849d6550d7fc767c435a35c0eb8f91fc427c5d56dd</code>, as of
+    2026-11-30 23:59:59 UTC. <a href="view-2026-11.json">This view is published</a> as it was computed, with
+    where each probe runs withheld.</li>
+    <li><strong>Rates are of what answered.</strong> Sites that time out or refuse are counted apart, not as
+    failures.</li>
+    <li><strong>One notice</strong> in this view concerns a probe itself: for part of the month its requests
+    arrived from a different network than its readings named, because the machine changed networks. That check
+    exists so that no probe can quietly misstate where it measures from.</li>
+  </ul>
+  <p class="note">Four networks is a thin basis. The ranges will move as probes on more networks join, and
+  interception and downgrades are most likely where there are no probes yet.</p>
+</section>
+
+<section>
+  <h2>Add a network</h2>
+  <p>The view is only as wide as the networks it is measured from. A probe takes a few minutes to install, measures
+  only public servers' handshakes, and never reports where it runs beyond its network and country:
+  <a href="../probe.html">run a probe</a>. To see where your own site stands, <a href="https://check.witnessory.org/">check it</a>.</p>
+  <p class="note">Data: Witnessory, CC BY 4.0. Corrections and questions: hello@witnessory.org.</p>
+</section>
+</div>
+</body>
+</html>
