@@ -24,9 +24,9 @@
    "subject": "a probe's network"
   }
  ],
- "evidence_withheld": 16,
+ "evidence_withheld": 15,
  "inputs": {
-  "bundles_used": 65
+  "bundles_used": 64
  },
  "layers": {
   "attestation": {
@@ -1457,8 +1457,8 @@
      "max": 0.0,
      "median": 0.0,
      "min": 0.0,
-     "n": 3,
-     "networks": 3
+     "n": 2,
+     "networks": 2
     },
     "starttls_pq_rate": {
      "max": 0.470037,
@@ -1509,24 +1509,6 @@
      "network_attested": true,
      "port_25_blocked": null,
      "probe_id": "probe-2",
-     "starttls_pq_rate": null,
-     "starttls_rate": null
-    },
-    {
-     "created_utc": "2026-10-31",
-     "dkim_by_algorithm": {
-      "RSA-1024": 375,
-      "RSA-2048": 344,
-      "RSA-4096": 1,
-      "RSA-512": 1,
-      "RSA-768": 10,
-      "RSA-unparsed": 3
-     },
-     "dkim_pq_rate": 0.0,
-     "eligible": true,
-     "network_attested": true,
-     "port_25_blocked": null,
-     "probe_id": "probe-4",
      "starttls_pq_rate": null,
      "starttls_rate": null
     }
@@ -10635,7 +10617,7 @@
    "ff03b69d21153fc2f3bc223b5478b074b57ccfe1784a893f59eef543a4192ed0"
   ],
   "anchors_verified": false,
-  "as_of_utc": "2026-12-15T08:42:41Z",
+  "as_of_utc": "2026-12-15T11:31:35Z",
   "min_age_days": 0,
   "window_days": {
    "attest": 14,
@@ -10666,9 +10648,9 @@
  "probes": [
   {
    "age_days": 76,
-   "bundles": 997,
+   "bundles": 998,
    "contribution": {
-    "bundles_ok": 974,
+    "bundles_ok": 975,
     "days_active": 77,
     "layers": 21
    },
@@ -10705,7 +10687,7 @@
    "probe_id": "probe-2"
   },
   {
-   "age_days": 75,
+   "age_days": 76,
    "bundles": 502,
    "contribution": {
     "bundles_ok": 479,
@@ -10747,7 +10729,7 @@
  ],
  "protocol": 3,
  "published": {
-  "countries": 4,
+  "countries": 3,
   "networks": 4,
   "probes": 4,
   "withheld": [
@@ -10755,7 +10737,7 @@
    "probe and bundle IDs (probes are numbered instead), times finer than a day, and the names of the GNSS control regions"
   ]
  },
- "published_sha256": "dcfbdbf27afbb84e14d00783f4c7432253fb38100be9ceb894019d94c07f6f4f",
+ "published_sha256": "7f1666f82277e5512b56d4e4f334a2e773a7492c7f7bae3caa4246b667b5127e",
  "rejections": [
   {
    "kind": "bundle",
@@ -11339,6 +11321,11 @@
   },
   {
    "kind": "bundle",
+   "probe_id": "probe-1",
+   "reason": "vantage changed during run"
+  },
+  {
+   "kind": "bundle",
    "probe_id": "probe-4",
    "reason": "vantage changed during run"
   },
@@ -11905,5 +11892,5 @@
  ],
  "rules_version": "34",
  "type": "nullius.view",
- "view_sha256": "002e55767966248d1fcb94c976800ffffb8c288bd408e8a93f9d77c16893d26e"
+ "view_sha256": "d027027716d9251a2f10005424595da1343dd0e811b028024954a8505c8a092e"
 }
