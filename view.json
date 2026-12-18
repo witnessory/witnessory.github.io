@@ -1,14 +1,6 @@
 {
  "alerts": [
   {
-   "detail": "0.462 on 2026-12-04 to 0.385 on 2026-12-11",
-   "kind": "drop",
-   "layer": "dns",
-   "probe_id": "probe-3",
-   "severity": "warning",
-   "subject": "post-quantum encrypted DNS"
-  },
-  {
    "detail": "issued by DigiCert Inc here; by Amazon at the other vantages",
    "kind": "issuer_differs",
    "layer": "interception",
@@ -24,10 +16,10 @@
    "subject": "a probe's network"
   },
   {
-   "detail": "0.583 against a median of 0.442 across 4 probes",
+   "detail": "0.385 against a median of 0.542 across 4 probes",
    "kind": "vantage_deviation",
    "layer": "dns",
-   "probe_id": "probe-4",
+   "probe_id": "probe-2",
    "severity": "notice",
    "subject": "post-quantum encrypted DNS"
   }
@@ -86,28 +78,28 @@
     },
     "ech_publish_rate": {
      "max": 0.07676,
-     "median": 0.054061,
-     "min": 0.053959,
+     "median": 0.054001,
+     "min": 0.053928,
      "n": 4,
      "networks": 4
     },
     "encrypted_pq_rate": {
      "max": 0.583333,
-     "median": 0.44230749999999996,
+     "median": 0.5416665,
      "min": 0.384615,
      "n": 4,
      "networks": 4
     },
     "encrypted_resolver_rate": {
      "max": 1.0,
-     "median": 0.9615385000000001,
+     "median": 0.923077,
      "min": 0.923077,
      "n": 4,
      "networks": 4
     },
     "https_rr_rate": {
      "max": 0.24409,
-     "median": 0.19795249999999998,
+     "median": 0.198216,
      "min": 0.197781,
      "n": 4,
      "networks": 4
@@ -148,13 +140,13 @@
      "probe_id": "probe-4"
     },
     {
-     "created_utc": "2026-12-11",
+     "created_utc": "2026-12-18",
      "ech_pq_kem_rate": 0.0,
-     "ech_publish_rate": 0.054079,
+     "ech_publish_rate": 0.053928,
      "eligible": true,
-     "encrypted_pq_rate": 0.384615,
-     "encrypted_resolver_rate": 1.0,
-     "https_rr_rate": 0.19812,
+     "encrypted_pq_rate": 0.583333,
+     "encrypted_resolver_rate": 0.923077,
+     "https_rr_rate": 0.198647,
      "network_attested": false,
      "probe_id": "probe-3"
     }
@@ -10685,7 +10677,7 @@
    "ff03b69d21153fc2f3bc223b5478b074b57ccfe1784a893f59eef543a4192ed0"
   ],
   "anchors_verified": false,
-  "as_of_utc": "2026-12-18T04:43:37Z",
+  "as_of_utc": "2026-12-18T05:41:49Z",
   "min_age_days": 0,
   "window_days": {
    "attest": 14,
@@ -10775,10 +10767,10 @@
    "probe_id": "probe-4"
   },
   {
-   "age_days": 78,
-   "bundles": 660,
+   "age_days": 79,
+   "bundles": 661,
    "contribution": {
-    "bundles_ok": 647,
+    "bundles_ok": 648,
     "days_active": 74,
     "layers": 16
    },
@@ -10805,7 +10797,7 @@
    "probe and bundle IDs (probes are numbered instead), times finer than a day, and the names of the GNSS control regions"
   ]
  },
- "published_sha256": "e75e974db9078cd2d5abcad0c74096c29d74f37b6b4b31a9eeb46088e657caa3",
+ "published_sha256": "55d3f3e092c814ba1468b1e531fa95bd3f3be25b05c95c272aa435ec7cba9e68",
  "rejections": [
   {
    "kind": "bundle",
@@ -12000,5 +11992,5 @@
  ],
  "rules_version": "34",
  "type": "nullius.view",
- "view_sha256": "d0308d25d136dc0b76f6a5338f61b513861194228e55b3c052e2dcb9cac668d7"
+ "view_sha256": "3cfff66d088af9150bed56eabe0ab47138c7923470ea23108871e13a544d8ebe"
 }
