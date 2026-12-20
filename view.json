@@ -14,14 +14,6 @@
    "probe_id": "probe-3",
    "severity": "notice",
    "subject": "a probe's network"
-  },
-  {
-   "detail": "0.385 against a median of 0.542 across 4 probes",
-   "kind": "vantage_deviation",
-   "layer": "dns",
-   "probe_id": "probe-2",
-   "severity": "notice",
-   "subject": "post-quantum encrypted DNS"
   }
  ],
  "evidence_withheld": 15,
@@ -78,7 +70,7 @@
     },
     "ech_publish_rate": {
      "max": 0.07676,
-     "median": 0.054001,
+     "median": 0.054046,
      "min": 0.053928,
      "n": 4,
      "networks": 4
@@ -86,12 +78,12 @@
     "encrypted_pq_rate": {
      "max": 0.583333,
      "median": 0.5416665,
-     "min": 0.384615,
+     "min": 0.5,
      "n": 4,
      "networks": 4
     },
     "encrypted_resolver_rate": {
-     "max": 1.0,
+     "max": 0.923077,
      "median": 0.923077,
      "min": 0.923077,
      "n": 4,
@@ -99,8 +91,8 @@
     },
     "https_rr_rate": {
      "max": 0.24409,
-     "median": 0.198216,
-     "min": 0.197781,
+     "median": 0.19859749999999998,
+     "min": 0.197785,
      "n": 4,
      "networks": 4
     }
@@ -118,13 +110,13 @@
      "probe_id": "probe-1"
     },
     {
-     "created_utc": "2026-12-13",
+     "created_utc": "2026-12-20",
      "ech_pq_kem_rate": 0.0,
-     "ech_publish_rate": 0.053959,
+     "ech_publish_rate": 0.054049,
      "eligible": true,
-     "encrypted_pq_rate": 0.384615,
-     "encrypted_resolver_rate": 1.0,
-     "https_rr_rate": 0.197781,
+     "encrypted_pq_rate": 0.5,
+     "encrypted_resolver_rate": 0.923077,
+     "https_rr_rate": 0.198548,
      "network_attested": true,
      "probe_id": "probe-2"
     },
@@ -7814,8 +7806,8 @@
    "headline": {
     "detection_floor_s": {
      "max": 0.30079853534698486,
-     "median": 0.18901735544204712,
-     "min": 0.09771764278411865,
+     "median": 0.15965592861175537,
+     "min": 0.05187803506851196,
      "n": 4,
      "networks": 4
     },
@@ -7857,8 +7849,8 @@
      "stepped_servers": []
     },
     {
-     "created_utc": "2026-12-19",
-     "detection_floor_s": 0.15644049644470215,
+     "created_utc": "2026-12-20",
+     "detection_floor_s": 0.05187803506851196,
      "eligible": true,
      "inconsistent_servers": [],
      "inconsistent_share": 0.0,
@@ -7866,7 +7858,7 @@
      "nts_support_rate": 0.5,
      "probe_id": "probe-2",
      "reference_spread_provable": false,
-     "reference_spread_s": 0.01882457733154297,
+     "reference_spread_s": 0.010438799858093262,
      "step_share": 0.0,
      "stepped_servers": []
     },
@@ -7902,7 +7894,7 @@
    "reference_spread_s": {
     "all": {
      "max": 0.05849575996398926,
-     "median": 0.014014601707458496,
+     "median": 0.009821712970733643,
      "min": 0.0,
      "n": 4,
      "networks": 4
@@ -10606,7 +10598,7 @@
    "ff03b69d21153fc2f3bc223b5478b074b57ccfe1784a893f59eef543a4192ed0"
   ],
   "anchors_verified": false,
-  "as_of_utc": "2026-12-20T17:31:42Z",
+  "as_of_utc": "2026-12-20T20:04:43Z",
   "min_age_days": 0,
   "window_days": {
    "attest": 14,
@@ -10657,9 +10649,9 @@
   },
   {
    "age_days": 81,
-   "bundles": 944,
+   "bundles": 946,
    "contribution": {
-    "bundles_ok": 938,
+    "bundles_ok": 940,
     "days_active": 82,
     "layers": 18
    },
@@ -10726,7 +10718,7 @@
    "probe and bundle IDs (probes are numbered instead), times finer than a day, and the names of the GNSS control regions"
   ]
  },
- "published_sha256": "a726cd0735a74a357cab05666ec648b49e594f3d36ff0f10472f51997725b7db",
+ "published_sha256": "f76f836faa5b66fb4a56105d0f6ddc70dbae7a33ca4cfe935c9760a227481c98",
  "rejections": [
   {
    "kind": "bundle",
@@ -11961,5 +11953,5 @@
  ],
  "rules_version": "34",
  "type": "nullius.view",
- "view_sha256": "db8d8d292c418d61fe1e95ceb3b81d695547d985963c359ada6e756eb4b80012"
+ "view_sha256": "a184f80484cf145294d9c9c37f79e5625699d3a9e435983d2c5b90cf7b90b8ec"
 }
