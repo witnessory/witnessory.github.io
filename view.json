@@ -1,6 +1,14 @@
 {
  "alerts": [
   {
+   "detail": "issued by DigiCert Inc here; by Amazon at the other vantages",
+   "kind": "issuer_differs",
+   "layer": "interception",
+   "probe_id": "probe-2",
+   "severity": "notice",
+   "subject": "www.amazon.com"
+  },
+  {
    "detail": "a request it sealed did not come from the network it claimed (the networks are withheld)",
    "kind": "network_claim_mismatch",
    "probe_id": "probe-3",
@@ -194,30 +202,30 @@
    "early_coinbase_p2pk_spends": [],
    "headline": {
     "dormant_exposed_spent_sats": {
-     "max": 0,
-     "median": 0,
-     "min": 0,
+     "max": 5889967,
+     "median": 5889967,
+     "min": 5889967,
      "n": 1,
      "networks": 1
     },
     "dormant_hash_protected_sats": {
-     "max": 209667097023,
-     "median": 209667097023,
-     "min": 209667097023,
+     "max": 54098559783,
+     "median": 54098559783,
+     "min": 54098559783,
      "n": 1,
      "networks": 1
     },
     "dormant_revealed_sats": {
-     "max": 38463465923,
-     "median": 38463465923,
-     "min": 38463465923,
+     "max": 17584013695,
+     "median": 17584013695,
+     "min": 17584013695,
      "n": 1,
      "networks": 1
     },
     "witness_v2_plus_outputs": {
-     "max": 9,
-     "median": 9,
-     "min": 9,
+     "max": 8,
+     "median": 8,
+     "min": 8,
      "n": 1,
      "networks": 1
     }
@@ -225,128 +233,120 @@
    "probes": [
     {
      "continues_previous": true,
-     "created_utc": "2026-12-26",
-     "dormant_exposed_inputs": 0,
-     "dormant_exposed_spent_sats": 0,
-     "dormant_hash_protected_sats": 209667097023,
-     "dormant_revealed_sats": 38463465923,
+     "created_utc": "2026-12-27",
+     "dormant_exposed_inputs": 6,
+     "dormant_exposed_spent_sats": 5889967,
+     "dormant_hash_protected_sats": 54098559783,
+     "dormant_revealed_sats": 17584013695,
      "early_coinbase_p2pk_spends": [],
      "eligible": true,
-     "from_height": 981554,
+     "from_height": 981697,
      "gap_before": null,
      "network_attested": true,
      "probe_id": "probe-1",
-     "to_height": 981696,
+     "to_height": 981867,
      "witness_v2_plus_list": [
       {
-       "height": 981651,
-       "program_bytes": 36,
-       "sats": 546,
-       "txid": "9dbd940c0450dd05bc60a9a56d6256fb550404217d3eab36bfac4c9b3081a8e0",
-       "version": 12,
-       "vout": 1
-      },
-      {
-       "height": 981651,
-       "program_bytes": 38,
-       "sats": 546,
-       "txid": "7e391989b8ac255a34cf4e30fdcafad99fcecc385cda41fbcce1057df5737b05",
-       "version": 12,
-       "vout": 1
-      },
-      {
-       "height": 981659,
-       "program_bytes": 33,
-       "sats": 546,
-       "txid": "1eadd1d2b67d119b57275c8b69ee90c2bdb0aa476903b76ae9a51e06d58a8d3c",
-       "version": 12,
-       "vout": 1
-      },
-      {
-       "height": 981662,
-       "program_bytes": 30,
-       "sats": 546,
-       "txid": "30cc300501af80c40333bf355627a0d81dcacf5aee3f08a72dd2fe8cae032dd6",
-       "version": 12,
-       "vout": 1
-      },
-      {
-       "height": 981669,
-       "program_bytes": 18,
-       "sats": 546,
-       "txid": "b3041723cc117addae91db6d1bbee7c0b16362899cb15911b8243687cc046748",
-       "version": 12,
-       "vout": 1
-      },
-      {
-       "height": 981669,
-       "program_bytes": 33,
-       "sats": 546,
-       "txid": "581d7e43b925b861222687a1659ecb6b6315a1f1833362be3a966ef1f6607314",
-       "version": 12,
-       "vout": 1
-      },
-      {
-       "height": 981670,
-       "program_bytes": 28,
-       "sats": 546,
-       "txid": "69b405f80cf40e1b1b03debf637530526c87c2e09f463674ad47d611b0c3c5f4",
-       "version": 12,
-       "vout": 1
-      },
-      {
-       "height": 981671,
-       "program_bytes": 17,
-       "sats": 546,
-       "txid": "9ccd2f70cf006ab6adbb9e0f1984c4500f7cfe02590950fa39db8c8df7bacfb4",
-       "version": 12,
-       "vout": 1
-      },
-      {
-       "height": 981696,
+       "height": 981699,
        "program_bytes": 35,
        "sats": 546,
-       "txid": "110da36de0e054d2d27dc943e633922e7d4620c457e11f9c145d24c2c35a1180",
+       "txid": "c1002d244d2a3c2784d0f311bb322b24b6723ff1bb6d5d09a3e2b71d830d5f05",
        "version": 12,
-       "vout": 4
+       "vout": 10
+      },
+      {
+       "height": 981700,
+       "program_bytes": 34,
+       "sats": 546,
+       "txid": "79b3547e85150c9fd6b2c534263288d0cd80dfe2555e1a3f41d80b6945b62bd1",
+       "version": 12,
+       "vout": 1
+      },
+      {
+       "height": 981700,
+       "program_bytes": 33,
+       "sats": 546,
+       "txid": "d2cef5d705301084d34013f111969de53d1ddb9afead78beded2f5107afd57b6",
+       "version": 12,
+       "vout": 1
+      },
+      {
+       "height": 981700,
+       "program_bytes": 33,
+       "sats": 546,
+       "txid": "33d18658817d78cd7e097e2f744ef0b429cf14a07b383c3640fed683867f1195",
+       "version": 12,
+       "vout": 1
+      },
+      {
+       "height": 981700,
+       "program_bytes": 32,
+       "sats": 546,
+       "txid": "e4030f37a983d58450d2bee7b34b59fcfbf78bac611fffd2c04405e18914ab07",
+       "version": 12,
+       "vout": 1
+      },
+      {
+       "height": 981701,
+       "program_bytes": 32,
+       "sats": 546,
+       "txid": "14de55ac7eac84fcb8c98cb57ff861367e7be8c6787528d98da09868fb8fca61",
+       "version": 12,
+       "vout": 1
+      },
+      {
+       "height": 981701,
+       "program_bytes": 30,
+       "sats": 546,
+       "txid": "ae17f9b96421aac63a30a21ab208c8a71fb1051fabc564a2492b42c0638b2575",
+       "version": 12,
+       "vout": 2
+      },
+      {
+       "height": 981701,
+       "program_bytes": 18,
+       "sats": 546,
+       "txid": "4748e3974ad32b4a90d1713ce7c68172088b2499bd1292d036e4a3349c290951",
+       "version": 12,
+       "vout": 1
       }
      ],
-     "witness_v2_plus_outputs": 9
+     "witness_v2_plus_outputs": 8
     }
    ]
   },
   "flow": {
    "headline": {
     "exposed_value_share": {
-     "max": 0.07888959,
-     "median": 0.07888959,
-     "min": 0.07888959,
+     "max": 0.12151846,
+     "median": 0.12151846,
+     "min": 0.12151846,
      "n": 1,
      "networks": 1
     },
     "to_revealed_value_share": {
-     "max": 0.50045157,
-     "median": 0.50045157,
-     "min": 0.50045157,
+     "max": 0.7738803,
+     "median": 0.7738803,
+     "min": 0.7738803,
      "n": 1,
      "networks": 1
     }
    },
    "probes": [
     {
-     "created_utc": "2026-12-24",
+     "created_utc": "2026-12-27",
      "eligible": true,
-     "exposed_value_share": 0.07888959,
+     "exposed_value_share": 0.12151846,
      "network_attested": true,
      "probe_id": "probe-1",
-     "to_revealed_value_share": 0.50045157,
+     "to_revealed_value_share": 0.7738803,
      "window": {
-      "blocks": 124,
-      "from_block_time": 1798021543,
-      "from_height": 981301,
+      "blocks": 165,
+      "from_block_time": 1798299146,
+      "from_height": 981698,
       "hours": 24.0,
-      "to_block_time": 1798106800,
-      "to_height": 981424
+      "to_block_time": 1798385494,
+      "to_height": 981862
      }
     }
    ]
@@ -359,8 +359,8 @@
    "controls_spoofed": [],
    "headline": {
     "regions_affected_share": {
-     "max": 0.142857,
-     "median": 0.0625,
+     "max": 0.125,
+     "median": 0.0,
      "min": 0.0,
      "n": 4,
      "networks": 4
@@ -545,32 +545,30 @@
      "spoofing_regions_share": 0.0
     },
     {
-     "affected_regions": [
-      "black_sea_west"
-     ],
+     "affected_regions": [],
      "by_region": {
       "baltic_gdansk": {
        "affected": false,
        "poor_nic_share": [
-        0.025,
-        0.025
+        0.0606,
+        0.0606
        ],
        "qualifying": {
-        "adsb.fi": 40,
-        "adsb.lol": 40
+        "adsb.fi": 33,
+        "adsb.lol": 33
        },
        "role": "reported",
        "sources_agree": true
       },
       "black_sea_west": {
-       "affected": true,
+       "affected": false,
        "poor_nic_share": [
-        0.1707,
-        0.1795
+        0.0253,
+        0.039
        ],
        "qualifying": {
-        "adsb.fi": 41,
-        "adsb.lol": 39
+        "adsb.fi": 79,
+        "adsb.lol": 77
        },
        "role": "reported",
        "sources_agree": true
@@ -578,12 +576,12 @@
       "control-1": {
        "affected": false,
        "poor_nic_share": [
-        0.0168,
-        0.0172
+        0.0392,
+        0.04
        ],
        "qualifying": {
-        "adsb.fi": 116,
-        "adsb.lol": 119
+        "adsb.fi": 102,
+        "adsb.lol": 100
        },
        "role": "control",
        "sources_agree": true
@@ -591,12 +589,12 @@
       "control-2": {
        "affected": false,
        "poor_nic_share": [
-        0.0127,
-        0.0127
+        0.0065,
+        0.0065
        ],
        "qualifying": {
-        "adsb.fi": 158,
-        "adsb.lol": 157
+        "adsb.fi": 155,
+        "adsb.lol": 155
        },
        "role": "control",
        "sources_agree": true
@@ -608,7 +606,7 @@
         0.0
        ],
        "qualifying": {
-        "adsb.fi": 39,
+        "adsb.fi": 34,
         "adsb.lol": 0
        },
        "role": "control",
@@ -621,34 +619,34 @@
         null
        ],
        "qualifying": {
-        "adsb.fi": 5,
+        "adsb.fi": 3,
         "adsb.lol": 7
        },
        "role": "control",
        "sources_agree": null
       },
       "control-5": {
-       "affected": null,
+       "affected": false,
        "poor_nic_share": [
-        null,
-        null
+        0.0,
+        0.0
        ],
        "qualifying": {
-        "adsb.fi": 13,
-        "adsb.lol": 9
+        "adsb.fi": 182,
+        "adsb.lol": 127
        },
        "role": "control",
-       "sources_agree": null
+       "sources_agree": true
       },
       "eastern_mediterranean": {
        "affected": false,
        "poor_nic_share": [
-        0.0189,
-        0.0196
+        0.0,
+        0.0
        ],
        "qualifying": {
-        "adsb.fi": 51,
-        "adsb.lol": 53
+        "adsb.fi": 47,
+        "adsb.lol": 49
        },
        "role": "reported",
        "sources_agree": true
@@ -673,7 +671,7 @@
         null
        ],
        "qualifying": {
-        "adsb.fi": 10,
+        "adsb.fi": 12,
         "adsb.lol": 11
        },
        "role": "reported",
@@ -682,12 +680,12 @@
       "persian_gulf": {
        "affected": false,
        "poor_nic_share": [
-        0.0571,
-        0.0606
+        0.05,
+        0.0508
        ],
        "qualifying": {
-        "adsb.fi": 35,
-        "adsb.lol": 33
+        "adsb.fi": 59,
+        "adsb.lol": 60
        },
        "role": "reported",
        "sources_agree": true
@@ -699,7 +697,7 @@
         null
        ],
        "qualifying": {
-        "adsb.fi": 5,
+        "adsb.fi": 0,
         "adsb.lol": 0
        },
        "role": "reported",
@@ -712,7 +710,7 @@
      "eligible": true,
      "network_attested": true,
      "probe_id": "probe-2",
-     "regions_affected_share": 0.142857,
+     "regions_affected_share": 0.0,
      "spoofing_regions": [],
      "spoofing_regions_share": 0.0
     },
@@ -1094,14 +1092,23 @@
      "networks": 4
     }
    },
-   "issuer_seen_at_one_vantage_only": [],
+   "issuer_seen_at_one_vantage_only": [
+    {
+     "elsewhere": [
+      "Amazon"
+     ],
+     "issuer_o": "DigiCert Inc",
+     "probe_id": "probe-2",
+     "site": "www.amazon.com"
+    }
+   ],
    "probes": [
     {
      "canary_suspect_share": 0.0,
      "coverage": {
       "observed": 30
      },
-     "created_utc": "2026-12-26",
+     "created_utc": "2026-12-27",
      "eligible": true,
      "issuer_by_site": {
       "european-union.europa.eu": "Amazon",
@@ -1146,7 +1153,7 @@
      "coverage": {
       "observed": 30
      },
-     "created_utc": "2026-12-26",
+     "created_utc": "2026-12-27",
      "eligible": true,
      "issuer_by_site": {
       "european-union.europa.eu": "Amazon",
@@ -1156,7 +1163,7 @@
       "pypi.org": "GlobalSign nv-sa",
       "signal.org": "Google Trust Services",
       "telegram.org": "GoDaddy.com",
-      "www.amazon.com": "Amazon",
+      "www.amazon.com": "DigiCert Inc",
       "www.apple.com": "Apple Inc.",
       "www.bbc.co.uk": "GlobalSign nv-sa",
       "www.cloudflare.com": "Google Trust Services",
@@ -2677,7 +2684,7 @@
       ]
      },
      "channels_read": 16,
-     "created_utc": "2026-12-26",
+     "created_utc": "2026-12-27",
      "eligible": true,
      "network_attested": true,
      "pq_rate": 0.0625,
@@ -2834,8 +2841,8 @@
      },
      {
       "first_observed_utc": "2026-12-09",
-      "last_observed_utc": "2026-12-27T12:03:45Z",
-      "observations": 58,
+      "last_observed_utc": "2026-12-27T16:34:52Z",
+      "observations": 59,
       "state_digest": "cfc003cbd0437988d4f6acc67e58d9a209c10d03551750ad19d06eb1a7e4ce22"
      }
     ],
@@ -2848,8 +2855,8 @@
      },
      {
       "first_observed_utc": "2026-12-25",
-      "last_observed_utc": "2026-12-27T12:03:45Z",
-      "observations": 9,
+      "last_observed_utc": "2026-12-27T16:34:52Z",
+      "observations": 10,
       "state_digest": "211a1f68ec04cac68d5fae8344757bdda8cdb1f9da3e06c218b1a574c79b4b46"
      }
     ],
@@ -2886,8 +2893,8 @@
      },
      {
       "first_observed_utc": "2026-12-24",
-      "last_observed_utc": "2026-12-27T12:03:45Z",
-      "observations": 13,
+      "last_observed_utc": "2026-12-27T16:34:52Z",
+      "observations": 14,
       "state_digest": "fe2363d99a057a6b262882ae1390605605c4dc1531e63a808a2156af0358d6fe"
      }
     ],
@@ -2924,8 +2931,8 @@
      },
      {
       "first_observed_utc": "2026-12-24",
-      "last_observed_utc": "2026-12-27T12:03:45Z",
-      "observations": 13,
+      "last_observed_utc": "2026-12-27T16:34:52Z",
+      "observations": 14,
       "state_digest": "f807e0f214540951b9ea4d3a2451490ab14ec781b52751263055fced5deaedaa"
      }
     ],
@@ -2962,8 +2969,8 @@
      },
      {
       "first_observed_utc": "2026-12-24",
-      "last_observed_utc": "2026-12-27T12:03:45Z",
-      "observations": 13,
+      "last_observed_utc": "2026-12-27T16:34:52Z",
+      "observations": 14,
       "state_digest": "01d572bf949ef46812444b55c26b2d4a0d66add5cbf11e586d678f1fb802517b"
      }
     ],
@@ -3000,8 +3007,8 @@
      },
      {
       "first_observed_utc": "2026-12-24",
-      "last_observed_utc": "2026-12-27T12:03:45Z",
-      "observations": 13,
+      "last_observed_utc": "2026-12-27T16:34:52Z",
+      "observations": 14,
       "state_digest": "bea510eb40fe36f42aa6473863d2c0f6401d58091cc21fcbf29500c6315d682c"
      }
     ],
@@ -3038,8 +3045,8 @@
      },
      {
       "first_observed_utc": "2026-12-24",
-      "last_observed_utc": "2026-12-27T12:03:45Z",
-      "observations": 13,
+      "last_observed_utc": "2026-12-27T16:34:52Z",
+      "observations": 14,
       "state_digest": "259497cdb1de59d367f2ce7abede1f6b1db27ecdb9626d06c74bd33368abc9d7"
      }
     ],
@@ -3076,8 +3083,8 @@
      },
      {
       "first_observed_utc": "2026-12-24",
-      "last_observed_utc": "2026-12-27T12:03:45Z",
-      "observations": 13,
+      "last_observed_utc": "2026-12-27T16:34:52Z",
+      "observations": 14,
       "state_digest": "d938b0498c7820c8ff29310065b6c5570bbe8d030eae775d5a69529cd4fc239d"
      }
     ]
@@ -4081,7 +4088,7 @@
    ],
    "probes": [
     {
-     "created_utc": "2026-12-26",
+     "created_utc": "2026-12-27",
      "eligible": true,
      "items": {
       "bip-0340": {
@@ -7797,7 +7804,7 @@
   "time": {
    "headline": {
     "detection_floor_s": {
-     "max": 0.22804105281829834,
+     "max": 0.19041025638580322,
      "median": 0.16463637351989746,
      "min": 0.1325591802597046,
      "n": 4,
@@ -7827,8 +7834,8 @@
    },
    "probes": [
     {
-     "created_utc": "2026-12-26",
-     "detection_floor_s": 0.22804105281829834,
+     "created_utc": "2026-12-27",
+     "detection_floor_s": 0.19041025638580322,
      "eligible": true,
      "inconsistent_servers": [],
      "inconsistent_share": 0.0,
@@ -7836,7 +7843,7 @@
      "nts_support_rate": 0.8,
      "probe_id": "probe-1",
      "reference_spread_provable": false,
-     "reference_spread_s": 0.05105316638946533,
+     "reference_spread_s": 0.0561976432800293,
      "step_share": 0.0,
      "stepped_servers": []
     },
@@ -7885,7 +7892,7 @@
    ],
    "reference_spread_s": {
     "all": {
-     "max": 0.05105316638946533,
+     "max": 0.0561976432800293,
      "median": 0.03860360383987427,
      "min": 0.014623403549194336,
      "n": 4,
@@ -7906,22 +7913,22 @@
      "networks": 4
     },
     "recommended_protocols_share": {
-     "max": 0.9997,
-     "median": 0.9996495000000001,
+     "max": 0.999599,
+     "median": 0.999599,
      "min": 0.999599,
      "n": 4,
      "networks": 4
     },
     "recommended_version_share": {
-     "max": 0.904986,
-     "median": 0.904674,
+     "max": 0.904705,
+     "median": 0.9046285000000001,
      "min": 0.904356,
      "n": 4,
      "networks": 4
     },
     "relays": {
-     "max": 9988,
-     "median": 9981.5,
+     "max": 9977,
+     "median": 9967.5,
      "min": 9964,
      "n": 4,
      "networks": 4
@@ -7933,28 +7940,28 @@
      "authorities_disagreeing": 0,
      "consensus_accepted": true,
      "consensus_signatures": 8,
-     "consensus_valid_after": "2026-12-26 15:00:00",
-     "created_utc": "2026-12-26",
+     "consensus_valid_after": "2026-12-27 16:00:00",
+     "created_utc": "2026-12-27",
      "eligible": true,
      "network_attested": true,
      "probe_id": "probe-1",
-     "recommended_protocols_share": 0.9997,
-     "recommended_version_share": 0.904767,
-     "relays": 9986
+     "recommended_protocols_share": 0.999599,
+     "recommended_version_share": 0.904705,
+     "relays": 9969
     },
     {
      "authorities_agreeing": 9,
      "authorities_disagreeing": 0,
      "consensus_accepted": true,
      "consensus_signatures": 8,
-     "consensus_valid_after": "2026-12-26 14:00:00",
-     "created_utc": "2026-12-26",
+     "consensus_valid_after": "2026-12-27 15:00:00",
+     "created_utc": "2026-12-27",
      "eligible": true,
      "network_attested": true,
      "probe_id": "probe-2",
-     "recommended_protocols_share": 0.9997,
-     "recommended_version_share": 0.904986,
-     "relays": 9988
+     "recommended_protocols_share": 0.999599,
+     "recommended_version_share": 0.904676,
+     "relays": 9966
     },
     {
      "authorities_agreeing": 9,
@@ -7990,17 +7997,17 @@
    "cross_probe_heads_checked": 480,
    "growth": {
     "ct_entries": {
-     "per_day_median": 275218232.0,
+     "per_day_median": 275578611.7,
      "probes": 4,
      "shortest_span_days": 86.09
     },
     "go_sumdb_entries": {
-     "per_day_median": 101744.8,
+     "per_day_median": 101688.4,
      "probes": 4,
      "shortest_span_days": 86.09
     },
     "rekor_entries": {
-     "per_day_median": 18020406.3,
+     "per_day_median": 17938418.5,
      "probes": 4,
      "shortest_span_days": 86.09
     },
@@ -8033,16 +8040,16 @@
      "networks": 2
     },
     "ct_entries": {
-     "max": 63618332708,
-     "median": 63455947182.5,
-     "min": 63308053156,
+     "max": 63683013812,
+     "median": 63639721998.5,
+     "min": 63582398012,
      "n": 4,
      "networks": 4
     },
     "go_sumdb_entries": {
-     "max": 75029429,
-     "median": 74983145.5,
-     "min": 74944022,
+     "max": 75044776,
+     "median": 75034943.0,
+     "min": 75018090,
      "n": 4,
      "networks": 4
     },
@@ -8054,22 +8061,22 @@
      "networks": 4
     },
     "rekor_entries": {
-     "max": 4596140176,
-     "median": 4595064182.0,
-     "min": 4594009435,
+     "max": 4599455145,
+     "median": 4597175239.0,
+     "min": 4595907173,
      "n": 4,
      "networks": 4
     },
     "rekor_v2_entries": null
    },
-   "logs_compared_across_probes": 7,
+   "logs_compared_across_probes": 6,
    "probes": [
     {
      "cert_pq_key_share": 0.0,
      "cert_pq_key_share_definition": "3",
      "cert_pq_signature_share": 0.0,
      "cert_pq_signature_share_definition": "3",
-     "created_utc": "2026-12-26",
+     "created_utc": "2026-12-27",
      "cross_probe_consistency": null,
      "cross_probe_consistency_definition": "1",
      "cross_probe_counts": {
@@ -8081,46 +8088,46 @@
       "peers": 0,
       "signature_not_verified": 0
      },
-     "ct_entries": 63329496353,
+     "ct_entries": 63683013812,
      "ct_entries_definition": "2",
      "eligible": true,
-     "go_sumdb_entries": 74948201,
+     "go_sumdb_entries": 75044776,
      "go_sumdb_entries_definition": "2",
      "heads": {
       "https://ct-log-api.godaddy.com/aquamarine2026h2/": [
        "GoDaddy Aquamarine2026h2",
-       76073691,
-       "bBX+IjSBd167ObpbrqnshS9RxdfIKyhvRR6OGhQ6yJQ="
+       76874860,
+       "zPlZ//tkluKUxUKQO7X0w5fU+KQk89NJTsDXfL37vYQ="
       ],
       "https://ct-log-api.godaddy.com/aquamarine2027h1/": [
        "GoDaddy Aquamarine2027h1",
-       492789970,
-       "pi/j/Jq4pRoLBiulipm6WldiHEt3CiSwmCT/ybX/WOA="
+       498583948,
+       "23VHH9CLLmV/uRRcXfOL9jzYKZGyEdBLWoFR88sxOq0="
       ],
       "https://ct-log-api.godaddy.com/aquamarine2027h2/": [
        "GoDaddy Aquamarine2027h2",
-       18108084,
-       "1TKU+5+66pNDeisrypxrKwCjtj7LzphG2ttmxgXFOx8="
+       19539795,
+       "g5O2mXS06JaiKb62hzR0xl6i5V7MmnfWSp7POWLMhiU="
       ],
       "https://ct-log-api.godaddy.com/aquamarine2028h1/": [
        "GoDaddy Aquamarine2028h1",
-       6292,
-       "9Wlql2evG6Hvt04VZiewsBTBi+I94jveejJmUOBxIrs="
+       6350,
+       "dUcGKxce7kCF7y1pEtnwZwUv2H74agcCAFjmy2+SLQY="
       ],
       "https://ct-log-api.godaddy.com/aquamarine2028h2/": [
        "GoDaddy Aquamarine2028h2",
-       6225,
-       "crz46RXX4apOxNTuF5jkS2Y9LCyyUuLyDrFSF1yF7uQ="
+       6284,
+       "P3W8fZY/FareF+HYkjdnJHnxRsZWse6COhesAkXYg6s="
       ],
       "https://ct.cloudflare.com/logs/nimbus2026/": [
        "Cloudflare Nimbus2026",
-       6934136006,
-       "ZlQ6F5WLyhAB0We/LztJwFtdiDckUAGWYrBK0M7RNDM="
+       6937426122,
+       "D3YTWqUNJ+l0HFcILRNbHYR5xJABBSRKYLsYXeOYbHo="
       ],
       "https://ct.cloudflare.com/logs/nimbus2027/": [
        "Cloudflare Nimbus2027",
-       1970817597,
-       "/0ZQ3gSQ2J6dQGndsA783Scz0wggcF0qTVAXd/GGYU8="
+       1994366257,
+       "z5omS0ck/X19dM/ENd204jtiCS8WCo3IQytbLZfJdPs="
       ],
       "https://ct.googleapis.com/logs/eu1/xenon2026h2/": [
        "Google Xenon2026h2",
@@ -8144,113 +8151,113 @@
       ],
       "https://ct2026-a.trustasia.com/log2026a/": [
        "TrustAsia log2026a",
-       3104845203,
-       "HB7c2P6uS8l/jsC81aer3ZmzV0UjLmfZ/zflwdEtqBc="
+       3105459150,
+       "R6BosgRzGQC0ShaEkByKPrtcEOyXbi7HjXslAsJazCM="
       ],
       "https://ct2026-b.trustasia.com/log2026b/": [
        "TrustAsia log2026b",
-       3126003344,
-       "cTfvMndfdW88NRNtXSneHTkz8g/ELC/pN7RTAh+5L5Q="
+       3126637871,
+       "7ADd88fgBO3gCjbXD73736BJXq51mlFvCfsMV89KCKo="
       ],
       "https://elephant2026h2.ct.sectigo.com/": [
        "Sectigo Elephant2026h2",
-       2158563409,
-       "/eEt9jCe6NFNcqt25Yzzc3+fDooycuNd1Nvk+r1QKmE="
+       2159670047,
+       "SnTo/pvLwr9yUOIogD0PdhDATbR0jM7HMrYo+pqtNLo="
       ],
       "https://elephant2027h1.ct.sectigo.com/": [
        "Sectigo Elephant2027h1",
-       1607250245,
-       "bEcoHaufqUUEOv84BuhGnB15XFD+s9cUK9QcmULBNLs="
+       1624624352,
+       "klNX+11hXoBYZPghyDl8ZDWIFVPgviZ6ayAYfvBuFC8="
       ],
       "https://elephant2027h2.ct.sectigo.com/": [
        "Sectigo Elephant2027h2",
-       29259310,
-       "zEiLohMHiB10KRBKJeJDPcR9ZUxmKk4oYNKvp6wRzh4="
+       31626493,
+       "1cAlcjpKL3nDiQD678Nuj1yAvTTpo81tYOTAHfmiHdg="
       ],
       "https://eszigno2026h2.mon.ct.e-szigno.hu/": [
        "Microsec Eszigno2026h2",
-       116862572,
-       "PlkSC/5aWYjjMPci69G2nsT5i4GEF5RKCxhkwpLx/y0="
+       117959648,
+       "HphRrgqjtUOmUKcZcRIunHeRIgCl/AfymjukysW7QpY="
       ],
       "https://eszigno2027h1.mon.ct.e-szigno.hu/": [
        "Microsec Eszigno2027h1",
-       629136821,
-       "bTZPdcTuc5AQJT4CYPUhXRygk7FieB5igme6GdG39uQ="
+       639893535,
+       "Pdr3GEe3BiPVt7Fmhlvot2kPc0EIi0YAASMyiwVcSLs="
       ],
       "https://eszigno2027h2.mon.ct.e-szigno.hu/": [
        "Microsec Eszigno2027h2",
-       22732920,
-       "IP5BlMug+HBurJ4VLytGt6441hylGwyM1g05zX51+tk="
+       24602851,
+       "WC21J5dCyl4Ox6vDP5Zo5Tr2QPTERHuHRPYMgFmXFx0="
       ],
       "https://eszigno2028h1.mon.ct.e-szigno.hu/": [
        "Microsec Eszigno2028h1",
-       6006,
-       "L+xW2lv+GeIArxTP5/0W/+wNW6tNIMOkk382Lbej3E0="
+       6062,
+       "m3ffUzNIKKvZo9DDKj8GddpKsarwP7iXTyyQet1IpkI="
       ],
       "https://eszigno2028h2.mon.ct.e-szigno.hu/": [
        "Microsec Eszigno2028h2",
-       5952,
-       "3snEhJi1jSzRVUpW/WoXz4fhbcF3Y0R6JHZsUXiCPJI="
+       6008,
+       "6XHIsPXHOI1ga/NQSSeLLnc633Ag2/Tv5MP7KbngSms="
       ],
       "https://gouda2026h2.mon.ct.ipng.ch/": [
        "IPng Networks Gouda2026h2",
-       1308573712,
-       "Z/oodezrYO32qeg5WZhrVwyH7YhjgN3gDl8Q703Ovz8="
+       1309374264,
+       "obsKUUsqTUloKkhHiW2+yn6nBDrPcdKwJYFVi9dtT/0="
       ],
       "https://gouda2027h1.mon.ct.ipng.ch/": [
        "IPng Networks Gouda2027h1",
-       982413583,
-       "mDHnTodtyiMkIE9c0ZCh6uCqhO5G1E3cMM0nWRhTLeE="
+       999606323,
+       "/EU8cVUWNLO5xH1IPNCXnMPjX8WRGU0Qg5+BQAuGUWA="
       ],
       "https://gouda2027h2.mon.ct.ipng.ch/": [
        "IPng Networks Gouda2027h2",
-       13061940,
-       "RrLItLHrXbBHt1dJHhjyY+YCAeoCl+aVoNbSaG2Hpbs="
+       14090027,
+       "UZdU4oJ11mZMHSHdCm1kJvSaeM+kkBUVCoamMkOqUAw="
       ],
       "https://gouda2028h1.mon.ct.ipng.ch/": [
        "IPng Networks Gouda2028h1",
-       6441,
-       "DeouCR+fAsy2kmoEAWiNznoe9Gb5HY0gZw1vJE090B0="
+       6495,
+       "hYjhSUxgcM3gyxdclYhJDwedUY4GS+b8MvUCQJcUuJk="
       ],
       "https://gouda2028h2.mon.ct.ipng.ch/": [
        "IPng Networks Gouda2028h2",
-       6411,
-       "dJWIS66tOKEHRCrkaAfrAZFbQyP0miVCym0whkUfrKk="
+       6466,
+       "zsgoRYa/BR2PNmFFBOBhZydgFe58q4umHoprOIaUh/s="
       ],
       "https://halloumi2026h2a.mon.ct.ipng.ch/": [
        "IPng Networks Halloumi2026h2a",
-       1364051440,
-       "lGAwSv90eUnVHthK2apoUdPRs1Da/mIUR7TBLSygWCI="
+       1365075236,
+       "7pBZFm/QTrNsDirfgI+/fFH7Uy4yA2rEmVulqpQhvhY="
       ],
       "https://halloumi2027h1.mon.ct.ipng.ch/": [
        "IPng Networks Halloumi2027h1",
-       1196978448,
-       "37LXRxuLB2DF08IQjfC84E4KdoYBNC9YER5ReHs6Fe0="
+       1208887048,
+       "AIfzazX2U4B0t5dmC/ZpzJgqB9UmdWWFSpiXl0gT28c="
       ],
       "https://halloumi2027h2.mon.ct.ipng.ch/": [
        "IPng Networks Halloumi2027h2",
-       20556423,
-       "p8l01hdmYM63tIuGuu+jqdDPflMJQEWYkMb4CWJ9bUQ="
+       22263096,
+       "00p2ueBaYonZte97FlI8XGuxTC0w1Kg//lvF1xHAPR4="
       ],
       "https://halloumi2028h1.mon.ct.ipng.ch/": [
        "IPng Networks Halloumi2028h1",
-       6479,
-       "QCpb5gXPL9F+TCOylnlcWsDHTMb7FAG5eXQqhEWSJFA="
+       6533,
+       "YItutI82ExOrGdSpMvq+VANUoFeon42MAvtl0XIFsYU="
       ],
       "https://halloumi2028h2.mon.ct.ipng.ch/": [
        "IPng Networks Halloumi2028h2",
-       6414,
-       "EneGnz42WF90aqn1K02b4y/TW14/OTI2vYcy541WlTs="
+       6471,
+       "sMFbwTaY0do3Ow9AueKmqsi3RKpHeZH7+h6GaELpRR0="
       ],
       "https://hetu2027.trustasia.com/hetu2027/": [
        "TrustAsia HETU2027",
-       1121556799,
-       "HGpV+1ZP7p1+oftNlNgjUzUeFbkbC+MBQqCvmhBdo5E="
+       1126703810,
+       "RhelOqjklhPwMpe642gVobsMC4uk4qYmxVJNUbiOiy8="
       ],
       "https://luoshu2027.trustasia.com/luoshu2027/": [
        "TrustAsia Luoshu2027",
-       1106523934,
-       "TcmE3YUUPibfjanZlEXMoI8H2VANWLma2eD4lG3DZdc="
+       1110740973,
+       "2FUXs8vzIoeNhsdiO7k4XP68vj3X8wT0lnu0ErSYTlo="
       ],
       "https://mammoth2026h2.ct.sectigo.com/": [
        "Sectigo Mammoth2026h2",
@@ -8259,68 +8266,68 @@
       ],
       "https://mon.sycamore.ct.letsencrypt.org/2027h1/": [
        "Let's Encrypt Sycamore2027h1",
-       2043274844,
-       "wbo6TlYc4dQkI1QRuKKs12g9vz2tnXpTfEs2LzE2cxg="
+       2064251250,
+       "uRVEafO4CYV+3coJ3pA2Hp+/9Z4oprCS1arBsWMA1kc="
       ],
       "https://mon.sycamore.ct.letsencrypt.org/2027h2/": [
        "Let's Encrypt Sycamore2027h2",
-       66576388,
-       "7xy4NFnVffAKaQEQ/x99QtW5yNHMB6+gLx1jbR6Zo18="
+       69254381,
+       "7aQj9JiVCGkGp7XK4KxFqrJBEqX42+Xo0LS7H8OZs24="
       ],
       "https://mon.sycamore.ct.letsencrypt.org/2028h1/": [
        "Let's Encrypt Sycamore2028h1",
-       5035,
-       "Qe2syj09zUdMfR9L/Mx69R8EC67ALgcZUpg6vNfYqzQ="
+       5089,
+       "f562vUhUfDj4ogIis+BepJQ5AC7RCNjQFoc4dxLJIuk="
       ],
       "https://mon.sycamore.ct.letsencrypt.org/2028h2/": [
        "Let's Encrypt Sycamore2028h2",
-       5137,
-       "hEn5Z+2s+nfbquRO/DiVne3b5P8oc71Mr8DQKUkB2iE="
+       5191,
+       "fUESAYnb+RXiT+zJEU/GadDWzckeKix4MneKCErUlW4="
       ],
       "https://mon.willow.ct.letsencrypt.org/2027h1/": [
        "Let's Encrypt Willow2027h1",
-       1968488460,
-       "/D/DZ8dHg8976DSI7ZDpHTwv86AF95J1ypISpHhRYUg="
+       1988657871,
+       "Tzr+Po7pz20j27qKO95tUsm/CBax4qQ6zY1BS3ofLE4="
       ],
       "https://mon.willow.ct.letsencrypt.org/2027h2/": [
        "Let's Encrypt Willow2027h2",
-       68068145,
-       "wGF9OHP3alBAkSEOF+0DdMOidgYv9CTVQo4D7cD2OjU="
+       70688114,
+       "KGC5TQZC5FCF61sO86zgWc3vAi2yc2OgznFxg+JuocM="
       ],
       "https://mon.willow.ct.letsencrypt.org/2028h1/": [
        "Let's Encrypt Willow2028h1",
-       5067,
-       "XrjIRUL4MBzup0ipRNKKXdM+5t8FjOJ7P0nj6X5/Yuk="
+       5119,
+       "9KLO9XVf0eKaJin4ot3ysFbkJ30RBsTQWQmnn2hqN0Q="
       ],
       "https://mon.willow.ct.letsencrypt.org/2028h2/": [
        "Let's Encrypt Willow2028h2",
-       5138,
-       "4hySPiH/I+ffGjUG4gDXzuybb3SbtxH2bBpkFqCGWfA="
+       5195,
+       "6CenMUGClZN9BOCguSYOJUfQxw+JTlImMFxQZZSjAv8="
       ],
       "https://monument2027h1.mon.ct.sectigo.com/": [
        "Sectigo Monument2027h1",
-       756265595,
-       "rWuVL6X1zsj11nTwBodyniVyiNXQMnrMkJGh02B38IE="
+       770715715,
+       "0GnKGNlXfOWywG24Rr+uHL6TO+k3RNUcCRO9feOYbxo="
       ],
       "https://monument2027h2.mon.ct.sectigo.com/": [
        "Sectigo Monument2027h2",
-       22741684,
-       "CdDORiC2mVVTZrSJ+cH4Mc7Uxo1Y4WvevlgEHlU/hf8="
+       24613166,
+       "ExOu20KBmCG9SCE5SN0qashxo4hRCA8S5k0+tkwmIPU="
       ],
       "https://monument2028h1.mon.ct.sectigo.com/": [
        "Sectigo Monument2028h1",
-       5029,
-       "K2bbWVvUhpLeaO4nEw+m4B+hyJ11628xnfri1kNwFMY="
+       5085,
+       "sVXJs8W+i15f2r/BOfE1cMf7rMW9rGCuzDzTcvmbJ8c="
       ],
       "https://monument2028h2.mon.ct.sectigo.com/": [
        "Sectigo Monument2028h2",
-       5011,
-       "ALHrDJ9LwKCT1tFbFcPr8yzKWlU2lZ6dYK6GycN32Ao="
+       5067,
+       "qbCFCExa9BFczyAe9FKVfC6njKCnZcCPw9bkjNo3RtE="
       ],
       "https://rekor.sigstore.dev/api/v1/log#4550998590437189948": [
        "Sigstore Rekor",
-       247156405,
-       "pfqwQlY5VdkgIG1Rk0bgRCYu5m0Jt1lYpkW/zJ9ym2g="
+       252390359,
+       "o9x8vl7AfW6yJzKWIgrO6srFB2iLPs7As4Qgt0c2CqE="
       ],
       "https://sabre2026h2.ct.sectigo.com/": [
        "Sectigo Sabre2026h2",
@@ -8329,193 +8336,193 @@
       ],
       "https://selene.mon.ct.harica.eu/selene2027h1/": [
        "HARICA Selene2027h1",
-       630471089,
-       "RdUT189fPDCId6kSHn909jIDubS09+cqb5B+g064Wk4="
+       645292529,
+       "Mll6wxX06l4uHiJehtlR/3aGjP99J80gyT4SHLyzkb4="
       ],
       "https://selene.mon.ct.harica.eu/selene2027h2/": [
        "HARICA Selene2027h2",
-       17988340,
-       "arVW+GUjsXBjKQDE2plZ0jjrLy3YdvqmHAAShROBvYY="
+       19478835,
+       "k6fm7ASD7ITyGQ2erATqOeizoAQ9stu0ln30qsX3OC4="
       ],
       "https://selene.mon.ct.harica.eu/selene2028h1/": [
        "HARICA Selene2028h1",
-       5676,
-       "g7NvkdtaRiRtMn/yrm+23gjaC03adMqLq190/lme5hE="
+       5732,
+       "OUrFjxa1O3uT6cttP41GtOivlcw/uBOdIHUn1EPkVXM="
       ],
       "https://selene.mon.ct.harica.eu/selene2028h2/": [
        "HARICA Selene2028h2",
-       5547,
-       "GAdqxFnMdy8vkFwsXK2iX2oYS/x7mmEMAaTrtR/C27M="
+       5606,
+       "GuldgXrcu88umOR0+iZdZ5/371nk/ulMkc3uKmW+pF0="
       ],
       "https://sphinx.ct.digicert.com/2026h2/": [
        "DigiCert Sphinx2026h2",
-       2246031800,
-       "cNEPwtrt6TYvt63ti+rYvxcbLE0W3poOJM9xjqKd5Co="
+       2247150815,
+       "4HIbgnL1+bHAh8e3gBr6JKYMe2y62/O0K5vWsD8soDU="
       ],
       "https://sphinx.ct.digicert.com/2027h1/": [
        "DigiCert Sphinx2027h1",
-       1195718498,
-       "nnUNgVoG/KgX8zikijgJL2HtT16H4Z22E6n0sj7GNH8="
+       1211990557,
+       "JtnzLgwtLdVmk9QwjFgXmNDop+sGDa+UdMCbcU0xjo4="
       ],
       "https://sphinx.ct.digicert.com/2027h2/": [
        "DigiCert Sphinx2027h2",
-       35426945,
-       "LWmAnSi+fo+4vC2dGz+QE3fVCv3dQPteAXs8NQel6l8="
+       38355570,
+       "DWTZ6Jv0QwUvt5naMuYB6t5AhQ/wZmNvKdWe590PWDA="
       ],
       "https://statue2027h1.mon.ct.sectigo.com/": [
        "Sectigo Statue2027h1",
-       756335897,
-       "I8p76tC/uRSv345FCX0PWU2IxzjRnjYORScMiIr/5oA="
+       770785588,
+       "nyjJ8kfLsHrzh3r1BjLgpuFk1nJbRLtoWXrV+ZJA8MU="
       ],
       "https://statue2027h2.mon.ct.sectigo.com/": [
        "Sectigo Statue2027h2",
-       22741587,
-       "tx+i8w3peJmCDgLw+krssfNroWFpYyuq/Z9nIXM7TiA="
+       24613096,
+       "Onsy5j0fL86cjycXgTmHB5wqeObdDGFmC8s1uvuU+Fk="
       ],
       "https://statue2028h1.mon.ct.sectigo.com/": [
        "Sectigo Statue2028h1",
-       5042,
-       "u0MNwU7VHOuf7aUxBk6MsiKYYKgSaIi466fCPEVlW9w="
+       5098,
+       "l3z6kjID9eSfYcO3P2xuO1SGuELStQaxHSTjZjF5/hI="
       ],
       "https://statue2028h2.mon.ct.sectigo.com/": [
        "Sectigo Statue2028h2",
-       5007,
-       "KYSbEpWMmSQ2SvDcinsB6As+YWIVLYPIEXH/ryFKzH0="
+       5063,
+       "75LdeTrnOojYwkieG1Gvyo+k5cOtS8UFK/TeCLVj/IA="
       ],
       "https://storage.googleapis.com/parcelyard2026h2.prod.certificate.transparency.goog/": [
        "Google ParcelYard2026h2",
-       1713614561,
-       "edKgvNYabXpQIA8pX1QdMRwbuUZyLwoKwMVyUOhlXKQ="
+       1714533783,
+       "BEqLYPoabVfSXjIjrBMxchL8nBJVjFj/zsB29jBEhaM="
       ],
       "https://storage.googleapis.com/parcelyard2027h1.prod.certificate.transparency.goog/": [
        "Google ParcelYard2027h1",
-       1627634138,
-       "vYvcWSxxRIrbMPQWaYg36KnlboTuEcSj91S1bYFG34Q="
+       1649493086,
+       "UYlMWrW2By0L6PLnIRZeRaXLjAZf7aaWvaSzaQzCO7M="
       ],
       "https://storage.googleapis.com/parcelyard2027h2.prod.certificate.transparency.goog/": [
        "Google ParcelYard2027h2",
-       17357602,
-       "9t/UQ+fO8TPY/+nQE0cBMyIthOPPS5YiMDr0DCmL88A="
+       18720859,
+       "DUKRADdw4tONAzNJ/aerR2Wn/jCoh2VCb3m8Llzy3Ew="
       ],
       "https://storage.googleapis.com/plumbersarms2026h2.prod.certificate.transparency.goog/": [
        "Google PlumbersArms2026h2",
-       1713030543,
-       "aKl24hl2PSOlDgXCIipv5A3Ub0rp2xBZiSLw+1JblOE="
+       1713950295,
+       "Rmks9IZ8nvUNaz+c5LO+jF6lF6SsALqfB9Qsksgt4+M="
       ],
       "https://storage.googleapis.com/plumbersarms2027h1.prod.certificate.transparency.goog/": [
        "Google PlumbersArms2027h1",
-       1627440021,
-       "N89OxDtbRSkUZbh4zJkE5HqsjR7jhCnO9M78s3ORNl4="
+       1649222417,
+       "8SUYJ52+Suf0I6aVE1NVTThvnRuRGJLvKs0Bqkh/a1U="
       ],
       "https://storage.googleapis.com/plumbersarms2027h2.prod.certificate.transparency.goog/": [
        "Google PlumbersArms2027h2",
-       17382025,
-       "Jt0ikVrJ8cxo6UbNvhJVYp3Z44BnKVdjlxwTvIPAwS4="
+       18747916,
+       "Gi4jtBmvLueiAUpSbUVJXhXbBeHmsompHLEkI/6oqEw="
       ],
       "https://sum.golang.org/latest": [
        "Go checksum database",
-       74948201,
-       "Utsv0sLkrKkhaLA6SUO9s5fTAzpDsBjX4wsI7cmkDA8="
+       75044776,
+       "WysuCXd5EujtpDXlS6SFSLzlK1KGg915dS7/j8FGA00="
       ],
       "https://tiger2026h2.ct.sectigo.com/": [
        "Sectigo Tiger2026h2",
-       2560520025,
-       "DB1BQ2HKGns5jGYDTT/BA26UhyZ6b5PXT+Ac2VEKdjA="
+       2561631401,
+       "cRogm0bkMWhON7a7eKfpRPjnVYs6AtymoNLLoEKfsFc="
       ],
       "https://tiger2027h1.ct.sectigo.com/": [
        "Sectigo Tiger2027h1",
-       1689474488,
-       "hIwuAki74pobR5dlLdlLHlJL7zr8dq0BPhs85JRFt/Y="
+       1708387505,
+       "/KjcwnYNkDZ9XinhWXlsYJ2Jzg4Jp2t/uvzRB4W8oFc="
       ],
       "https://tiger2027h2.ct.sectigo.com/": [
        "Sectigo Tiger2027h2",
-       31071163,
-       "/WqMm0lhMBds8k7RPNmH9tjATtA6f3EZLgta5GbX9Ns="
+       33598737,
+       "iMSDn8RMSY5yuwbq4eab8/PlJynQF+3xB7a/Goz+ABE="
       ],
       "https://tile-luoshu2028h1.trustasia.com/luoshu2028h1/": [
        "TrustAsia Luoshu2028h1",
-       8288,
-       "k3VXaRE1rzY+7IRgPB247vGZZwf8pJb9bSMu3+s2+3k="
+       8351,
+       "CjeEzNEsEaUao2QHfppxN410lRXzDZjB0ybLbDDCSgY="
       ],
       "https://tile-luoshu2028h2.trustasia.com/luoshu2028h2/": [
        "TrustAsia Luoshu2028h2",
-       8519,
-       "Dm19O4zPJPQGuhFgN9VsiPfMGKpRRAxc1wooIKyfiAM="
+       8582,
+       "duYo+XkDJEUvSFH7NHaPz2xzYmrsiary9aIeg24ZjOA="
       ],
       "https://tile-taiji2028h1.trustasia.com/taiji2028h1/": [
        "TrustAsia Taiji2028h1",
-       6961,
-       "x55Zbvd8Cgp9tkmsvG99Hy4Wz0IJfl6X8N3UWIpeRyI="
+       7024,
+       "LBFhsTxT2ZG2M+BCLyyNESSSzr3AJIOf0QYTbYQK18E="
       ],
       "https://tile-taiji2028h2.trustasia.com/taiji2028h2/": [
        "TrustAsia Taiji2028h2",
-       7137,
-       "1UxYONDR0dl9RQcIh2M0hogy02QVHXJUsyzDU3aFUZU="
+       7200,
+       "XL098BA9U4JrF6dQrV7r/M07+oSCSLQiWBf40VYEefw="
       ],
       "https://trastevere2026h2.skylight.geomys.org/": [
        "Geomys Trastevere2026h2",
-       85983737,
-       "CSJbGzj8N8ZZfAPwGxw/EdXWHk1fWo4OBIFFG4+00qA="
+       86845981,
+       "qodf5VvxUvcV3jskBtPMLGvxTeHKfj7Aqsw/6zWQISw="
       ],
       "https://trastevere2027h1.skylight.geomys.org/": [
        "Geomys Trastevere2027h1",
-       335321422,
-       "FqA83gEbJUv7FCjMn0tJ+hTLSgzayoG59z4htATlCLU="
+       343017080,
+       "6bYfBC6Zhp2krhmUiTZVupJkCfNsLxV7x50KxAD5LnY="
       ],
       "https://trastevere2027h2.skylight.geomys.org/": [
        "Geomys Trastevere2027h2",
-       15308726,
-       "9FnzQdQyh9kfWH2mc3YG9YlIa3LKM+6q0R7n6eLE2bs="
+       16530031,
+       "TMJ3B7m1AtArEc2dfiiSl4A7rOa2Di3HvZNCQNGiJsg="
       ],
       "https://trastevere2028h1.skylight.geomys.org/": [
        "Geomys Trastevere2028h1",
-       153167,
-       "XCtono7bCWmDDifsQxqQPvVZDW0n35h+g//tQZKsF2U="
+       154723,
+       "rXBJ2i5/gcdzKahqclQWY65QBP9BJFMbfhojoyKwp6U="
       ],
       "https://trastevere2028h2.skylight.geomys.org/": [
        "Geomys Trastevere2028h2",
-       153147,
-       "Vp260ux6rJEGLIeXBAKIRre2dYhsKti1sYZMXtq3tgA="
+       154703,
+       "LdQxogMf8aEVNVRA7jLQ7NTx4WctwhRsK49lMk9rvNw="
       ],
       "https://tuscolo2026h2.skylight.geomys.org/": [
        "Geomys Tuscolo2026h2",
-       1128076566,
-       "60kwjHH+0G88mhoXNh6Q2vqQxG90qXdroaSa1fcOIN0="
+       1129194937,
+       "edWL9bIh3oBrN8824XVA1w6/6nfEqih5PXydVjnTCh0="
       ],
       "https://tuscolo2027h1.skylight.geomys.org/": [
        "Geomys Tuscolo2027h1",
-       1332243560,
-       "X7M/MORoNzycIGdZVWKEitTICGjKyNubZRjACfcpfbU="
+       1349550446,
+       "Nmc3meQQ43dXLXZf68p+erd6fPX7b3FCK8EC5N4KIgM="
       ],
       "https://tuscolo2027h2.skylight.geomys.org/": [
        "Geomys Tuscolo2027h2",
-       28713528,
-       "Urkr5aHoXnOFVQAQWCXIKRJFyhCOMdcuEEnzYtmjJS0="
+       31090844,
+       "jsb+gHlFzCFUsL3WIet0kC8SeBEu0TphCJYUuMZmbY4="
       ],
       "https://tuscolo2028h1.skylight.geomys.org/": [
        "Geomys Tuscolo2028h1",
-       153248,
-       "LPnYYQUpJeR7WohYEHrTH3UMHLRykx6Z2/M8CC4Poo4="
+       154804,
+       "tA35hpWxiNQR88sxM4UllSfBq8PJS9baZw/t7pRTu6A="
       ],
       "https://tuscolo2028h2.skylight.geomys.org/": [
        "Geomys Tuscolo2028h2",
-       153198,
-       "/ahHW0LqkXtLq6M/TcT4WXt7qD5qIV+mI20q6JVLs/E="
+       154754,
+       "Fb10cQvj2YIWylR8pGvnEz5tHfMl8N32ErwpC69SqMA="
       ],
       "https://wyvern.ct.digicert.com/2026h2/": [
        "DigiCert Wyvern2026h2",
-       2296313701,
-       "+Fk+9m1YRWt9cMAG8geI4rb+oCdzyCgv/G29dX4WDI8="
+       2297433440,
+       "uNa3liXl5DWcLDJVa61HAKaqXiopu1gTaWGwDfd9Loo="
       ],
       "https://wyvern.ct.digicert.com/2027h1/": [
        "DigiCert Wyvern2027h1",
-       1328667503,
-       "FWZZh/IhYl4eAIKXquOqt6sXtQWsdMffFTt2Jr4tcM0="
+       1347342138,
+       "728Cu5S+hn9k/DhczUI4gcD/9vqiqzew5wz1LuxF+rw="
       ],
       "https://wyvern.ct.digicert.com/2027h2/": [
        "DigiCert Wyvern2027h2",
-       35517049,
-       "PunpUT+UadoQGFAIwrES4X9bYHDDMs5TEZSKL541ArI="
+       38460970,
+       "Tzj3kH1xSpWBJq+CYc8WdUPw2DW/RNswlNJHLrryGGA="
       ]
      },
      "inconsistent_logs": {},
@@ -8523,7 +8530,7 @@
      "network_attested": true,
      "probe_id": "probe-1",
      "proven_split_views": [],
-     "rekor_entries": 4594221191,
+     "rekor_entries": 4599455145,
      "rekor_entries_definition": "4",
      "rekor_v2_entries": null,
      "rekor_v2_entries_definition": "2"
@@ -8533,7 +8540,7 @@
      "cert_pq_key_share_definition": "3",
      "cert_pq_signature_share": 0.0,
      "cert_pq_signature_share_definition": "3",
-     "created_utc": "2026-12-26",
+     "created_utc": "2026-12-27",
      "cross_probe_consistency": 1.0,
      "cross_probe_consistency_definition": "1",
      "cross_probe_counts": {
@@ -8545,46 +8552,46 @@
       "peers": 3,
       "signature_not_verified": 0
      },
-     "ct_entries": 63308053156,
+     "ct_entries": 63661111289,
      "ct_entries_definition": "2",
      "eligible": true,
-     "go_sumdb_entries": 74944022,
+     "go_sumdb_entries": 75040457,
      "go_sumdb_entries_definition": "2",
      "heads": {
       "https://ct-log-api.godaddy.com/aquamarine2026h2/": [
        "GoDaddy Aquamarine2026h2",
-       76027987,
-       "zjciLBel3nhI/utFmYncaMnYY/abOt1ixF2A2Sk+Wzg="
+       76830471,
+       "lnyjfHvHFdHx4647T2OFP+ZQV4N/QfLgl1/AHqzY6og="
       ],
       "https://ct-log-api.godaddy.com/aquamarine2027h1/": [
        "GoDaddy Aquamarine2027h1",
-       492435519,
-       "qzZWpuFt5GlZH5Y1un5bkdZUP+XXVagh+GnkY56QcdE="
+       498225899,
+       "W6ADumGA8Q38Lq/V3omcRpl+Dlg3Vbr/15vpnqBKH4k="
       ],
       "https://ct-log-api.godaddy.com/aquamarine2027h2/": [
        "GoDaddy Aquamarine2027h2",
-       18024715,
-       "sN59GNZjYZEeiWNoYskB1uaWrwwRNFBhms13xUwNsiQ="
+       19458486,
+       "PeLByR5uHnEICMk71Vr3Pte4NWd95pNurgWIRWb0L9E="
       ],
       "https://ct-log-api.godaddy.com/aquamarine2028h1/": [
        "GoDaddy Aquamarine2028h1",
-       6287,
-       "ld0vuOQigdntt0upXN6k7EV6YnejMy0ooxRq2oz75G8="
+       6345,
+       "bB5/OzMr8+w2coN41QVMIj7PGlNPT/Vpdq+D2ptfg+Q="
       ],
       "https://ct-log-api.godaddy.com/aquamarine2028h2/": [
        "GoDaddy Aquamarine2028h2",
-       6224,
-       "4RCb9CPHK1UxgwtFsnmmyySozwXhzMILf+U5oHB9DCg="
+       6282,
+       "Fns9+nJealJmRAYsT4eVMPh/J36B3AUkz91sdvpQmlw="
       ],
       "https://ct.cloudflare.com/logs/nimbus2026/": [
        "Cloudflare Nimbus2026",
-       6933922604,
-       "HY+if8gwtf1kzqPTCcA3IRKGAPLMlDVEyufCkl8I1dI="
+       6937231820,
+       "yr7/0rCwJ3pWysFgeppc/GWT3XQlc7JxzFcDXo9eaxo="
       ],
       "https://ct.cloudflare.com/logs/nimbus2027/": [
        "Cloudflare Nimbus2027",
-       1969052115,
-       "C+47VhI9FcJyaYD24CNvhuOcpSjKKup49Ziq0g5hQJk="
+       1992492818,
+       "i9mKWpg8a6VRRnGc+VCdz5+qKKUMUkGP/pUGmln7kRA="
       ],
       "https://ct.googleapis.com/logs/eu1/xenon2026h2/": [
        "Google Xenon2026h2",
@@ -8608,113 +8615,113 @@
       ],
       "https://ct2026-a.trustasia.com/log2026a/": [
        "TrustAsia log2026a",
-       3104810628,
-       "ff6kyEb4zAO95BfG3B9KddqFffACGjMBhi+LMmxsLRo="
+       3105424997,
+       "/UBXd0zxFL6IaC3Qc7AMuUHMDKZVm3cZSJwrQrQOFIM="
       ],
       "https://ct2026-b.trustasia.com/log2026b/": [
        "TrustAsia log2026b",
-       3125966729,
-       "1LiI6ubShcYByXSqaX16HNFKFDI/20C75FBc+hZvL2o="
+       3126601774,
+       "DYYojdI+XE6+NxTiB7eNPhovr/Zn3sfwEbmw3mhceZI="
       ],
       "https://elephant2026h2.ct.sectigo.com/": [
        "Sectigo Elephant2026h2",
-       2158498774,
-       "AeIQhgJG00Immrc7z4TQHV0D6C+iiCcf9gUHwdXzxIo="
+       2159607466,
+       "lRsUEr9bevhtwGDzqjpNet7L5I3t9wXgi4FvY3kVu+M="
       ],
       "https://elephant2027h1.ct.sectigo.com/": [
        "Sectigo Elephant2027h1",
-       1606131031,
-       "ozFScifwzvrc+WByNBcFGVNAN70pri9QWclsfgazQqM="
+       1623598112,
+       "GmMChUUXoueeflVtARp+xPoftRbBFFlleLVH/B4w3rw="
       ],
       "https://elephant2027h2.ct.sectigo.com/": [
        "Sectigo Elephant2027h2",
-       29121782,
-       "+NN5MkESnDmo8Rj27L7eVomLfweMbry37R22FZxppek="
+       31487888,
+       "WAXOTY5pbBO3MPbwgolPx20Sk8EynlwaaF6UZWoVtpM="
       ],
       "https://eszigno2026h2.mon.ct.e-szigno.hu/": [
        "Microsec Eszigno2026h2",
-       116799140,
-       "ZH2f0wJqSqhI4sjHIfQESlkLZwHJrSEAOWdZebSA/mA="
+       117896962,
+       "XXCSqS6QzGP0vAWAGRdaRX89OX8SQOwVJtwx6eeSTbg="
       ],
       "https://eszigno2027h1.mon.ct.e-szigno.hu/": [
        "Microsec Eszigno2027h1",
-       628449645,
-       "JcaxO47orTnJT8Jqu/+qCcgl3yD/Q+vb/Jqig9vqicE="
+       639222582,
+       "9KVkA8m92iQOp7UbMTaOht5vDExV8DnlRtfZLsZfKFo="
       ],
       "https://eszigno2027h2.mon.ct.e-szigno.hu/": [
        "Microsec Eszigno2027h2",
-       22623137,
-       "d3vWRfw75BiTadtknGzmg8C0vxpD1swicMx0dgw5hRY="
+       24494319,
+       "qRtVOu8e/ueIj2jMJ5P5nPbrjKrbP0ZTKM74ufNrA5g="
       ],
       "https://eszigno2028h1.mon.ct.e-szigno.hu/": [
        "Microsec Eszigno2028h1",
-       6001,
-       "ra2LqlVj37qVmei/ievSnCnb2DaYx1unynaVdeT5PHQ="
+       6057,
+       "kxZGLndfc0LeoeE/vXUt64NcUi/P8AOhfnu3GbBBm/g="
       ],
       "https://eszigno2028h2.mon.ct.e-szigno.hu/": [
        "Microsec Eszigno2028h2",
-       5950,
-       "VmaePo6ckjTw4IbWxfh9S/4aUYDkfjRmjbkDSv4h04o="
+       6006,
+       "5QbEr8mpJo/alGi4/o09v//D+9gfeVBCK57TKUW3Yrk="
       ],
       "https://gouda2026h2.mon.ct.ipng.ch/": [
        "IPng Networks Gouda2026h2",
-       1308527970,
-       "kuaLIhksn4RVEHgpc8aYaR1lio6zack+8SSacxjaVKI="
+       1309327690,
+       "D8DEy5lH2tyBuy0vsGY4frjXnw3QJfOuMuDi1jr0Vl8="
       ],
       "https://gouda2027h1.mon.ct.ipng.ch/": [
        "IPng Networks Gouda2027h1",
-       981331025,
-       "Tv/HaXwcdw8atemHdPF76/F/mYIvM001lZMV2xuSAoM="
+       998505187,
+       "5CwCjnW8Vt0Thb5w9NmCxAhmg5rPU2GYx7JsHNdXlv0="
       ],
       "https://gouda2027h2.mon.ct.ipng.ch/": [
        "IPng Networks Gouda2027h2",
-       13004159,
-       "wzQnBjwz+FBJ0K2SN3+e9/f2SJHr4JlPSKfGCBAGhf0="
+       14031351,
+       "ZLH7998dJHtPSULaveZ/l1M3WSDjqy9tKYq+xIhEYQM="
       ],
       "https://gouda2028h1.mon.ct.ipng.ch/": [
        "IPng Networks Gouda2028h1",
-       6435,
-       "Dv4JLLqmz/y2JVRgy23aH/gPcpxLd/GL+0BwYjR8s+g="
+       6492,
+       "GcPwsjaw4eYCR90JeZg1wxMl7CQnynz7m7AoZwGAmRs="
       ],
       "https://gouda2028h2.mon.ct.ipng.ch/": [
        "IPng Networks Gouda2028h2",
-       6410,
-       "/lpO9h6vwt5ihRnbXqsGe6hGkJOrgKUn8F7sG2oSNmE="
+       6464,
+       "2wazySPv+JzeACdywISADN0wPXFmwnYT/DGkv1FyUvc="
       ],
       "https://halloumi2026h2a.mon.ct.ipng.ch/": [
        "IPng Networks Halloumi2026h2a",
-       1363992519,
-       "kTwZLCbEsnqixkSZwBjSMuZKJYui/NRz4eHyjnT3Xm0="
+       1365015886,
+       "RRvWceI8/SLD3MHXar/ah4E6Kap/jufzqqFgzKI54tk="
       ],
       "https://halloumi2027h1.mon.ct.ipng.ch/": [
        "IPng Networks Halloumi2027h1",
-       1196293124,
-       "xmcwD/fAeZkMYEW+0pSaNifVMB/9u0wGVvQf/6531po="
+       1208121566,
+       "Arl8cDOtDrgUPwqeKWrr7YFYQJbDQRlAxn7R0gkkclc="
       ],
       "https://halloumi2027h2.mon.ct.ipng.ch/": [
        "IPng Networks Halloumi2027h2",
-       20459377,
-       "g3tA8cxHIGPORuIpBBMjWpfHWRt5L6zZHbVPblLpKLI="
+       22165629,
+       "9KQx9EgeDYbXDuTegPSDptdbkbsAiCZ4wdnNDVt97Xk="
       ],
       "https://halloumi2028h1.mon.ct.ipng.ch/": [
        "IPng Networks Halloumi2028h1",
-       6474,
-       "3i2P7QJAUmAPlxn8vX0igCLP/qvKtVWmSJZ3m6ZtdTc="
+       6529,
+       "P3+R9eRSYuVWvpvOU/no0yu56C6mNGLcdxYdqq5hnQ8="
       ],
       "https://halloumi2028h2.mon.ct.ipng.ch/": [
        "IPng Networks Halloumi2028h2",
-       6414,
-       "EneGnz42WF90aqn1K02b4y/TW14/OTI2vYcy541WlTs="
+       6469,
+       "6A6IoPjxFsmQAAelF8rDWB4V2WzaSxTye18uDLI7EE4="
       ],
       "https://hetu2027.trustasia.com/hetu2027/": [
        "TrustAsia HETU2027",
-       1121437456,
-       "s7vuc328/9D9WwbjhJHLW4EhIWq2nVgpJsPsva2w6LQ="
+       1126578570,
+       "609PtGo7pHpgWzBd/Aiy0INXqdukZ6qBO+DqNCq37rY="
       ],
       "https://luoshu2027.trustasia.com/luoshu2027/": [
        "TrustAsia Luoshu2027",
-       1106458855,
-       "ukJsdi2eHxUrqC3ltvBH4HwdQB0esH845C/vqKO69Dc="
+       1110677744,
+       "v+INRQkjAqkR5O8xElhH/AkJvIaiDjJRvDg48EiZXnA="
       ],
       "https://mammoth2026h2.ct.sectigo.com/": [
        "Sectigo Mammoth2026h2",
@@ -8723,68 +8730,68 @@
       ],
       "https://mon.sycamore.ct.letsencrypt.org/2027h1/": [
        "Let's Encrypt Sycamore2027h1",
-       2042034989,
-       "4ZeGxIbSzSP6ulpTz/Cl1zJWx3Zb4JPyGTExkpuxW7A="
+       2062936244,
+       "K2CvzuBW57A4K4v9MZ5TP+qUckkU6IEcKsIsIeTib7o="
       ],
       "https://mon.sycamore.ct.letsencrypt.org/2027h2/": [
        "Let's Encrypt Sycamore2027h2",
-       66419831,
-       "ma81ZvlzHj0ZxeL6iMp2URymwjtxCnI3ZMtiQs8rlAc="
+       69099875,
+       "aNIR3YM20v/13ttZcoNEvbdcXltBKamV1vrvEZGhgf0="
       ],
       "https://mon.sycamore.ct.letsencrypt.org/2028h1/": [
        "Let's Encrypt Sycamore2028h1",
-       5030,
-       "5YmNojqqLQtPnc79PP8dnoDGwTu1toBIeJbto2BbPUE="
+       5083,
+       "6JJtXcfaIN4xaxidMefLJYJw86lz4QxgbdroH++KrhI="
       ],
       "https://mon.sycamore.ct.letsencrypt.org/2028h2/": [
        "Let's Encrypt Sycamore2028h2",
-       5135,
-       "nvK7ICBKKacEG8fO+mcvirpzwpcuZQvftd2VpmOxERY="
+       5190,
+       "b17pVND6CrHvxmt7poreVFu04T+RLh+5fo4Z4tvqthM="
       ],
       "https://mon.willow.ct.letsencrypt.org/2027h1/": [
        "Let's Encrypt Willow2027h1",
-       1967281906,
-       "CE6u6p6iuIz7+4ZDPZf9Al4S48mcuYyoo3YeVnu20KU="
+       1987395301,
+       "ozuo/OQu/2L7hvVnFS0w7g0IdU687IWLsqtdsKyv09o="
       ],
       "https://mon.willow.ct.letsencrypt.org/2027h2/": [
        "Let's Encrypt Willow2027h2",
-       67916121,
-       "2YPcvJ0vW9ecdFeWXgrhJSw1rq1z9eawgSwcbfxzgag="
+       70536894,
+       "6iLIW/+2ZKHdU7Ahd0svEdqrW3XjYeuaCMtKyu7YVAw="
       ],
       "https://mon.willow.ct.letsencrypt.org/2028h1/": [
        "Let's Encrypt Willow2028h1",
-       5061,
-       "oQSQ6yLTnjLpI3esdZ1VC5zjQOg9thTEybDzy3LD6T4="
+       5115,
+       "ElWoWky5B9TmNvwFZCZdNgvEZFKmBNvlN9xukGuB3C4="
       ],
       "https://mon.willow.ct.letsencrypt.org/2028h2/": [
        "Let's Encrypt Willow2028h2",
-       5136,
-       "phDh9R7qeklnlnhN8VqwG4QPeD2yOC9rzE3wsM+0ag8="
+       5193,
+       "OKIzxeYkxfk6BQiXxCaDaE8V9tklqafau28NMeiRWy8="
       ],
       "https://monument2027h1.mon.ct.sectigo.com/": [
        "Sectigo Monument2027h1",
-       755332904,
-       "A9jhO8Oq9w4Z446KXnbVG113/ocf6V0smFZKGayLSQo="
+       769821497,
+       "JV+bSxV2rOLZ5jOlocfcm2oFTc/nNZxVLJEF2410sK8="
       ],
       "https://monument2027h2.mon.ct.sectigo.com/": [
        "Sectigo Monument2027h2",
-       22631793,
-       "LSAIyvx/awB+wY7h59wl5h6H/Opis7ZZDJ4UhWAIJdA="
+       24504625,
+       "Q+52pS7mGxTAHHxbrafnvA1juGtr+xg8eH+RepW9ib0="
       ],
       "https://monument2028h1.mon.ct.sectigo.com/": [
        "Sectigo Monument2028h1",
-       5024,
-       "cRN7Cy1oD0sF9xBGO/Fo9dmoN7OKs4F95YEIjgiAjyQ="
+       5079,
+       "hh4J+fB4tFBMRRRfWH9bQM+/s6QvkwPeC/v56V8L10w="
       ],
       "https://monument2028h2.mon.ct.sectigo.com/": [
        "Sectigo Monument2028h2",
-       5009,
-       "ZoRbPOLw9cX/iUgapPjaC/75/OhyGWhU3FlweZ7Xjgk="
+       5066,
+       "L5ATnEeJzfdFQji5T3aNxYemhQoKohU8+oB24eoGd+8="
       ],
       "https://rekor.sigstore.dev/api/v1/log#4550998590437189948": [
        "Sigstore Rekor",
-       246944649,
-       "G78MUdZp+hfzunvENQr9X8bqI/yMGw73xlP4dnsrRFU="
+       251145516,
+       "NPDD1Qr6FjLMJKxKK+rjuCYBqbnPtRK/JnHOMenyfgk="
       ],
       "https://sabre2026h2.ct.sectigo.com/": [
        "Sectigo Sabre2026h2",
@@ -8793,193 +8800,193 @@
       ],
       "https://selene.mon.ct.harica.eu/selene2027h1/": [
        "HARICA Selene2027h1",
-       629536618,
-       "rCSiEZtUwbvcH3QyjTFfiNwiJC0Pz7d0sz88+I7o8TA="
+       644360946,
+       "DDDz5W0cPThYTLBr0eqyxYofYhQKQmXGfX+fMmL8xWU="
       ],
       "https://selene.mon.ct.harica.eu/selene2027h2/": [
        "HARICA Selene2027h2",
-       17901988,
-       "2GA4nRNLqfcoS3iy9OD+kfNKEwyK0QSgk1exrBRuCEo="
+       19393353,
+       "AvzAlxTVpqME2xxegFtp/nn0DJvXTjDLFZrt7mcQaVQ="
       ],
       "https://selene.mon.ct.harica.eu/selene2028h1/": [
        "HARICA Selene2028h1",
-       5669,
-       "UUDp4yWBVthtqWAcVB90sOM5jNY8MCVd1f2RGLtlM+4="
+       5727,
+       "4Q8Mw5oUbTCubNiqxluMh5ze45lqNoqM0uWlqOmb3GY="
       ],
       "https://selene.mon.ct.harica.eu/selene2028h2/": [
        "HARICA Selene2028h2",
-       5546,
-       "qDA9vf4+778yxz9AxAGwSdQD+dfEcvVUD+il1Y3I6kU="
+       5604,
+       "hv0/EISuFZNQKUyjpRaabYi+y8iheLEpqrqNx6srnHE="
       ],
       "https://sphinx.ct.digicert.com/2026h2/": [
        "DigiCert Sphinx2026h2",
-       2245967645,
-       "SpwVetFodleI+inGctmrQibOKrZDJJrC4QSPBNGnIf0="
+       2247086958,
+       "++rA2lwfVRem/wxhpBJtBrNkX+xj3hGx+IRjuGVHjC4="
       ],
       "https://sphinx.ct.digicert.com/2027h1/": [
        "DigiCert Sphinx2027h1",
-       1194699676,
-       "Pdmwpjb610jZPA/sHiJl6pOaaOwhxhubB4dLAWoIuJM="
+       1211003087,
+       "PrVaxP9g8rcQwFe6hFX+t6ldGo0+42LXmJafnxGvClU="
       ],
       "https://sphinx.ct.digicert.com/2027h2/": [
        "DigiCert Sphinx2027h2",
-       35256133,
-       "HEcQeXn21flf6fbPp6lnkawyRifGu5r8/8vg3LMTm9A="
+       38184970,
+       "Trajvgbym/zBmUytIXjb7f7JM4FIdasJQ7DjDQ2Gh20="
       ],
       "https://statue2027h1.mon.ct.sectigo.com/": [
        "Sectigo Statue2027h1",
-       755402857,
-       "KUur8CvQG57hYnrr1lc85ukksfpk41/AUXcvmO/S8Q0="
+       769890798,
+       "BeBtRNyhNZULHO9Dvxnaqx80pxYLeXOkBZh9uecYJKc="
       ],
       "https://statue2027h2.mon.ct.sectigo.com/": [
        "Sectigo Statue2027h2",
-       22631593,
-       "/6ADIt1lYZcvYCDmeanSWBkeK143k3V6nwYdAMH8DmI="
+       24504558,
+       "KK/yECLqJXCTJ9U7jNjRpL/+0z8mYD28+rqb/NDpGQk="
       ],
       "https://statue2028h1.mon.ct.sectigo.com/": [
        "Sectigo Statue2028h1",
-       5037,
-       "wac9pHBy7w1Saa1dx3taNoGROxzslPV1mDmmOn40I4c="
+       5093,
+       "kurUw+wAz63Q0ssNxe/IvJT4B7eNZ56Avc/17FthWyY="
       ],
       "https://statue2028h2.mon.ct.sectigo.com/": [
        "Sectigo Statue2028h2",
-       5005,
-       "YuSMb8ReUP+NHE57TgRuXEb7beIe+X9brVFWzqUy+C8="
+       5061,
+       "pQ3xHyS4QCllT0amFGgfhODClGJpYzNxCEs5UMcTkQY="
       ],
       "https://storage.googleapis.com/parcelyard2026h2.prod.certificate.transparency.goog/": [
        "Google ParcelYard2026h2",
-       1713560429,
-       "ym3tDnFPg+w5jtlK3aJ+olqtnq5FWqZe51+4/kSaehg="
+       1714481920,
+       "b8Wtb30pArBAt6XM76gVAV/DZU/+z8kjXWV+Gi80Yhc="
       ],
       "https://storage.googleapis.com/parcelyard2027h1.prod.certificate.transparency.goog/": [
        "Google ParcelYard2027h1",
-       1626345170,
-       "WVptIOk36PUIR0CWOJpMuqbRedXTOO6BsI47+XANFz4="
+       1648075760,
+       "oJukugoyO53Xwx/k2n2LUnwtIKeHMG1CPgLFJZw5d7c="
       ],
       "https://storage.googleapis.com/parcelyard2027h2.prod.certificate.transparency.goog/": [
        "Google ParcelYard2027h2",
-       17283139,
-       "SlzwpExME1WLpbl7YEC5IgoO3nEHbNbxt7Ejmb3ddV0="
+       18648605,
+       "/EG648+FiaHfgMj2iafYAuMwt1sPJoS9BbLB9uq+h/s="
       ],
       "https://storage.googleapis.com/plumbersarms2026h2.prod.certificate.transparency.goog/": [
        "Google PlumbersArms2026h2",
-       1712976169,
-       "xMYdO8fe/rS/V+pG8mxenkG4ioKCOlsokLoNYN3PFYA="
+       1713898377,
+       "6t4NSqr1TZT8sOuu3LpHgmSC4da7OZX7p9NcKiUmW3I="
       ],
       "https://storage.googleapis.com/plumbersarms2027h1.prod.certificate.transparency.goog/": [
        "Google PlumbersArms2027h1",
-       1626155744,
-       "EfC36BQFTlZ07NZzv1TbKppxUagq1evwn7gbD4d+Cfs="
+       1647807357,
+       "IOZj7uT6Mh6Ys6WcQ12PbE0ADbBJ628jdQajZjLPGAA="
       ],
       "https://storage.googleapis.com/plumbersarms2027h2.prod.certificate.transparency.goog/": [
        "Google PlumbersArms2027h2",
-       17307184,
-       "8CFQSnnphwoWmHf69mdL6ocWkGlpqyK4pHg66zOvAJQ="
+       18675497,
+       "hBik0Qm9cJVN8aVtUmfgIw5jh27vgFKysGW724+nPcU="
       ],
       "https://sum.golang.org/latest": [
        "Go checksum database",
-       74944022,
-       "Y3UI/EyXX0Ov1UzMAnbdeZNxp1AWiUKcVL/zbnY4b58="
+       75040457,
+       "ochHBpVetNlhmKhdpbXyY5J6Yo0k3JR1aD4MqMs+Efo="
       ],
       "https://tiger2026h2.ct.sectigo.com/": [
        "Sectigo Tiger2026h2",
-       2560455743,
-       "aaq0hfCxEk3BANm9zsYnEaD0d0QXCVgOjqBYtK+3wOY="
+       2561569070,
+       "asS9PZZm55OkhBiOiTn+Nfypc6Ax0660WEJSaHK1EXk="
       ],
       "https://tiger2027h1.ct.sectigo.com/": [
        "Sectigo Tiger2027h1",
-       1688290492,
-       "7E1wIhskQhLlIs1gC0YctkNcgAyDt4njK9uqARBOv6I="
+       1707179860,
+       "sEDqhS7kve9xMzehp5Er4uMXJMAYU1o9yV230Wg8zYc="
       ],
       "https://tiger2027h2.ct.sectigo.com/": [
        "Sectigo Tiger2027h2",
-       30923851,
-       "e1VZxL13F95DjvHEQWYd2y6u74iJLLMl8ftozuMjSQc="
+       33451183,
+       "MI6pKaUo+s20GRozLjODYnStTMUuX+4fHUAqdqJyVAk="
       ],
       "https://tile-luoshu2028h1.trustasia.com/luoshu2028h1/": [
        "TrustAsia Luoshu2028h1",
-       8281,
-       "HPbwFi0syA0iJxAw9GlQ+yu0vf0p5nHLfwvw9kRbPHc="
+       8346,
+       "O6+4SgPxVfA0Y3RJ1U13iJGB/T3vIp0lpAqYn4hK2wY="
       ],
       "https://tile-luoshu2028h2.trustasia.com/luoshu2028h2/": [
        "TrustAsia Luoshu2028h2",
-       8517,
-       "QDQ//ahXpa7CfTXAjIyQ6TEeQ/dRgjzgq9vE+Y+EMCc="
+       8581,
+       "lCLLsEChH3YyZo6Wabph2C6EX8oYD6f0Tgk6FeBhVmo="
       ],
       "https://tile-taiji2028h1.trustasia.com/taiji2028h1/": [
        "TrustAsia Taiji2028h1",
-       6953,
-       "3rtq2uVyT+HDjcluzL66E37yt2lePZC+DjlIF2JtKys="
+       7019,
+       "3759dWIbajPu9aNx942+fWvGqODG7Ns4HWbIOIS5/gU="
       ],
       "https://tile-taiji2028h2.trustasia.com/taiji2028h2/": [
        "TrustAsia Taiji2028h2",
-       7136,
-       "Zm9HOjRZv2e4n81YaSmQM2I8rcy+pVy5qvf+2/uOy2Y="
+       7198,
+       "j+vv/Z919DHyX4xESB35ArKlifAPSXeX8R4CZLNeDpo="
       ],
       "https://trastevere2026h2.skylight.geomys.org/": [
        "Geomys Trastevere2026h2",
-       85934196,
-       "AYowzBiB2kXSq5dU2vIceFUKMnyDA1JXlduU3laXkq8="
+       86796628,
+       "WJ6QtcLLrFwYSXFNvQuls9n08/BWwXPpQFUSDCW57Hk="
       ],
       "https://trastevere2027h1.skylight.geomys.org/": [
        "Geomys Trastevere2027h1",
-       334838233,
-       "vSi9f+Iz095owCyaOIjgMahM/MCsrRkATYkEa/YYEMI="
+       342552788,
+       "kYuv+mB05OJBdtOiPGhnw9H90B0UdcarYj0AOTNn+rQ="
       ],
       "https://trastevere2027h2.skylight.geomys.org/": [
        "Geomys Trastevere2027h2",
-       15237527,
-       "G9D9I8ECCyvYCju0cigCSIZIUVFWvZWb1Efew6XhbUg="
+       16459769,
+       "+U8VbUDyziWZnaaAN5Phh2LWUTsJHPAqga3Vqfvd/uI="
       ],
       "https://trastevere2028h1.skylight.geomys.org/": [
        "Geomys Trastevere2028h1",
-       153074,
-       "AuN4buLqcHJNA/MZn6ND5SXRpF83s/kmSctmiiEwbWA="
+       154633,
+       "o7yR8D3NmI+pq0asjhbwS68DCFNN78O+GTUExk3pB9E="
       ],
       "https://trastevere2028h2.skylight.geomys.org/": [
        "Geomys Trastevere2028h2",
-       153058,
-       "Wqa9z936IK4cVEPc1qnjWc3p0Ux+E7UU14Aw/eAn7O0="
+       154616,
+       "SFILD1ttE4unGDuQbMBmiVdU2hNxWjGZxNzahwV1I04="
       ],
       "https://tuscolo2026h2.skylight.geomys.org/": [
        "Geomys Tuscolo2026h2",
-       1128012679,
-       "H9daEvytPklJ7KlpgkV2KZ7SDMZ3CEvWeBVztgp3pBY="
+       1129131225,
+       "n5gwyoUjKVgdaAbDkn7lJ/J4RGKzLdhvFYkC2PqoAmU="
       ],
       "https://tuscolo2027h1.skylight.geomys.org/": [
        "Geomys Tuscolo2027h1",
-       1331243833,
-       "zJ+F7oOnje7FNqdKLhRUceJMmT4GJHbDYqwTprfYSwI="
+       1348454870,
+       "HTU83cS3FHxRTKa12N+SUj14wjEyVU+5zuQBtwKkCxQ="
       ],
       "https://tuscolo2027h2.skylight.geomys.org/": [
        "Geomys Tuscolo2027h2",
-       28578551,
-       "pKCZbPriJlwDbZHlLj+KC0s795ZaczYhEo2RMrDZKCQ="
+       30953514,
+       "JLJC4mjT8v0PH+VKXFmUDEQT5xo24qM2UAGgyE5gBiw="
       ],
       "https://tuscolo2028h1.skylight.geomys.org/": [
        "Geomys Tuscolo2028h1",
-       153155,
-       "zBgmebj/9zJo4GPJCprHpf14KlDytelZC08SAB1yADg="
+       154714,
+       "RGZMCYR7w9Vtr1vrlJGdpyA1V4A8hRdwsuNw8EHuaRg="
       ],
       "https://tuscolo2028h2.skylight.geomys.org/": [
        "Geomys Tuscolo2028h2",
-       153109,
-       "qG2P8yuwz3dbuofzYNcWnGhUtRZBFWNIPv3UYcZ53ZA="
+       154667,
+       "8CtRR/0PlWF1hA6wh1OUeVvOfq7VChKVaVhDcThiP0U="
       ],
       "https://wyvern.ct.digicert.com/2026h2/": [
        "DigiCert Wyvern2026h2",
-       2296249540,
-       "nyVIuEJ+yl79t3DBZ3g0H0fzqdKex3BoTeMmej1fqYk="
+       2297369617,
+       "JMni4WKmeciKZ/aXXKkU2E+90z0GpFXI8sFmTSrt+f8="
       ],
       "https://wyvern.ct.digicert.com/2027h1/": [
        "DigiCert Wyvern2027h1",
-       1327531235,
-       "55+7Re7112SUbxz9/i1hFe1PDMzXtz1b3u3r2/OTmUs="
+       1346190060,
+       "Tvp5ab6I2pG30qGRn+mO/RIrmNv62u07uU7XSwAxmHk="
       ],
       "https://wyvern.ct.digicert.com/2027h2/": [
        "DigiCert Wyvern2027h2",
-       35346268,
-       "pXRA5Jz+/uQzpv8f7pMr/yZke4QHBxQFDlKM9eZHFBo="
+       38290539,
+       "+wI1MyHYytJG7bnR0FgxLVjF4B/bPJFsuF5F2B3BnfA="
       ]
      },
      "inconsistent_logs": {},
@@ -8987,7 +8994,7 @@
      "network_attested": true,
      "probe_id": "probe-2",
      "proven_split_views": [],
-     "rekor_entries": 4594009435,
+     "rekor_entries": 4598210302,
      "rekor_entries_definition": "4",
      "rekor_v2_entries": null,
      "rekor_v2_entries_definition": "2"
@@ -10512,7 +10519,7 @@
    "ff03b69d21153fc2f3bc223b5478b074b57ccfe1784a893f59eef543a4192ed0"
   ],
   "anchors_verified": false,
-  "as_of_utc": "2026-12-27T13:43:35Z",
+  "as_of_utc": "2026-12-27T16:46:15Z",
   "min_age_days": 0,
   "window_days": {
    "attest": 14,
@@ -10543,9 +10550,9 @@
  "probes": [
   {
    "age_days": 88,
-   "bundles": 1146,
+   "bundles": 1155,
    "contribution": {
-    "bundles_ok": 1122,
+    "bundles_ok": 1131,
     "days_active": 89,
     "layers": 21
    },
@@ -10563,9 +10570,9 @@
   },
   {
    "age_days": 88,
-   "bundles": 1021,
+   "bundles": 1026,
    "contribution": {
-    "bundles_ok": 1015,
+    "bundles_ok": 1020,
     "days_active": 89,
     "layers": 18
    },
@@ -10632,7 +10639,7 @@
    "probe and bundle IDs (probes are numbered instead), times finer than a day, and the names of the GNSS control regions"
   ]
  },
- "published_sha256": "3f9c96086d54c9ab9a9a949a11abe9bf34989a7729fcd638c3c22910d9b3097d",
+ "published_sha256": "eaee97ce51a2a2f164522f66a13d7a7966f56ad261ed8da2e8bdd9dcfeb61037",
  "rejections": [
   {
    "kind": "bundle",
@@ -11927,5 +11934,5 @@
  ],
  "rules_version": "34",
  "type": "nullius.view",
- "view_sha256": "1227797ee6deff430d3073c1eab865459f56b8c219021d376bd3006216fdf719"
+ "view_sha256": "de0959974bd63627f9ae545834b465a390b3e1e30c8c401eb06c4e0da688cc7b"
 }
