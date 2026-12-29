@@ -194,30 +194,30 @@
    "early_coinbase_p2pk_spends": [],
    "headline": {
     "dormant_exposed_spent_sats": {
-     "max": 54228,
-     "median": 54228,
-     "min": 54228,
+     "max": 15600,
+     "median": 15600,
+     "min": 15600,
      "n": 1,
      "networks": 1
     },
     "dormant_hash_protected_sats": {
-     "max": 132802474376,
-     "median": 132802474376,
-     "min": 132802474376,
+     "max": 247070689904,
+     "median": 247070689904,
+     "min": 247070689904,
      "n": 1,
      "networks": 1
     },
     "dormant_revealed_sats": {
-     "max": 9843571986,
-     "median": 9843571986,
-     "min": 9843571986,
+     "max": 112329405610,
+     "median": 112329405610,
+     "min": 112329405610,
      "n": 1,
      "networks": 1
     },
     "witness_v2_plus_outputs": {
-     "max": 0,
-     "median": 0,
-     "min": 0,
+     "max": 2,
+     "median": 2,
+     "min": 2,
      "n": 1,
      "networks": 1
     }
@@ -225,55 +225,72 @@
    "probes": [
     {
      "continues_previous": true,
-     "created_utc": "2026-12-28",
-     "dormant_exposed_inputs": 6,
-     "dormant_exposed_spent_sats": 54228,
-     "dormant_hash_protected_sats": 132802474376,
-     "dormant_revealed_sats": 9843571986,
+     "created_utc": "2026-12-29",
+     "dormant_exposed_inputs": 2,
+     "dormant_exposed_spent_sats": 15600,
+     "dormant_hash_protected_sats": 247070689904,
+     "dormant_revealed_sats": 112329405610,
      "early_coinbase_p2pk_spends": [],
      "eligible": true,
-     "from_height": 981868,
+     "from_height": 982053,
      "gap_before": null,
      "network_attested": true,
      "probe_id": "probe-1",
-     "to_height": 982052,
-     "witness_v2_plus_list": [],
-     "witness_v2_plus_outputs": 0
+     "to_height": 982212,
+     "witness_v2_plus_list": [
+      {
+       "height": 982193,
+       "program_bytes": 30,
+       "sats": 546,
+       "txid": "c72dd896121403ec781e0c0159a8f7536270bafc4b4363f1339a7ac5cb4aa36b",
+       "version": 12,
+       "vout": 6
+      },
+      {
+       "height": 982193,
+       "program_bytes": 18,
+       "sats": 546,
+       "txid": "910ee3ce05bae4f63f722e2ab79ae953f0853de208a4ba86a5e4fff2594b073e",
+       "version": 12,
+       "vout": 1
+      }
+     ],
+     "witness_v2_plus_outputs": 2
     }
    ]
   },
   "flow": {
    "headline": {
     "exposed_value_share": {
-     "max": 0.12163997,
-     "median": 0.12163997,
-     "min": 0.12163997,
+     "max": 0.14582818,
+     "median": 0.14582818,
+     "min": 0.14582818,
      "n": 1,
      "networks": 1
     },
     "to_revealed_value_share": {
-     "max": 0.55978557,
-     "median": 0.55978557,
-     "min": 0.55978557,
+     "max": 0.73321668,
+     "median": 0.73321668,
+     "min": 0.73321668,
      "n": 1,
      "networks": 1
     }
    },
    "probes": [
     {
-     "created_utc": "2026-12-28",
+     "created_utc": "2026-12-29",
      "eligible": true,
-     "exposed_value_share": 0.12163997,
+     "exposed_value_share": 0.14582818,
      "network_attested": true,
      "probe_id": "probe-1",
-     "to_revealed_value_share": 0.55978557,
+     "to_revealed_value_share": 0.73321668,
      "window": {
-      "blocks": 171,
-      "from_block_time": 1798399209,
-      "from_height": 981878,
+      "blocks": 148,
+      "from_block_time": 1798489970,
+      "from_height": 982061,
       "hours": 24.0,
-      "to_block_time": 1798484164,
-      "to_height": 982048
+      "to_block_time": 1798576156,
+      "to_height": 982208
      }
     }
    ]
@@ -10562,7 +10579,7 @@
    "ff03b69d21153fc2f3bc223b5478b074b57ccfe1784a893f59eef543a4192ed0"
   ],
   "anchors_verified": false,
-  "as_of_utc": "2026-12-29T19:39:31Z",
+  "as_of_utc": "2026-12-29T21:57:45Z",
   "min_age_days": 0,
   "window_days": {
    "attest": 14,
@@ -10593,9 +10610,9 @@
  "probes": [
   {
    "age_days": 90,
-   "bundles": 1186,
+   "bundles": 1188,
    "contribution": {
-    "bundles_ok": 1162,
+    "bundles_ok": 1164,
     "days_active": 91,
     "layers": 21
    },
@@ -10682,7 +10699,7 @@
    "probe and bundle IDs (probes are numbered instead), times finer than a day, and the names of the GNSS control regions"
   ]
  },
- "published_sha256": "99e265eb0acd8f210a463b6f62bdefeb27a270c56a679a6606808c36b00d865c",
+ "published_sha256": "e5ffa69d16f6fdf6b99015c95a4d8a725590011e877b5a5813243f9b0989020c",
  "rejections": [
   {
    "kind": "bundle",
@@ -11992,5 +12009,5 @@
  ],
  "rules_version": "34",
  "type": "nullius.view",
- "view_sha256": "93a3edbb3ac3c7fb0ccd66e96daab592acf33e9a8480f29487a6c274e79c730e"
+ "view_sha256": "3291519a79a3a75919e4b127de8035207873272377d1e86ad4e4f5b9b0e60053"
 }
