@@ -301,8 +301,8 @@
    "controls_spoofed": [],
    "headline": {
     "regions_affected_share": {
-     "max": 0.166667,
-     "median": 0.0,
+     "max": 0.2,
+     "median": 0.0833335,
      "min": 0.0,
      "n": 4,
      "networks": 4
@@ -317,68 +317,70 @@
    },
    "probes": [
     {
-     "affected_regions": [],
+     "affected_regions": [
+      "black_sea_west"
+     ],
      "by_region": {
       "baltic_gdansk": {
-       "affected": false,
+       "affected": null,
        "poor_nic_share": [
-        0.0556,
-        0.0833
+        null,
+        null
        ],
        "qualifying": {
-        "adsb.fi": 36,
-        "adsb.lol": 36
+        "adsb.fi": 2,
+        "adsb.lol": 2
        },
        "role": "reported",
-       "sources_agree": true
+       "sources_agree": null
       },
       "black_sea_west": {
-       "affected": false,
+       "affected": true,
        "poor_nic_share": [
-        0.0364,
-        0.0364
+        0.1667,
+        0.2564
        ],
        "qualifying": {
-        "adsb.fi": 55,
-        "adsb.lol": 55
+        "adsb.fi": 42,
+        "adsb.lol": 39
        },
        "role": "reported",
        "sources_agree": true
       },
       "control-1": {
-       "affected": false,
+       "affected": null,
        "poor_nic_share": [
-        0.0,
-        0.0
+        null,
+        null
        ],
        "qualifying": {
-        "adsb.fi": 80,
-        "adsb.lol": 80
+        "adsb.fi": 11,
+        "adsb.lol": 11
        },
        "role": "control",
-       "sources_agree": true
+       "sources_agree": null
       },
       "control-2": {
-       "affected": false,
+       "affected": null,
        "poor_nic_share": [
-        0.01,
-        0.0101
+        null,
+        null
        ],
        "qualifying": {
-        "adsb.fi": 99,
-        "adsb.lol": 100
+        "adsb.fi": 14,
+        "adsb.lol": 14
        },
        "role": "control",
-       "sources_agree": true
+       "sources_agree": null
       },
       "control-3": {
        "affected": false,
        "poor_nic_share": [
-        0.0,
-        0.0
+        0.027,
+        0.027
        ],
        "qualifying": {
-        "adsb.fi": 20,
+        "adsb.fi": 37,
         "adsb.lol": 0
        },
        "role": "control",
@@ -391,8 +393,8 @@
         null
        ],
        "qualifying": {
-        "adsb.fi": 1,
-        "adsb.lol": 1
+        "adsb.fi": 3,
+        "adsb.lol": 3
        },
        "role": "control",
        "sources_agree": null
@@ -404,8 +406,8 @@
         0.0
        ],
        "qualifying": {
-        "adsb.fi": 141,
-        "adsb.lol": 98
+        "adsb.fi": 114,
+        "adsb.lol": 95
        },
        "role": "control",
        "sources_agree": true
@@ -417,13 +419,26 @@
         0.0
        ],
        "qualifying": {
-        "adsb.fi": 34,
-        "adsb.lol": 37
+        "adsb.fi": 27,
+        "adsb.lol": 28
        },
        "role": "reported",
        "sources_agree": true
       },
       "gulf_of_finland": {
+       "affected": null,
+       "poor_nic_share": [
+        null,
+        null
+       ],
+       "qualifying": {
+        "adsb.fi": 0,
+        "adsb.lol": 0
+       },
+       "role": "reported",
+       "sources_agree": null
+      },
+      "levant": {
        "affected": null,
        "poor_nic_share": [
         null,
@@ -436,28 +451,15 @@
        "role": "reported",
        "sources_agree": null
       },
-      "levant": {
-       "affected": null,
-       "poor_nic_share": [
-        null,
-        null
-       ],
-       "qualifying": {
-        "adsb.fi": 5,
-        "adsb.lol": 5
-       },
-       "role": "reported",
-       "sources_agree": null
-      },
       "persian_gulf": {
        "affected": false,
        "poor_nic_share": [
-        0.0484,
-        0.0645
+        0.0204,
+        0.0204
        ],
        "qualifying": {
-        "adsb.fi": 62,
-        "adsb.lol": 62
+        "adsb.fi": 49,
+        "adsb.lol": 49
        },
        "role": "reported",
        "sources_agree": true
@@ -469,7 +471,7 @@
         null
        ],
        "qualifying": {
-        "adsb.fi": 5,
+        "adsb.fi": 9,
         "adsb.lol": 0
        },
        "role": "reported",
@@ -478,11 +480,11 @@
      },
      "controls_affected": [],
      "controls_spoofed": [],
-     "created_utc": "2026-12-29",
+     "created_utc": "2026-12-30",
      "eligible": true,
      "network_attested": true,
      "probe_id": "probe-1",
-     "regions_affected_share": 0.0,
+     "regions_affected_share": 0.2,
      "spoofing_regions": [],
      "spoofing_regions_share": 0.0
     },
@@ -1895,11 +1897,11 @@
   },
   "rpki": {
    "by_signature_family": {
-    "RSA": 531444
+    "RSA": 540584
    },
    "by_subject_key": {
     "ECDSA-P-256": 3,
-    "RSA-2048": 472944
+    "RSA-2048": 481432
    },
    "headline": {
     "pq_signed_share": {
@@ -1910,8 +1912,8 @@
      "networks": 2
     },
     "published_objects": {
-     "max": 540030,
-     "median": 535737.0,
+     "max": 540584,
+     "median": 536014.0,
      "min": 531444,
      "n": 2,
      "networks": 2
@@ -1924,8 +1926,8 @@
      "networks": 2
     },
     "validated_payloads": {
-     "max": 1051980,
-     "median": 1002136.5,
+     "max": 1053915,
+     "median": 1003104.0,
      "min": 952293,
      "n": 2,
      "networks": 2
@@ -2208,13 +2210,13 @@
     },
     {
      "by_signature_family": {
-      "RSA": 540030
+      "RSA": 540584
      },
      "by_subject_key": {
       "ECDSA-P-256": 3,
-      "RSA-2048": 480956
+      "RSA-2048": 481432
      },
-     "created_utc": "2026-12-23",
+     "created_utc": "2026-12-30",
      "eligible": true,
      "network_attested": true,
      "objects_by_repository": {
@@ -2224,33 +2226,36 @@
       "https://ca.rg.net/rrdp/notify.xml": 15,
       "https://chloe.sobornost.net/rpki/notification.xml": 3,
       "https://cloudie.rpki.app/rrdp/notification.xml": 438,
-      "https://krill.47272.net/rrdp/notification.xml": 241,
+      "https://krill.47272.net/rrdp/notification.xml": 247,
       "https://krill.accuristechnologies.ca/rrdp/notification.xml": 52,
       "https://krill.clnexus.dev/rrdp/notification.xml": 7,
+      "https://krill.cxy.hk/rrdp/notification.xml": 12,
       "https://krill.dacs.utwente.nl/rrdp/notification.xml": 9,
-      "https://krill.dispaisy.systems/rrdp/notification.xml": 38,
+      "https://krill.dispaisy.systems/rrdp/notification.xml": 39,
       "https://krill.peering.ee.columbia.edu/rrdp/notification.xml": 13,
       "https://krill.peravix.group/rrdp/notification.xml": 3,
-      "https://krill.proxy-arp.network/rrdp/notification.xml": 38,
+      "https://krill.proxy-arp.network/rrdp/notification.xml": 41,
       "https://krill.rg.net/rrdp/notification.xml": 16,
       "https://krill.rpki-measurement.site/rrdp/notification.xml": 9,
       "https://krill.sy5.nsw.au.infininet.com.au/rrdp/notification.xml": 29,
-      "https://magellan.ipxo.com/rrdp/notification.xml": 482,
+      "https://magellan.ipxo.com/rrdp/notification.xml": 484,
       "https://repo.nkn.in/notification.xml": 4,
       "https://repo.rpki.space/rrdp/notification.xml": 103,
       "https://repo2.nkn.in/notification.xml": 23,
+      "https://repodepot.cacapondigital.com/rrdp/notification.xml": 6,
       "https://rov-measurements.nlnetlabs.net/rrdp/notification.xml": 2,
       "https://rpki-01.pdxnet.uk/rrdp/notification.xml": 95,
       "https://rpki-pp.com/rrdp/notification.xml": 17,
       "https://rpki-publication.haruue.net/rrdp/notification.xml": 6,
       "https://rpki-repo.datahub-ix.net/rrdp/notification.xml": 6,
       "https://rpki-repo.netplanety.com.br/rrdp/notification.xml": 7,
-      "https://rpki-repo.registro.br/rrdp/notification.xml": 32897,
-      "https://rpki-repository.nic.ad.jp/rrdp/ap/notification.xml": 8727,
-      "https://rpki-rrdp.idnic.net/rrdp/notification.xml": 16719,
+      "https://rpki-repo.registro.br/rrdp/notification.xml": 32801,
+      "https://rpki-repository.nic.ad.jp/rrdp/ap/notification.xml": 8732,
+      "https://rpki-rrdp-as.211729.best/rrdp/notification.xml": 5,
+      "https://rpki-rrdp.idnic.net/rrdp/notification.xml": 16766,
       "https://rpki-rrdp.mnihyc.com/rrdp/notification.xml": 6,
       "https://rpki-rrdp.us-east-2.amazonaws.com/rrdp/08c2f264-23f9-49fb-9d43-f8b50bec9261/notification.xml": 1488,
-      "https://rpki-rrdp.us-east-2.amazonaws.com/rrdp/20aa329b-fc52-4c61-bf53-09725c042942/notification.xml": 6870,
+      "https://rpki-rrdp.us-east-2.amazonaws.com/rrdp/20aa329b-fc52-4c61-bf53-09725c042942/notification.xml": 6865,
       "https://rpki-rrdp.us-east-2.amazonaws.com/rrdp/2df51cd2-e6af-493a-a88a-3221d01f7d90/notification.xml": 22,
       "https://rpki-rrdp.us-east-2.amazonaws.com/rrdp/2f059a21-d41b-4846-b7ae-7ea38c32fd4c/notification.xml": 44,
       "https://rpki-rrdp.us-east-2.amazonaws.com/rrdp/395c874a-bcf9-4f7c-b900-d255072c3ee7/notification.xml": 74,
@@ -2273,7 +2278,7 @@
       "https://rpki-rrdp.us-east-2.amazonaws.com/rrdp/db9a372a-09bc-4a32-bfe4-8c48e5dbd219/notification.xml": 19,
       "https://rpki-rrdp.us-east-2.amazonaws.com/rrdp/dba8f01c-9669-44a3-ac6e-db2edb099b84/notification.xml": 1205,
       "https://rpki-rrdp.us-east-2.amazonaws.com/rrdp/dfd7f6d3-e6e9-4987-9ae7-d052c5353898/notification.xml": 10,
-      "https://rpki-rrdp.us-east-2.amazonaws.com/rrdp/e72d8db0-4728-4fc1-bdd8-471129866362/notification.xml": 176,
+      "https://rpki-rrdp.us-east-2.amazonaws.com/rrdp/e72d8db0-4728-4fc1-bdd8-471129866362/notification.xml": 188,
       "https://rpki-rrdp.us-east-2.amazonaws.com/rrdp/e7518af5-a343-428d-bf78-f982b6e60505/notification.xml": 6742,
       "https://rpki-rrdp.us-east-2.amazonaws.com/rrdp/f703696e-e47b-4c20-bd93-6f80904e42d2/notification.xml": 3993,
       "https://rpki-rrdp.us-east-2.amazonaws.com/rrdp/fd36ad64-200f-4064-84a8-3c7cc91cdece/notification.xml": 5,
@@ -2294,10 +2299,8 @@
       "https://rpki.gns.net.br/rrdp/notification.xml": 8,
       "https://rpki.komorebi.network:3030/rrdp/notification.xml": 18,
       "https://rpki.luys.cloud/rrdp/notification.xml": 6,
-      "https://rpki.multacom.com/rrdp/notification.xml": 16,
       "https://rpki.n3solucoes.com.br/rrdp/notification.xml": 4,
       "https://rpki.nellicus.net/rrdp/notification.xml": 22,
-      "https://rpki.net.baiyuexiao.cn/rrdp/notification.xml": 5,
       "https://rpki.novacloud-hosting.com/rrdp/notification.xml": 8,
       "https://rpki.owl.net/rrdp/notification.xml": 28,
       "https://rpki.pudu.be/rrdp/notification.xml": 24,
@@ -2312,43 +2315,41 @@
       "https://rpki.xindi.eu/rrdp/notification.xml": 25,
       "https://rrdp-ipv4.prefixlogic.com/rrdp/notification.xml": 3,
       "https://rrdp-rpki.inara.pk/rrdp/notification.xml": 4,
-      "https://rrdp-rps.arin.net/notification.xml": 2889,
-      "https://rrdp-rps.cnnic.cn/rrdp/notification.xml": 8967,
-      "https://rrdp.afrinic.net/notification.xml": 17461,
-      "https://rrdp.apnic.net/notification.xml": 51747,
-      "https://rrdp.arin.net/notification.xml": 201280,
+      "https://rrdp-rps.arin.net/notification.xml": 2913,
+      "https://rrdp-rps.cnnic.cn/rrdp/notification.xml": 8972,
+      "https://rrdp.afrinic.net/notification.xml": 17477,
+      "https://rrdp.apnic.net/notification.xml": 51874,
+      "https://rrdp.arin.net/notification.xml": 201612,
       "https://rrdp.as214749.net/rrdp/notification.xml": 11,
       "https://rrdp.ip.deals/rrdp/notification.xml": 2,
       "https://rrdp.krill.nlnetlabs.nl/notification.xml": 19,
-      "https://rrdp.lacnic.net/rrdp/notification.xml": 28862,
-      "https://rrdp.paas.rpki.ripe.net/notification.xml": 11807,
+      "https://rrdp.lacnic.net/rrdp/notification.xml": 28894,
+      "https://rrdp.paas.rpki.ripe.net/notification.xml": 11815,
       "https://rrdp.prefixlogic.com/rrdp/notification.xml": 3,
-      "https://rrdp.ripe.net/notification.xml": 125543,
+      "https://rrdp.ripe.net/notification.xml": 125577,
       "https://rrdp.rp.ki/notification.xml": 91,
       "https://rrdp.rpki.tianhai.link/rrdp/notification.xml": 25,
-      "https://rrdp.sub.apnic.net/notification.xml": 509,
+      "https://rrdp.sub.apnic.net/notification.xml": 508,
       "https://rrdp.twnic.tw/rrdp/notification.xml": 3110,
       "https://rsync.rpki.as205941.org/rrdp/notification.xml": 65,
       "https://sakuya.nat.moe/rrdp/notification.xml": 9
      },
-     "payloads_sha256": "8a922b429c03730dabd4333e90cd0bbc4c26f0c40a1495ed4477f0442a2509be",
+     "payloads_sha256": "32d416b1a8a275e5dd321ffb2c4a41e219606ee5f4e21a50b9041b9217600538",
      "pq_signed_share": 0.0,
      "probe_id": "probe-2",
-     "published_objects": 540030,
+     "published_objects": 540584,
      "repositories": {
       "attempted": 135,
       "failed": [
        "https://byhill.denotification.xml",
        "https://feo.tla.org/rrdp/notification.xml",
        "https://krill.ca-bc-01.ssmidge.xyz/rrdp/notification.xml",
-       "https://krill.cxy.hk/rrdp/notification.xml",
        "https://krill.immarket.space/rrdp/notification.xml",
        "https://krill.ipgua.com:3030/rrdp/notification.xml",
        "https://krill.signalx.cloud/rrdp/notification.xml",
        "https://krill.stonham.uk/rrdp/notification.xml",
        "https://orca.rg.net/rrdp/notification.xml",
        "https://repo.kagl.me/rpki/notification.xml",
-       "https://repodepot.wildtky.com/rrdp/notification.xml",
        "https://rki.plasmanodes.com/rrdp/notification.xml",
        "https://rpki.as215605.net/rrdp/notification.xml",
        "https://rpki.co/rrdp/notification.xml",
@@ -2356,6 +2357,7 @@
        "https://rpki.gxt.network/rrdp/notification.xml",
        "https://rpki.leitecastro.com/notification.xml",
        "https://rpki.miralium.net/rrdp/notification.xml",
+       "https://rpki.multacom.com/rrdp/notification.xml",
        "https://rpki.oblock.wtf/rrdp/notification.xml",
        "https://rpki.shrdserv.com/rrdp/notification.xml",
        "https://rpki.ssmidge.xyz/rrdp/notification.xml",
@@ -2363,124 +2365,125 @@
        "https://rpki.xa.wiki/rrdp/notification.xml"
       ],
       "hash_mismatch": 0,
-      "read": 112
+      "read": 113
      },
      "serials": {
-      "https://akane.maru.co.jp/oshirase.xml": "1288",
-      "https://alias.rpki-measurement.site/rrdp/notification.xml": "474",
-      "https://ca.nat.moe/rrdp/notification.xml": "2081",
-      "https://ca.rg.net/rrdp/notify.xml": "123522",
-      "https://chloe.sobornost.net/rpki/notification.xml": "24",
-      "https://cloudie.rpki.app/rrdp/notification.xml": "10715",
-      "https://krill.47272.net/rrdp/notification.xml": "4806",
-      "https://krill.accuristechnologies.ca/rrdp/notification.xml": "5739",
-      "https://krill.clnexus.dev/rrdp/notification.xml": "612",
-      "https://krill.dacs.utwente.nl/rrdp/notification.xml": "798",
-      "https://krill.dispaisy.systems/rrdp/notification.xml": "654",
-      "https://krill.peering.ee.columbia.edu/rrdp/notification.xml": "669",
-      "https://krill.peravix.group/rrdp/notification.xml": "290",
-      "https://krill.proxy-arp.network/rrdp/notification.xml": "945",
-      "https://krill.rg.net/rrdp/notification.xml": "2496",
-      "https://krill.rpki-measurement.site/rrdp/notification.xml": "58182",
+      "https://akane.maru.co.jp/oshirase.xml": "1313",
+      "https://alias.rpki-measurement.site/rrdp/notification.xml": "494",
+      "https://ca.nat.moe/rrdp/notification.xml": "2089",
+      "https://ca.rg.net/rrdp/notify.xml": "123861",
+      "https://chloe.sobornost.net/rpki/notification.xml": "26",
+      "https://cloudie.rpki.app/rrdp/notification.xml": "10773",
+      "https://krill.47272.net/rrdp/notification.xml": "4865",
+      "https://krill.accuristechnologies.ca/rrdp/notification.xml": "5765",
+      "https://krill.clnexus.dev/rrdp/notification.xml": "630",
+      "https://krill.cxy.hk/rrdp/notification.xml": "989",
+      "https://krill.dacs.utwente.nl/rrdp/notification.xml": "837",
+      "https://krill.dispaisy.systems/rrdp/notification.xml": "692",
+      "https://krill.peering.ee.columbia.edu/rrdp/notification.xml": "678",
+      "https://krill.peravix.group/rrdp/notification.xml": "299",
+      "https://krill.proxy-arp.network/rrdp/notification.xml": "1059",
+      "https://krill.rg.net/rrdp/notification.xml": "2531",
+      "https://krill.rpki-measurement.site/rrdp/notification.xml": "67526",
       "https://krill.sy5.nsw.au.infininet.com.au/rrdp/notification.xml": "406",
-      "https://magellan.ipxo.com/rrdp/notification.xml": "11584",
-      "https://repo.nkn.in/notification.xml": "184",
-      "https://repo.rpki.space/rrdp/notification.xml": "11274",
-      "https://repo2.nkn.in/notification.xml": "469",
-      "https://rov-measurements.nlnetlabs.net/rrdp/notification.xml": "1722",
-      "https://rpki-01.pdxnet.uk/rrdp/notification.xml": "7771",
-      "https://rpki-pp.com/rrdp/notification.xml": "20020",
+      "https://magellan.ipxo.com/rrdp/notification.xml": "11653",
+      "https://repo.nkn.in/notification.xml": "194",
+      "https://repo.rpki.space/rrdp/notification.xml": "11330",
+      "https://repo2.nkn.in/notification.xml": "497",
+      "https://repodepot.cacapondigital.com/rrdp/notification.xml": "7",
+      "https://rov-measurements.nlnetlabs.net/rrdp/notification.xml": "1731",
+      "https://rpki-01.pdxnet.uk/rrdp/notification.xml": "7824",
+      "https://rpki-pp.com/rrdp/notification.xml": "20047",
       "https://rpki-publication.haruue.net/rrdp/notification.xml": "1113",
-      "https://rpki-repo.datahub-ix.net/rrdp/notification.xml": "61",
-      "https://rpki-repo.netplanety.com.br/rrdp/notification.xml": "184",
-      "https://rpki-repo.registro.br/rrdp/notification.xml": "87513",
-      "https://rpki-repository.nic.ad.jp/rrdp/ap/notification.xml": "189160",
-      "https://rpki-rrdp.idnic.net/rrdp/notification.xml": "389833",
-      "https://rpki-rrdp.mnihyc.com/rrdp/notification.xml": "4607",
-      "https://rpki-rrdp.us-east-2.amazonaws.com/rrdp/08c2f264-23f9-49fb-9d43-f8b50bec9261/notification.xml": "8160",
-      "https://rpki-rrdp.us-east-2.amazonaws.com/rrdp/20aa329b-fc52-4c61-bf53-09725c042942/notification.xml": "30923",
-      "https://rpki-rrdp.us-east-2.amazonaws.com/rrdp/2df51cd2-e6af-493a-a88a-3221d01f7d90/notification.xml": "596",
-      "https://rpki-rrdp.us-east-2.amazonaws.com/rrdp/2f059a21-d41b-4846-b7ae-7ea38c32fd4c/notification.xml": "1655",
-      "https://rpki-rrdp.us-east-2.amazonaws.com/rrdp/395c874a-bcf9-4f7c-b900-d255072c3ee7/notification.xml": "88",
-      "https://rpki-rrdp.us-east-2.amazonaws.com/rrdp/42582c67-dd3f-4bc5-ba60-e97e552c6e35/notification.xml": "1560",
-      "https://rpki-rrdp.us-east-2.amazonaws.com/rrdp/517f3ed7-58b5-4796-be37-14d62e48f056/notification.xml": "2496",
-      "https://rpki-rrdp.us-east-2.amazonaws.com/rrdp/54602fb0-a9d4-4f9f-b0ca-be2a139ea92b/notification.xml": "129300",
-      "https://rpki-rrdp.us-east-2.amazonaws.com/rrdp/602a26e5-4a9e-4e5e-89f0-ef891490d9c9/notification.xml": "1568",
-      "https://rpki-rrdp.us-east-2.amazonaws.com/rrdp/62b3479e-d188-4fbf-a2b8-0558d7e495cd/notification.xml": "86",
-      "https://rpki-rrdp.us-east-2.amazonaws.com/rrdp/708aafaf-00b4-485b-854c-0b32ca30f57b/notification.xml": "1780",
-      "https://rpki-rrdp.us-east-2.amazonaws.com/rrdp/71e5236f-c6f1-4928-a1b9-8def09c06085/notification.xml": "1508",
-      "https://rpki-rrdp.us-east-2.amazonaws.com/rrdp/967a255c-d680-42d3-9ec3-ecb3f9da088c/notification.xml": "3979",
-      "https://rpki-rrdp.us-east-2.amazonaws.com/rrdp/98c1c974-4608-4b75-8781-dc145101a9bd/notification.xml": "16019",
-      "https://rpki-rrdp.us-east-2.amazonaws.com/rrdp/a841823c-a10d-477c-bfdf-4086f0b1594c/notification.xml": "1561",
-      "https://rpki-rrdp.us-east-2.amazonaws.com/rrdp/b3f6b688-cff4-402f-97d5-02f6f1886b7e/notification.xml": "1511",
-      "https://rpki-rrdp.us-east-2.amazonaws.com/rrdp/b8a1dd25-c313-4f25-ac21-bf55514d9c7d/notification.xml": "2123",
-      "https://rpki-rrdp.us-east-2.amazonaws.com/rrdp/bd48a1fa-3471-4ab2-8508-ad36b96813e4/notification.xml": "1695",
-      "https://rpki-rrdp.us-east-2.amazonaws.com/rrdp/c3cd7c24-12cb-4abc-8fd2-5e2bcbb85ae6/notification.xml": "1817",
-      "https://rpki-rrdp.us-east-2.amazonaws.com/rrdp/c474d778-43cb-4c30-ad6a-39968cbc94bc/notification.xml": "532",
-      "https://rpki-rrdp.us-east-2.amazonaws.com/rrdp/d1dfea23-5e38-441e-9bf7-e1ceb6e86925/notification.xml": "107",
-      "https://rpki-rrdp.us-east-2.amazonaws.com/rrdp/db9a372a-09bc-4a32-bfe4-8c48e5dbd219/notification.xml": "1665",
-      "https://rpki-rrdp.us-east-2.amazonaws.com/rrdp/dba8f01c-9669-44a3-ac6e-db2edb099b84/notification.xml": "5359",
-      "https://rpki-rrdp.us-east-2.amazonaws.com/rrdp/dfd7f6d3-e6e9-4987-9ae7-d052c5353898/notification.xml": "1498",
-      "https://rpki-rrdp.us-east-2.amazonaws.com/rrdp/e72d8db0-4728-4fc1-bdd8-471129866362/notification.xml": "1820",
-      "https://rpki-rrdp.us-east-2.amazonaws.com/rrdp/e7518af5-a343-428d-bf78-f982b6e60505/notification.xml": "5071",
-      "https://rpki-rrdp.us-east-2.amazonaws.com/rrdp/f703696e-e47b-4c20-bd93-6f80904e42d2/notification.xml": "26392",
-      "https://rpki-rrdp.us-east-2.amazonaws.com/rrdp/fd36ad64-200f-4064-84a8-3c7cc91cdece/notification.xml": "237",
-      "https://rpki-rrdp.us-east-2.amazonaws.com/rrdp/ff9fa84e-9783-4a0b-a58d-6dc8e2433d33/notification.xml": "1387",
-      "https://rpki-rrdp.warpnet.xyz/notification.xml": "1011",
-      "https://rpki.admin.freerangecloud.com/rrdp/notification.xml": "12865",
-      "https://rpki.apernet.io/rrdp/notification.xml": "6645",
+      "https://rpki-repo.datahub-ix.net/rrdp/notification.xml": "70",
+      "https://rpki-repo.netplanety.com.br/rrdp/notification.xml": "194",
+      "https://rpki-repo.registro.br/rrdp/notification.xml": "97547",
+      "https://rpki-repository.nic.ad.jp/rrdp/ap/notification.xml": "191831",
+      "https://rpki-rrdp-as.211729.best/rrdp/notification.xml": "18",
+      "https://rpki-rrdp.idnic.net/rrdp/notification.xml": "393830",
+      "https://rpki-rrdp.mnihyc.com/rrdp/notification.xml": "4625",
+      "https://rpki-rrdp.us-east-2.amazonaws.com/rrdp/08c2f264-23f9-49fb-9d43-f8b50bec9261/notification.xml": "8190",
+      "https://rpki-rrdp.us-east-2.amazonaws.com/rrdp/20aa329b-fc52-4c61-bf53-09725c042942/notification.xml": "31126",
+      "https://rpki-rrdp.us-east-2.amazonaws.com/rrdp/2df51cd2-e6af-493a-a88a-3221d01f7d90/notification.xml": "604",
+      "https://rpki-rrdp.us-east-2.amazonaws.com/rrdp/2f059a21-d41b-4846-b7ae-7ea38c32fd4c/notification.xml": "1663",
+      "https://rpki-rrdp.us-east-2.amazonaws.com/rrdp/395c874a-bcf9-4f7c-b900-d255072c3ee7/notification.xml": "95",
+      "https://rpki-rrdp.us-east-2.amazonaws.com/rrdp/42582c67-dd3f-4bc5-ba60-e97e552c6e35/notification.xml": "1568",
+      "https://rpki-rrdp.us-east-2.amazonaws.com/rrdp/517f3ed7-58b5-4796-be37-14d62e48f056/notification.xml": "2510",
+      "https://rpki-rrdp.us-east-2.amazonaws.com/rrdp/54602fb0-a9d4-4f9f-b0ca-be2a139ea92b/notification.xml": "129472",
+      "https://rpki-rrdp.us-east-2.amazonaws.com/rrdp/602a26e5-4a9e-4e5e-89f0-ef891490d9c9/notification.xml": "1576",
+      "https://rpki-rrdp.us-east-2.amazonaws.com/rrdp/62b3479e-d188-4fbf-a2b8-0558d7e495cd/notification.xml": "93",
+      "https://rpki-rrdp.us-east-2.amazonaws.com/rrdp/708aafaf-00b4-485b-854c-0b32ca30f57b/notification.xml": "1787",
+      "https://rpki-rrdp.us-east-2.amazonaws.com/rrdp/71e5236f-c6f1-4928-a1b9-8def09c06085/notification.xml": "1516",
+      "https://rpki-rrdp.us-east-2.amazonaws.com/rrdp/967a255c-d680-42d3-9ec3-ecb3f9da088c/notification.xml": "3988",
+      "https://rpki-rrdp.us-east-2.amazonaws.com/rrdp/98c1c974-4608-4b75-8781-dc145101a9bd/notification.xml": "16864",
+      "https://rpki-rrdp.us-east-2.amazonaws.com/rrdp/a841823c-a10d-477c-bfdf-4086f0b1594c/notification.xml": "1569",
+      "https://rpki-rrdp.us-east-2.amazonaws.com/rrdp/b3f6b688-cff4-402f-97d5-02f6f1886b7e/notification.xml": "1519",
+      "https://rpki-rrdp.us-east-2.amazonaws.com/rrdp/b8a1dd25-c313-4f25-ac21-bf55514d9c7d/notification.xml": "2135",
+      "https://rpki-rrdp.us-east-2.amazonaws.com/rrdp/bd48a1fa-3471-4ab2-8508-ad36b96813e4/notification.xml": "1702",
+      "https://rpki-rrdp.us-east-2.amazonaws.com/rrdp/c3cd7c24-12cb-4abc-8fd2-5e2bcbb85ae6/notification.xml": "1825",
+      "https://rpki-rrdp.us-east-2.amazonaws.com/rrdp/c474d778-43cb-4c30-ad6a-39968cbc94bc/notification.xml": "540",
+      "https://rpki-rrdp.us-east-2.amazonaws.com/rrdp/d1dfea23-5e38-441e-9bf7-e1ceb6e86925/notification.xml": "115",
+      "https://rpki-rrdp.us-east-2.amazonaws.com/rrdp/db9a372a-09bc-4a32-bfe4-8c48e5dbd219/notification.xml": "1672",
+      "https://rpki-rrdp.us-east-2.amazonaws.com/rrdp/dba8f01c-9669-44a3-ac6e-db2edb099b84/notification.xml": "5373",
+      "https://rpki-rrdp.us-east-2.amazonaws.com/rrdp/dfd7f6d3-e6e9-4987-9ae7-d052c5353898/notification.xml": "1505",
+      "https://rpki-rrdp.us-east-2.amazonaws.com/rrdp/e72d8db0-4728-4fc1-bdd8-471129866362/notification.xml": "1840",
+      "https://rpki-rrdp.us-east-2.amazonaws.com/rrdp/e7518af5-a343-428d-bf78-f982b6e60505/notification.xml": "5163",
+      "https://rpki-rrdp.us-east-2.amazonaws.com/rrdp/f703696e-e47b-4c20-bd93-6f80904e42d2/notification.xml": "26409",
+      "https://rpki-rrdp.us-east-2.amazonaws.com/rrdp/fd36ad64-200f-4064-84a8-3c7cc91cdece/notification.xml": "245",
+      "https://rpki-rrdp.us-east-2.amazonaws.com/rrdp/ff9fa84e-9783-4a0b-a58d-6dc8e2433d33/notification.xml": "1394",
+      "https://rpki-rrdp.warpnet.xyz/notification.xml": "1021",
+      "https://rpki.admin.freerangecloud.com/rrdp/notification.xml": "12904",
+      "https://rpki.apernet.io/rrdp/notification.xml": "6666",
       "https://rpki.as207960.net/rrdp/notification.xml": "13789",
-      "https://rpki.as219412.net/rrdp/notification.xml": "271",
-      "https://rpki.athene-center.net/rrdp/notification.xml": "1192",
+      "https://rpki.as219412.net/rrdp/notification.xml": "299",
+      "https://rpki.athene-center.net/rrdp/notification.xml": "1201",
       "https://rpki.axivora.net/rrdp/notification.xml": "857",
-      "https://rpki.blw.moe/rrdp/notification.xml": "975",
-      "https://rpki.cc/rrdp/notification.xml": "18340",
-      "https://rpki.cernet.edu.cn/rrdp/notification.xml": "1182",
-      "https://rpki.cernet.net/rrdp/notification.xml": "1001",
-      "https://rpki.chooyijie.com/rrdp/notification.xml": "28",
-      "https://rpki.fiti.net.cn/rrdp/notification.xml": "322",
-      "https://rpki.gns.net.br/rrdp/notification.xml": "454",
-      "https://rpki.komorebi.network:3030/rrdp/notification.xml": "5405",
-      "https://rpki.luys.cloud/rrdp/notification.xml": "4334",
-      "https://rpki.multacom.com/rrdp/notification.xml": "16631",
-      "https://rpki.n3solucoes.com.br/rrdp/notification.xml": "179",
-      "https://rpki.nellicus.net/rrdp/notification.xml": "3364",
-      "https://rpki.net.baiyuexiao.cn/rrdp/notification.xml": "415",
-      "https://rpki.novacloud-hosting.com/rrdp/notification.xml": "71",
-      "https://rpki.owl.net/rrdp/notification.xml": "4761",
-      "https://rpki.pudu.be/rrdp/notification.xml": "4767",
+      "https://rpki.blw.moe/rrdp/notification.xml": "994",
+      "https://rpki.cc/rrdp/notification.xml": "18396",
+      "https://rpki.cernet.edu.cn/rrdp/notification.xml": "1201",
+      "https://rpki.cernet.net/rrdp/notification.xml": "1038",
+      "https://rpki.chooyijie.com/rrdp/notification.xml": "29",
+      "https://rpki.fiti.net.cn/rrdp/notification.xml": "332",
+      "https://rpki.gns.net.br/rrdp/notification.xml": "464",
+      "https://rpki.komorebi.network:3030/rrdp/notification.xml": "5434",
+      "https://rpki.luys.cloud/rrdp/notification.xml": "4343",
+      "https://rpki.n3solucoes.com.br/rrdp/notification.xml": "188",
+      "https://rpki.nellicus.net/rrdp/notification.xml": "3403",
+      "https://rpki.novacloud-hosting.com/rrdp/notification.xml": "81",
+      "https://rpki.owl.net/rrdp/notification.xml": "4780",
+      "https://rpki.pudu.be/rrdp/notification.xml": "4803",
       "https://rpki.qs.nu/rrdp/notification.xml": "5088",
-      "https://rpki.rand.apnic.net/rrdp/notification.xml": "2590",
-      "https://rpki.roa.net/rrdp/notification.xml": "31074",
-      "https://rpki.sailx.co/rrdp/notification.xml": "2854",
-      "https://rpki.satcom.com.br:3000/rrdp/notification.xml": "247",
-      "https://rpki.sunoaki.net/rrdp/notification.xml": "4315",
-      "https://rpki.tools.westconnect.ca/rrdp/notification.xml": "1963",
-      "https://rpki.white2net.com/rrdp/notification.xml": "18",
-      "https://rpki.xindi.eu/rrdp/notification.xml": "2432",
+      "https://rpki.rand.apnic.net/rrdp/notification.xml": "2604",
+      "https://rpki.roa.net/rrdp/notification.xml": "31213",
+      "https://rpki.sailx.co/rrdp/notification.xml": "2873",
+      "https://rpki.satcom.com.br:3000/rrdp/notification.xml": "256",
+      "https://rpki.sunoaki.net/rrdp/notification.xml": "4333",
+      "https://rpki.tools.westconnect.ca/rrdp/notification.xml": "1973",
+      "https://rpki.white2net.com/rrdp/notification.xml": "27",
+      "https://rpki.xindi.eu/rrdp/notification.xml": "2442",
       "https://rrdp-ipv4.prefixlogic.com/rrdp/notification.xml": "1",
-      "https://rrdp-rpki.inara.pk/rrdp/notification.xml": "122",
-      "https://rrdp-rps.arin.net/notification.xml": "152762",
-      "https://rrdp-rps.cnnic.cn/rrdp/notification.xml": "135053",
-      "https://rrdp.afrinic.net/notification.xml": "108023",
-      "https://rrdp.apnic.net/notification.xml": "128225",
-      "https://rrdp.arin.net/notification.xml": "213901",
-      "https://rrdp.as214749.net/rrdp/notification.xml": "1066",
-      "https://rrdp.ip.deals/rrdp/notification.xml": "234",
-      "https://rrdp.krill.nlnetlabs.nl/notification.xml": "1260",
-      "https://rrdp.lacnic.net/rrdp/notification.xml": "531105",
-      "https://rrdp.paas.rpki.ripe.net/notification.xml": "422597",
+      "https://rrdp-rpki.inara.pk/rrdp/notification.xml": "131",
+      "https://rrdp-rps.arin.net/notification.xml": "153887",
+      "https://rrdp-rps.cnnic.cn/rrdp/notification.xml": "136895",
+      "https://rrdp.afrinic.net/notification.xml": "108524",
+      "https://rrdp.apnic.net/notification.xml": "130640",
+      "https://rrdp.arin.net/notification.xml": "215314",
+      "https://rrdp.as214749.net/rrdp/notification.xml": "1093",
+      "https://rrdp.ip.deals/rrdp/notification.xml": "243",
+      "https://rrdp.krill.nlnetlabs.nl/notification.xml": "1269",
+      "https://rrdp.lacnic.net/rrdp/notification.xml": "534907",
+      "https://rrdp.paas.rpki.ripe.net/notification.xml": "424004",
       "https://rrdp.prefixlogic.com/rrdp/notification.xml": "1",
-      "https://rrdp.ripe.net/notification.xml": "254209",
-      "https://rrdp.rp.ki/notification.xml": "7451",
-      "https://rrdp.rpki.tianhai.link/rrdp/notification.xml": "3899",
-      "https://rrdp.sub.apnic.net/notification.xml": "8451",
-      "https://rrdp.twnic.tw/rrdp/notification.xml": "86243",
-      "https://rsync.rpki.as205941.org/rrdp/notification.xml": "351",
-      "https://sakuya.nat.moe/rrdp/notification.xml": "7305"
+      "https://rrdp.ripe.net/notification.xml": "255781",
+      "https://rrdp.rp.ki/notification.xml": "7497",
+      "https://rrdp.rpki.tianhai.link/rrdp/notification.xml": "3938",
+      "https://rrdp.sub.apnic.net/notification.xml": "8622",
+      "https://rrdp.twnic.tw/rrdp/notification.xml": "88447",
+      "https://rsync.rpki.as205941.org/rrdp/notification.xml": "423",
+      "https://sakuya.nat.moe/rrdp/notification.xml": "7326"
      },
      "trust_anchor_pq_share": 0.0,
-     "validated_payloads": 1051980
+     "validated_payloads": 1053915
     }
    ],
    "repository_disagreements": {}
@@ -10581,7 +10584,7 @@
    "ff03b69d21153fc2f3bc223b5478b074b57ccfe1784a893f59eef543a4192ed0"
   ],
   "anchors_verified": false,
-  "as_of_utc": "2026-12-30T01:05:08Z",
+  "as_of_utc": "2026-12-30T02:32:24Z",
   "min_age_days": 0,
   "window_days": {
    "attest": 14,
@@ -10612,10 +10615,10 @@
  "probes": [
   {
    "age_days": 91,
-   "bundles": 1188,
+   "bundles": 1189,
    "contribution": {
-    "bundles_ok": 1164,
-    "days_active": 91,
+    "bundles_ok": 1165,
+    "days_active": 92,
     "layers": 21
    },
    "eligible": true,
@@ -10627,14 +10630,14 @@
    ],
    "gaps": 0,
    "key_epochs": 1,
-   "last_seen_utc": "2026-12-29",
+   "last_seen_utc": "2026-12-30",
    "probe_id": "probe-1"
   },
   {
-   "age_days": 90,
-   "bundles": 1055,
+   "age_days": 91,
+   "bundles": 1056,
    "contribution": {
-    "bundles_ok": 1049,
+    "bundles_ok": 1050,
     "days_active": 92,
     "layers": 18
    },
@@ -10701,7 +10704,7 @@
    "probe and bundle IDs (probes are numbered instead), times finer than a day, and the names of the GNSS control regions"
   ]
  },
- "published_sha256": "821e7bf1d86b85d98efd7789b238879779db1fa1e6782d31af8862e61f33bce9",
+ "published_sha256": "c3f686b89e0d6d6c32c59c7729f03010a55539815ed5325f1be988eb54b3a605",
  "rejections": [
   {
    "kind": "bundle",
@@ -12011,5 +12014,5 @@
  ],
  "rules_version": "34",
  "type": "nullius.view",
- "view_sha256": "bd4cbc2f7faeafa28439ae9d01178bb1007bb5ac0759c939e7d98dad9be5b7c6"
+ "view_sha256": "ecca3a2af61d23b82800a23655f6b7f8e1112b636c98c8394acbead14aee93cb"
 }
