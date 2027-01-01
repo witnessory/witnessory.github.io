@@ -347,14 +347,13 @@
   "gnss": {
    "affected_regions": [],
    "controls_affected": [
-    "control-2",
-    "control-1"
+    "control-2"
    ],
    "controls_spoofed": [],
    "headline": {
     "regions_affected_share": {
-     "max": 0.333333,
-     "median": 0.154762,
+     "max": 0.166667,
+     "median": 0.0714285,
      "min": 0.0,
      "n": 4,
      "networks": 4
@@ -369,59 +368,56 @@
    },
    "probes": [
     {
-     "affected_regions": [
-      "control-2",
-      "control-1"
-     ],
+     "affected_regions": [],
      "by_region": {
       "baltic_gdansk": {
-       "affected": null,
-       "poor_nic_share": [
-        null,
-        null
-       ],
-       "qualifying": {
-        "adsb.fi": 4,
-        "adsb.lol": 4
-       },
-       "role": "reported",
-       "sources_agree": null
-      },
-      "black_sea_west": {
        "affected": false,
        "poor_nic_share": [
-        0.0488,
-        0.093
+        0.0732,
+        0.0732
        ],
        "qualifying": {
-        "adsb.fi": 43,
+        "adsb.fi": 41,
         "adsb.lol": 41
        },
        "role": "reported",
        "sources_agree": true
       },
-      "control-1": {
-       "affected": true,
+      "black_sea_west": {
+       "affected": false,
        "poor_nic_share": [
-        0.1277,
-        0.1277
+        0.0638,
+        0.0698
        ],
        "qualifying": {
-        "adsb.fi": 47,
-        "adsb.lol": 47
+        "adsb.fi": 94,
+        "adsb.lol": 86
+       },
+       "role": "reported",
+       "sources_agree": true
+      },
+      "control-1": {
+       "affected": false,
+       "poor_nic_share": [
+        0.0194,
+        0.0194
+       ],
+       "qualifying": {
+        "adsb.fi": 103,
+        "adsb.lol": 103
        },
        "role": "control",
        "sources_agree": true
       },
       "control-2": {
-       "affected": true,
+       "affected": false,
        "poor_nic_share": [
-        0.1481,
-        0.1481
+        0.0112,
+        0.0112
        ],
        "qualifying": {
-        "adsb.fi": 27,
-        "adsb.lol": 27
+        "adsb.fi": 178,
+        "adsb.lol": 178
        },
        "role": "control",
        "sources_agree": true
@@ -433,7 +429,7 @@
         0.0
        ],
        "qualifying": {
-        "adsb.fi": 39,
+        "adsb.fi": 42,
         "adsb.lol": 0
        },
        "role": "control",
@@ -446,8 +442,8 @@
         null
        ],
        "qualifying": {
-        "adsb.fi": 0,
-        "adsb.lol": 0
+        "adsb.fi": 1,
+        "adsb.lol": 9
        },
        "role": "control",
        "sources_agree": null
@@ -459,8 +455,8 @@
         0.0
        ],
        "qualifying": {
-        "adsb.fi": 48,
-        "adsb.lol": 41
+        "adsb.fi": 84,
+        "adsb.lol": 66
        },
        "role": "control",
        "sources_agree": true
@@ -468,12 +464,12 @@
       "eastern_mediterranean": {
        "affected": false,
        "poor_nic_share": [
-        0.0,
-        0.0
+        0.0244,
+        0.0256
        ],
        "qualifying": {
-        "adsb.fi": 26,
-        "adsb.lol": 28
+        "adsb.fi": 39,
+        "adsb.lol": 41
        },
        "role": "reported",
        "sources_agree": true
@@ -485,8 +481,8 @@
         null
        ],
        "qualifying": {
-        "adsb.fi": 3,
-        "adsb.lol": 3
+        "adsb.fi": 11,
+        "adsb.lol": 11
        },
        "role": "reported",
        "sources_agree": null
@@ -498,8 +494,8 @@
         null
        ],
        "qualifying": {
-        "adsb.fi": 7,
-        "adsb.lol": 7
+        "adsb.fi": 9,
+        "adsb.lol": 9
        },
        "role": "reported",
        "sources_agree": null
@@ -511,8 +507,8 @@
         null
        ],
        "qualifying": {
-        "adsb.fi": 10,
-        "adsb.lol": 10
+        "adsb.fi": 11,
+        "adsb.lol": 12
        },
        "role": "reported",
        "sources_agree": null
@@ -524,23 +520,20 @@
         null
        ],
        "qualifying": {
-        "adsb.fi": 10,
+        "adsb.fi": 7,
         "adsb.lol": 0
        },
        "role": "reported",
        "sources_agree": null
       }
      },
-     "controls_affected": [
-      "control-2",
-      "control-1"
-     ],
+     "controls_affected": [],
      "controls_spoofed": [],
      "created_utc": "2027-01-01",
      "eligible": true,
      "network_attested": true,
      "probe_id": "probe-1",
-     "regions_affected_share": 0.333333,
+     "regions_affected_share": 0.0,
      "spoofing_regions": [],
      "spoofing_regions_share": 0.0
     },
@@ -10662,7 +10655,7 @@
    "ff03b69d21153fc2f3bc223b5478b074b57ccfe1784a893f59eef543a4192ed0"
   ],
   "anchors_verified": false,
-  "as_of_utc": "2027-01-01T08:51:59Z",
+  "as_of_utc": "2027-01-01T11:31:53Z",
   "min_age_days": 0,
   "window_days": {
    "attest": 14,
@@ -10693,9 +10686,9 @@
  "probes": [
   {
    "age_days": 93,
-   "bundles": 1214,
+   "bundles": 1215,
    "contribution": {
-    "bundles_ok": 1190,
+    "bundles_ok": 1191,
     "days_active": 94,
     "layers": 21
    },
@@ -10732,7 +10725,7 @@
    "probe_id": "probe-2"
   },
   {
-   "age_days": 92,
+   "age_days": 93,
    "bundles": 619,
    "contribution": {
     "bundles_ok": 583,
@@ -10782,7 +10775,7 @@
    "probe and bundle IDs (probes are numbered instead), times finer than a day, and the names of the GNSS control regions"
   ]
  },
- "published_sha256": "75b1eba5c693850caf154febe3a686c384f0b1d4fac7358644b00e7752827c83",
+ "published_sha256": "9db347d266a9a917f282c4a561bff93ef0367b8c2f321b085c2f1b9b5f6677c0",
  "rejections": [
   {
    "kind": "bundle",
@@ -12107,5 +12100,5 @@
  ],
  "rules_version": "34",
  "type": "nullius.view",
- "view_sha256": "3f39eb3d316a1428873d494ab767af70fa9be0080c79a4830921f9a43d68be56"
+ "view_sha256": "af294e5a88ab52a339f5293a2e0a7f62c3ee8cbafeecca030697dbe85ed2a2e6"
 }
